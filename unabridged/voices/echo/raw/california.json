@@ -1,0 +1,160 @@
+{
+  "role": "california",
+  "name": "Krysti",
+  "voice_id": "uTwFpJfcJ2BPrjaTIqlc",
+  "estimate": 77,
+  "charged": 77.00000000000001,
+  "model": "eleven_v4",
+  "words": [
+    {
+      "text": "[friendly]",
+      "type": "word",
+      "start": 0.0,
+      "end": 0.128
+    },
+    {
+      "text": "Hi.",
+      "type": "word",
+      "start": 0.16,
+      "end": 0.76
+    },
+    {
+      "text": "A",
+      "type": "word",
+      "start": 0.96,
+      "end": 1.12
+    },
+    {
+      "text": "S",
+      "type": "word",
+      "start": 1.28,
+      "end": 1.44
+    },
+    {
+      "text": "L?",
+      "type": "word",
+      "start": 1.52,
+      "end": 1.72
+    },
+    {
+      "text": "[pause]",
+      "type": "word",
+      "start": 1.76,
+      "end": 2.36
+    },
+    {
+      "text": "[warmly]",
+      "type": "word",
+      "start": 2.48,
+      "end": 2.533
+    },
+    {
+      "text": "Sunny.",
+      "type": "word",
+      "start": 2.547,
+      "end": 3.2
+    },
+    {
+      "text": "It's",
+      "type": "word",
+      "start": 3.36,
+      "end": 3.6
+    },
+    {
+      "text": "nice.",
+      "type": "word",
+      "start": 3.68,
+      "end": 4.36
+    },
+    {
+      "text": "Does",
+      "type": "word",
+      "start": 4.56,
+      "end": 4.72
+    },
+    {
+      "text": "Virginia",
+      "type": "word",
+      "start": 4.8,
+      "end": 5.2
+    },
+    {
+      "text": "have",
+      "type": "word",
+      "start": 5.28,
+      "end": 5.36
+    },
+    {
+      "text": "fireflies?",
+      "type": "word",
+      "start": 5.44,
+      "end": 6.24
+    },
+    {
+      "text": "[pause]",
+      "type": "word",
+      "start": 6.32,
+      "end": 6.56
+    },
+    {
+      "text": "[amused]",
+      "type": "word",
+      "start": 6.64,
+      "end": 6.768
+    },
+    {
+      "text": "OMG,",
+      "type": "word",
+      "start": 6.8,
+      "end": 7.84
+    },
+    {
+      "text": "he's",
+      "type": "word",
+      "start": 7.92,
+      "end": 8.24
+    },
+    {
+      "text": "just",
+      "type": "word",
+      "start": 8.32,
+      "end": 8.56
+    },
+    {
+      "text": "a",
+      "type": "word",
+      "start": 8.68,
+      "end": 8.8
+    },
+    {
+      "text": "baby.",
+      "type": "word",
+      "start": 9.08,
+      "end": 9.44
+    },
+    {
+      "text": "[pause]",
+      "type": "word",
+      "start": 9.52,
+      "end": 10.12
+    },
+    {
+      "text": "[casual]",
+      "type": "word",
+      "start": 10.24,
+      "end": 10.347
+    },
+    {
+      "text": "St.",
+      "type": "word",
+      "start": 10.373,
+      "end": 10.4
+    },
+    {
+      "text": "Louis.",
+      "type": "word",
+      "start": 10.48,
+      "end": 11.2
+    }
+  ]
+}

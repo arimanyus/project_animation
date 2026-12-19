@@ -1,0 +1,19 @@
+1
+00:00:00,042 --> 00:00:01,625
+Mom, can I go online?
+
+2
+00:00:01,708 --> 00:00:03,583
+[Mom] Okay, but only for a little bit.
+
+3
+00:00:03,625 --> 00:00:04,583
+I need the phone soon.
+
+4
+00:00:04,625 --> 00:00:05,417
+[Dial-up modem beeps and hisses]
+
+5
+00:00:05,458 --> 00:00:06,375
+[Computer] Welcome!

@@ -1,0 +1,36 @@
+# Local archives, provider records and machine settings
+/.archive/
+/.local/
+.env
+.env.*
+.venv/
+__pycache__/
+*.py[cod]
+Thumbs.db
+.DS_Store
+
+# Audio generated from the recorded MP3s and edit lists
+*.wav
+/unabridged/voices/hearth/recording.json
+/unabridged/voices/hearth/fetch.py
+/unabridged/voices/echo/download.py
+/unabridged/voices/forum/raw/credits.csv
+/unabridged/motion/_*
+
+# Contact sheets, working previews and scratch renders
+/unabridged/boards-*.jpg
+/unabridged/takes-*.jpg
+/unabridged/*/print*.jpg
+/unabridged/motion/review-*.jpg
+/unabridged/*proof*.jpg
+/unabridged/proof.mp4
+/unabridged/proof-*.json
+
+# Keep the current exports. The PNG archive can be rebuilt with publish.py.
+/output/*
+!/output/internet-friends-unabridged.mp4
+!/output/internet-friends-unabridged-mobile.mp4
+!/output/internet-friends-unabridged.jpg
+!/output/internet-friends-unabridged-credits.md
+!/output/internet-friends-unabridged-art.pdf
+!/output/captions/

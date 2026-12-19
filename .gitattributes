@@ -1,0 +1,9 @@
+* text=auto eol=lf
+# SRT cues, including the last one, end with a blank separator.
+*.srt text whitespace=-blank-at-eof
+*.png binary
+*.jpg binary
+*.mp3 binary
+*.mp4 binary
+*.pdf binary
+output/internet-friends-unabridged*.mp4 filter=lfs diff=lfs merge=lfs -text

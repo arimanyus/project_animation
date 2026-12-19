@@ -1,0 +1,19 @@
+[casual] Age, sex, location.
+[pause] Like where do you live?
+[pause] How old are you?
+[pause] Shoo.
+[pause] [excited] Check out this picture!
+[pause] Sure!
+[pause] Check out this game!
+[pause] [curious] Who's your favorite Sailor Scout?
+[pause] [surprised] How have you not seen Sailor Moon?!
+[pause] [casual] Wanna trade PC game cheat codes?
+[pause] Punch the monkey to win a free iPod?
+[pause] Want to install Comet Cursor?
+[pause] Want to trade MP3s?
+[pause] [sarcastic] Oh, really?
+[pause] [casual] ...but the White Witch originally came from Charn.
+[pause] Look, they didn't have Skittles in the 1940s.
+[pause] [disgusted] Ewwwww, is that Internet Explorer?
+[pause] [dryly] Read the room.
+[pause] [warmly] Denver.

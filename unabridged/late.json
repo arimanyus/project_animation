@@ -1,0 +1,69 @@
+[
+  {"panel":"l001","scene":"l_laptop","kind":"silent","speaker":"","text":"","beat":"In white space, the plain-headed lead sits still in a rolling chair facing an open laptop."},
+  {"panel":"l002","scene":"l_laptop","kind":"prop","speaker":"","text":"Connecting to forum...","beat":"The lead reaches for the keyboard; italic status text trails down to the laptop."},
+
+  {"panel":"l003","scene":"l_forum","kind":"silent","speaker":"","text":"","beat":"Wide view: a tiny ring streaks right through the dense crowd, leaving a long white wake among scattered clearings."},
+  {"panel":"l004","scene":"l_forum","kind":"silent","speaker":"","text":"","beat":"Closer: the ring approaches a small empty white island from the left."},
+  {"panel":"l005","scene":"l_forum","kind":"speech","speaker":"lead","text":"Hello?","beat":"One tiny figure inside the island calls out as the wake fades."},
+  {"panel":"l006","scene":"l_forum","kind":"silent","speaker":"","text":"","beat":"A second ring dives toward the lone figure from the upper right."},
+  {"panel":"l007","scene":"l_forum","kind":"silent","speaker":"","text":"","beat":"A second figure lands; two more rings rush in from the right and below."},
+
+  {"panel":"l008","scene":"l_reunion","kind":"speech","speaker":"pony","text":"Hey, I saw you were online.","beat":"Inside the clearing, the ponytailed arrival coasts sideways toward the left, a dashed path behind."},
+  {"panel":"l008","scene":"l_reunion","kind":"speech","speaker":"blogger","text":"I can't believe this place is still around.","beat":"The dark bob at right speaks; the lead and spiky-haired friend float below, crowds pressed against the rim."},
+  {"panel":"l009","scene":"l_reunion","kind":"speech","speaker":"pony","text":"Man, everything is so broken.","beat":"Close on the pair. The upper line connects to the ponytailed speaker on the right."},
+  {"panel":"l009","scene":"l_reunion","kind":"speech","speaker":"pony","text":"I hate that I can't trust anyone.","beat":"The same speaker continues, facing the lead."},
+  {"panel":"l009","scene":"l_reunion","kind":"speech","speaker":"lead","text":"Yeah.","beat":"The plain head on the left gives a short reply."},
+  {"panel":"l010","scene":"l_reunion","kind":"speech","speaker":"lead","text":"I never thought I'd say this, but I miss internet strangers.","beat":"The lead floats nearly horizontal on the left, facing the ponytail."},
+  {"panel":"l010","scene":"l_reunion","kind":"speech","speaker":"lead","text":"I miss seeing a cool person online and thinking “Wow, I want to learn more about them!”","beat":"A second tail from the plain head leads to the lower text."},
+
+  {"panel":"l011","scene":"l_trust","kind":"speech","speaker":"lead","text":"Now when I see a random account, I basically assume it's fake unless I know them IRL.","beat":"The lead straightens on the left."},
+  {"panel":"l011","scene":"l_trust","kind":"speech","speaker":"pony","text":"Or if a friend vouches for them.","beat":"The lower line curves up to the ponytail at right."},
+  {"panel":"l012","scene":"l_trust","kind":"speech","speaker":"lead","text":"Yeah. LLMs know so much but I know who my friends are.","beat":"The lead gestures at left as the spiky-haired friend drifts in from the right."},
+  {"panel":"l012","scene":"l_trust","kind":"speech","speaker":"lead","text":"I wish there was some way to extend that to friends of friends, to figure out whether I'm talking to someone real.","beat":"The lead continues, facing the ponytailed friend in the middle."},
+  {"panel":"l013","scene":"l_trust","kind":"speech","speaker":"pony","text":"Yeah, some kind of, like, distributed network of trust.","beat":"The ponytail gestures between the lead and the spiky head; the dark bob floats above right."},
+
+  {"panel":"l014","scene":"l_crash","kind":"speech","speaker":"whitehat","text":"Everybody stand back.","beat":"All four look toward a tiny spark on the upper-right boundary; the balloon points to it."},
+  {"panel":"l015","scene":"l_crash","kind":"sfx","speaker":"","text":"CRASH","beat":"The broad-brimmed hat bursts through from the upper right with a radio, scattering triangular shards."},
+  {"panel":"l016","scene":"l_crash","kind":"speech","speaker":"whitehat","text":"I know about protocols.","beat":"Isolate the newcomer standing under the wide white hat, radio held out to the left."},
+
+  {"panel":"l017","scene":"l_protocols","kind":"speech","speaker":"whitehat","text":"You need a distributed system for verifying identity and transferring trust?","beat":"The four friends line up at left facing the hat and radio on the right."},
+  {"panel":"l017","scene":"l_protocols","kind":"speech","speaker":"whitehat","text":"I've been waiting for this moment for 30 long years.","beat":"The hat continues, feet still off the ground."},
+  {"panel":"l018","scene":"l_protocols","kind":"speech","speaker":"whitehat","text":"For decades, my protocols have been a solution in search of a problem.","beat":"Push in until the tilted white brim fills the lower right."},
+  {"panel":"l018","scene":"l_protocols","kind":"speech","speaker":"whitehat","text":"And finally,","beat":"Hang on the close-up, stressing finally."},
+  {"panel":"l019","scene":"l_protocols","kind":"speech","speaker":"whitehat","text":"We have a problem.","beat":"Pull back to the hat alone, holding the radio upright in both hands."},
+
+  {"panel":"l020","scene":"l_keys","kind":"prop","speaker":"","text":"Soon...","beat":"Small time caption tucked into the upper-left border."},
+  {"panel":"l020","scene":"l_keys","kind":"speech","speaker":"whitehat","text":"Okay, we've distributed the clients. Now we sign the keys of the people we know, to vouch for their identities.","beat":"The hat and a bearded friend compare antenna-equipped devices between the lead and the ponytail."},
+  {"panel":"l021","scene":"l_keys","kind":"speech","speaker":"whitehat","text":"Then we create cryptographically secure links...","beat":"Boxed narration above a distant view of the small group in its white island."},
+  {"panel":"l021","scene":"l_keys","kind":"sfx","speaker":"","text":"HYBRID KEY EXCHANGE!","beat":"A jagged, tilted burst pops up below the island."},
+
+  {"panel":"l022","scene":"l_network","kind":"speech","speaker":"whitehat","text":"...to the people we trust...","beat":"Boxed continuation above two white links branching down to smaller groups."},
+  {"panel":"l023","scene":"l_network","kind":"speech","speaker":"whitehat","text":"...and to some of the people they trust...","beat":"Emphasize they as more islands connect beyond the first two; some stay isolated."},
+  {"panel":"l024","scene":"l_network","kind":"speech","speaker":"whitehat","text":"...until we build a net.","beat":"Wide panorama of linked islands of all sizes spanning the gray crowd, caption at upper left."},
+
+  {"panel":"l025","scene":"l_bridge","kind":"silent","speaker":"","text":"","beat":"The lead and dark bob fly right down a white passage, leaving ponytail, spike and hat behind. A crowd with signs surrounds the passage."},
+  {"panel":"l026","scene":"l_bridge","kind":"speech","speaker":"lead","text":"Hi.","beat":"The lead reaches a new group at right; a dashed trail winds back to the dark bob in the passage."},
+  {"panel":"l026","scene":"l_bridge","kind":"speech","speaker":"ontario","text":"Hey.","beat":"The striped knit cap at the front of the new group answers."},
+
+  {"panel":"l027","scene":"l_places","kind":"speech","speaker":"lead","text":"Where do you live? I'm in Boston.","beat":"The plain head beside the dark bob at left addresses the group."},
+  {"panel":"l027","scene":"l_places","kind":"speech","speaker":"ontario","text":"Ottawa.","beat":"The striped cap in the middle answers first."},
+  {"panel":"l027","scene":"l_places","kind":"speech","speaker":"extra","text":"Denver.","beat":"The short-haired figure at far right answers."},
+  {"panel":"l027","scene":"l_places","kind":"speech","speaker":"extra","text":"Toronto.","beat":"The figure with hair in a bun just right of the striped cap answers."},
+  {"panel":"l027","scene":"l_places","kind":"speech","speaker":"extra","text":"St. Louis.","beat":"The long-haired figure low on the right answers, tail below."},
+  {"panel":"l028","scene":"l_places","kind":"speech","speaker":"lead","text":"What's Ontario like?","beat":"The lead at left turns to the striped cap; three others talk at right."},
+  {"panel":"l028","scene":"l_places","kind":"speech","speaker":"ontario","text":"Beautiful summers.","beat":"The striped cap replies from the middle."},
+  {"panel":"l028","scene":"l_places","kind":"speech","speaker":"ontario","text":"Great stargazing outside the cities.","beat":"The cap continues, the tail curving down from the right."},
+  {"panel":"l028","scene":"l_places","kind":"speech","speaker":"lead","text":"Ooh, jealous!","beat":"The short reply curves back to the lead on the left."},
+
+  {"panel":"l029","scene":"l_play","kind":"sfx","speaker":"","text":"♫ ♪ ♪","beat":"Three play a wired split-screen game above; ponytail and striped cap share a drawing below left; notes rise from a player between two listeners below right."},
+  {"panel":"l030","scene":"l_play","kind":"prop","speaker":"","text":"20","beat":"Tiny numeral on the central triangular face of the die logo at the top left."},
+  {"panel":"l030","scene":"l_play","kind":"prop","speaker":"","text":"TABLETOP <LIVE>","beat":"Game title beside the die, six portraits, castle map and character sheets. Lightning tails lead to the dark bob's laptop with the lead watching, and the striped cap's desktop."},
+
+  {"panel":"l031","scene":"l_plans","kind":"prop","speaker":"","text":"METEOR SHOWERS","beat":"The striped cap shows two sheets to the lead and dark bob; enlarge the schedule grid at upper left."},
+  {"panel":"l031","scene":"l_plans","kind":"prop","speaker":"","text":"DARK SKY MAP","beat":"The second sheet overlaps at right with nested contour lines."},
+  {"panel":"l032","scene":"l_plans","kind":"silent","speaker":"","text":"","beat":"Hold on the open laptop with the empty rolling chair on the left."},
+  {"panel":"l033","scene":"l_plans","kind":"silent","speaker":"","text":"","beat":"Mirror the empty setup: desktop monitor on the left, vacant rolling chair on the right."},
+
+  {"panel":"l034","scene":"l_meteors","kind":"silent","speaker":"","text":"","beat":"A car heads up a winding country road toward the right, trailing dust past fields and trees."},
+  {"panel":"l035","scene":"l_meteors","kind":"silent","speaker":"","text":"","beat":"Hold wide on six friends in a dark field, backs to us. Above the tree line, bright meteors trail across a sky full of stars."}
+]

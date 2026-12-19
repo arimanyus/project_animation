@@ -1,0 +1,162 @@
+{
+  "endpoint_id": "alibaba/happy-wan/image-to-video",
+  "cap_usd": 2.0,
+  "seconds": 40,
+  "resolution": "720p",
+  "aspect_ratio": "9:16",
+  "audio": false,
+  "jobs": [
+    {
+      "name": "clasp",
+      "seconds": 10,
+      "source": "unabridged/grove/003.png",
+      "index": 0,
+      "status": "completed",
+      "prompt": "Locked overhead camera. One long, quiet pause, then a single small gesture. 0–6 seconds: the two stand absolutely still with backs to us, gazing into the birches, arms hanging at their sides, clear green gap between their separate hands. Only a few leaves stir softly. 6–7 seconds: the boy on the left gently reaches his right hand across the gap and the girl on the right meets it with her left hand. They clasp hands between them. 7–10 seconds: they quietly hold hands. Feet planted, backs to us throughout, never turning or walking. Preserve the original hand-painted Japanese anime textures and still background. No zoom, drift, pan, roll, lighting shift, morph, transition, flash or lettering.",
+      "quote_usd": 0.5,
+      "file": "clasp.mp4",
+      "charge_usd": 0.5,
+      "trim_seconds": [
+        0,
+        10
+      ],
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 720,
+        "height": 1280,
+        "r_frame_rate": "24/1",
+        "duration": "10.041667",
+        "nb_frames": "241"
+      },
+      "peak_estimated_translation_px": 0.124,
+      "peak_estimated_scale_change_pct": 0.006,
+      "peak_estimated_rotation_deg": 0.003
+    },
+    {
+      "name": "bubble",
+      "seconds": 5,
+      "source": "unabridged/extras/005.png",
+      "index": 1,
+      "status": "completed",
+      "prompt": "Static locked camera. The transparent soap bubble carrying the boy rises just a little against stationary clouds. He stays curled inside while the wind softly lifts the ends of his dark hair. The bubble keeps its shape and size. Preserve the original hand-painted Japanese anime textures and still background. No zoom, drift, pan, roll, lighting shift, morph, transition, flash or lettering.",
+      "quote_usd": 0.25,
+      "file": "bubble.mp4",
+      "charge_usd": 0.25,
+      "trim_seconds": [
+        0,
+        5
+      ],
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 720,
+        "height": 1280,
+        "r_frame_rate": "24/1",
+        "duration": "5.041667",
+        "nb_frames": "121"
+      },
+      "peak_estimated_translation_px": 2.218,
+      "peak_estimated_scale_change_pct": 0.042,
+      "peak_estimated_rotation_deg": 0.014
+    },
+    {
+      "name": "pacific",
+      "seconds": 9,
+      "source": "unabridged/extras/009.png",
+      "index": 2,
+      "status": "completed",
+      "prompt": "Static locked camera. Seated at the balcony computer, she types a chat message with small alternating fingertip taps, pauses, then types again. The screen stays blank. The distant white sailboat glides gently across a short stretch of water. Hibiscus leaves sway slightly in a breeze. Preserve the original hand-painted Japanese anime textures and fixed composition. No zoom, drift, pan, roll, lighting shift, morph, transition, flash or lettering.",
+      "quote_usd": 0.45,
+      "file": "pacific.mp4",
+      "charge_usd": 0.45,
+      "trim_seconds": [
+        0,
+        9
+      ],
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 720,
+        "height": 1280,
+        "r_frame_rate": "24/1",
+        "duration": "9.041667",
+        "nb_frames": "217"
+      },
+      "peak_estimated_translation_px": 0.22,
+      "peak_estimated_scale_change_pct": 0.031,
+      "peak_estimated_rotation_deg": 0.005
+    },
+    {
+      "name": "chamber",
+      "seconds": 10,
+      "source": "pilot/picks/film/bubbles.png",
+      "index": 3,
+      "status": "completed",
+      "prompt": "Static locked camera. The transparent bubbles float gently upward at slightly different slow speeds, keeping their round shapes. The distant group standing on the grassy ledge shifts weight subtly in place, feet planted. Clouds and towers stay still. Preserve the original hand-painted Japanese anime textures and fixed composition. No zoom, drift, pan, roll, lighting shift, morph, transition, flash or lettering.",
+      "quote_usd": 0.5,
+      "file": "chamber.mp4",
+      "charge_usd": 0.5,
+      "trim_seconds": [
+        0,
+        10
+      ],
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 720,
+        "height": 1280,
+        "r_frame_rate": "24/1",
+        "duration": "10.041667",
+        "nb_frames": "241"
+      },
+      "peak_estimated_translation_px": 3.419,
+      "peak_estimated_scale_change_pct": 0.087,
+      "peak_estimated_rotation_deg": 0.152
+    },
+    {
+      "name": "knots",
+      "seconds": 6,
+      "source": "unabridged/details/045.png",
+      "index": 4,
+      "status": "completed",
+      "prompt": "Static locked overhead camera. The fingertips make one tiny tug, gently tightening the fine golden threads between the hands, then hold still. The little white paper boats bob almost imperceptibly on the water. The white hat at the bottom remains completely motionless. Preserve the original hand-painted Japanese anime textures and fixed composition. No zoom, drift, pan, roll, lighting shift, morph, transition, flash or lettering.",
+      "quote_usd": 0.3,
+      "file": "knots.mp4",
+      "charge_usd": 0.3,
+      "trim_seconds": [
+        0,
+        6
+      ],
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 720,
+        "height": 1280,
+        "r_frame_rate": "24/1",
+        "duration": "6.041667",
+        "nb_frames": "145"
+      },
+      "peak_estimated_translation_px": 0.649,
+      "peak_estimated_scale_change_pct": 0.057,
+      "peak_estimated_rotation_deg": 0.008
+    }
+  ],
+  "quote_usd": 2.0,
+  "rate_usd_per_second": 0.05,
+  "pricing_source": "fal_request_estimate",
+  "confidence": "exact",
+  "priced_at": "account",
+  "percent_discount": 50,
+  "charge_usd": 2.0,
+  "charge_basis": "Successful jobs at exact account quotes. No separate invoice or charge field returned by fal.",
+  "edit_note": "Originals unmodified. End-exclusive trims at 24 fps omit the additional endpoint frame of each clip. All 965 frames decoded; 960 retained for 40.00 seconds. No audio streams, rerolls or post effects.",
+  "review": {
+    "clasp": "Hands start apart. The boy starts reaching around frame 119 (4.96s), about one second early. His fingers overlap her forearm around frame 136 (5.67s). She lifts her hand to meet his; the clasp reads around frames 155–165 (6.46–6.88s) and holds through the end. Both stay planted facing away. Leaf motion is barely perceptible.",
+    "bubble": "The bubble rises slightly up and left, hair lifts, and the boy also raises his head into profile.",
+    "pacific": "Subtle typing, sailboat glides left and down, leaves stir gently. The monitor stays dark.",
+    "chamber": "Bubbles rise past the towers, including a large foreground bubble. The group shifts subtly in place.",
+    "knots": "Small finger tug on the threads. Boat movement is barely perceptible. The hat looks still at normal scale but feature tracking suggests a slight 2–3 px shift.",
+    "drift": "Quarter-second feature estimates relative to frame zero, not stabilization. Global translation estimates peak at 3.42 px in chamber and 2.22 px in bubble, below 1 px elsewhere. Moving foreground features can affect estimates. No obvious camera move or flash in sampled frames."
+  }
+}

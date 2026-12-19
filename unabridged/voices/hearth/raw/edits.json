@@ -1,0 +1,848 @@
+[
+  {
+    "id": 70,
+    "speaker": "teen",
+    "text": "Whoa, can I see that?",
+    "source": "teen",
+    "start": 0.0,
+    "end": 1.855,
+    "duration": 1.855
+  },
+  {
+    "id": 71,
+    "speaker": "teen",
+    "text": "Coool.",
+    "source": "teen",
+    "start": 2.24,
+    "end": 3.55,
+    "duration": 1.31
+  },
+  {
+    "id": 74,
+    "speaker": "teen",
+    "text": "Huh?",
+    "source": "teen",
+    "start": 3.855,
+    "end": 4.36,
+    "duration": 0.505
+  },
+  {
+    "id": 82,
+    "speaker": "teen",
+    "text": "So what is this place?",
+    "source": "teen",
+    "start": 4.575,
+    "end": 6.43,
+    "duration": 1.855
+  },
+  {
+    "id": 90,
+    "speaker": "teen",
+    "text": "Hi. I'm new.",
+    "source": "teen",
+    "start": 6.67,
+    "end": 8.575,
+    "duration": 1.905
+  },
+  {
+    "id": 92,
+    "speaker": "teen",
+    "text": "Tried what?",
+    "source": "teen",
+    "start": 8.755,
+    "end": 9.65,
+    "duration": 0.895
+  },
+  {
+    "id": 94,
+    "speaker": "teen",
+    "text": "Huh?",
+    "source": "teen",
+    "start": 9.895,
+    "end": 10.41,
+    "duration": 0.515
+  },
+  {
+    "id": 110,
+    "speaker": "teen",
+    "text": "Hi!",
+    "source": "teen",
+    "start": 10.6,
+    "end": 11.28,
+    "duration": 0.68
+  },
+  {
+    "id": 113,
+    "speaker": "teen",
+    "text": "Ooh, they're talking about Narnia!",
+    "source": "teen",
+    "start": 11.395,
+    "end": 13.58,
+    "duration": 2.185
+  },
+  {
+    "id": 115,
+    "speaker": "blogger",
+    "text": "Same!",
+    "source": "blogger",
+    "start": 0.095,
+    "end": 1.165,
+    "duration": 1.07
+  },
+  {
+    "id": 116,
+    "speaker": "teen",
+    "text": "Hey, me too.",
+    "source": "teen",
+    "start": 13.68,
+    "end": 14.97,
+    "duration": 1.29
+  },
+  {
+    "id": 119,
+    "speaker": "blogger",
+    "text": "Basically!",
+    "source": "blogger",
+    "start": 1.3,
+    "end": 2.325,
+    "duration": 1.025
+  },
+  {
+    "id": 120,
+    "speaker": "teen",
+    "text": "My problem with Narnia is that it made Turkish delight sound amazing. Edmund betrayed them all to the Witch for it! When I finally had it, I was so disappointed.",
+    "source": "teen",
+    "start": 15.05,
+    "end": 25.07,
+    "duration": 10.02
+  },
+  {
+    "id": 123,
+    "speaker": "blogger",
+    "text": "Actually, a lot of confections sold as \u201cTurkish delight\u201d aren't the real thing. Genuine Turkish delight is good!",
+    "source": "blogger",
+    "start": 2.62,
+    "end": 10.185,
+    "duration": 7.565
+  },
+  {
+    "id": 124,
+    "speaker": "teen",
+    "text": "Oh?",
+    "source": "teen",
+    "start": 25.295,
+    "end": 25.8,
+    "duration": 0.505
+  },
+  {
+    "id": 125,
+    "speaker": "blogger",
+    "text": "My fantasy recipe LiveJournal explains how to make it properly.",
+    "source": "blogger",
+    "start": 10.555,
+    "end": 14.065,
+    "duration": 3.51
+  },
+  {
+    "id": 126,
+    "speaker": "teen",
+    "text": "Ooh, you have a Redwall section!",
+    "source": "teen",
+    "start": 25.95,
+    "end": 27.995,
+    "duration": 2.045
+  },
+  {
+    "id": 127,
+    "speaker": "blogger",
+    "text": "Yes! I loved those feast descriptions.",
+    "source": "blogger",
+    "start": 14.445,
+    "end": 17.51,
+    "duration": 3.065
+  },
+  {
+    "id": 128,
+    "speaker": "teen",
+    "text": "This tag system is really well structured.",
+    "source": "teen",
+    "start": 28.105,
+    "end": 30.55,
+    "duration": 2.445
+  },
+  {
+    "id": 129,
+    "speaker": "blogger",
+    "text": "Thank you!",
+    "source": "blogger",
+    "start": 17.76,
+    "end": 18.715,
+    "duration": 0.955
+  },
+  {
+    "id": 130,
+    "speaker": "teen",
+    "text": "Oh, this one looks amazing. And honestly not too hard!",
+    "source": "teen",
+    "start": 30.655,
+    "end": 34.38,
+    "duration": 3.725
+  },
+  {
+    "id": 131,
+    "speaker": "blogger",
+    "text": "If we ever meet up IRL we should make it.",
+    "source": "blogger",
+    "start": 18.92,
+    "end": 21.345,
+    "duration": 2.425
+  },
+  {
+    "id": 132,
+    "speaker": "blogger",
+    "text": "Anyway, I gotta go! It's bedtime here.",
+    "source": "blogger",
+    "start": 21.625,
+    "end": 24.065,
+    "duration": 2.44
+  },
+  {
+    "id": 133,
+    "speaker": "teen",
+    "text": "Goodnight!",
+    "source": "teen",
+    "start": 34.47,
+    "end": 35.125,
+    "duration": 0.655
+  },
+  {
+    "id": 135,
+    "speaker": "teen",
+    "text": "\u201cIf we ever meet up IRL.\u201d",
+    "source": "teen",
+    "start": 35.27,
+    "end": 37.435,
+    "duration": 2.165
+  },
+  {
+    "id": 136,
+    "speaker": "blogger",
+    "text": "\u201cThis tag system is really well structured.\u201d",
+    "source": "blogger",
+    "start": 24.46,
+    "end": 27.285,
+    "duration": 2.825
+  },
+  {
+    "id": 137,
+    "speaker": "teen",
+    "text": "I question the geology of Tolkien's world. How did these mountains form?",
+    "source": "teen",
+    "start": 37.68,
+    "end": 41.765,
+    "duration": 4.085
+  },
+  {
+    "id": 138,
+    "speaker": "blogger",
+    "text": "Maybe there's a mantle hotspot, like under the Yellowstone supervolcano.",
+    "source": "blogger",
+    "start": 27.685,
+    "end": 31.95,
+    "duration": 4.265
+  },
+  {
+    "id": 139,
+    "speaker": "teen",
+    "text": "The Yellowstone what?",
+    "source": "teen",
+    "start": 41.96,
+    "end": 43.31,
+    "duration": 1.35
+  },
+  {
+    "id": 140,
+    "speaker": "blogger",
+    "text": "Ooh, let me show you!",
+    "source": "blogger",
+    "start": 32.19,
+    "end": 33.635,
+    "duration": 1.445
+  },
+  {
+    "id": 149,
+    "speaker": "teen",
+    "text": "That's cool!",
+    "source": "teen",
+    "start": 43.43,
+    "end": 44.59,
+    "duration": 1.16
+  },
+  {
+    "id": 161,
+    "speaker": "teen",
+    "text": "Um...",
+    "source": "teen",
+    "start": 44.705,
+    "end": 45.65,
+    "duration": 0.96
+  },
+  {
+    "id": 165,
+    "speaker": "teen",
+    "text": "Haha, look at this screenshot.",
+    "source": "teen",
+    "start": 45.655,
+    "end": 47.725,
+    "duration": 2.07
+  },
+  {
+    "id": 167,
+    "speaker": "teen",
+    "text": "Yeah but ignore that and look at the\u2014",
+    "source": "teen",
+    "start": 47.83,
+    "end": 49.705,
+    "duration": 1.875
+  },
+  {
+    "id": 174,
+    "speaker": "lead",
+    "text": "...and I just suddenly go from relaxed and comfortable to totally freezing up.",
+    "source": "lead_a",
+    "start": 0.0,
+    "end": 4.345,
+    "duration": 4.41
+  },
+  {
+    "id": 175,
+    "speaker": "blogger",
+    "text": "I know, right??? People talk to me and it's like I'm staring at myself from outside.",
+    "source": "blogger",
+    "start": 33.84,
+    "end": 39.035,
+    "duration": 5.195
+  },
+  {
+    "id": 176,
+    "speaker": "lead",
+    "text": "I've never talked to someone about this stuff before.",
+    "source": "lead1",
+    "start": 0.045,
+    "end": 3.1,
+    "duration": 3.055
+  },
+  {
+    "id": 177,
+    "speaker": "blogger",
+    "text": "Me neither.",
+    "source": "friend1",
+    "start": 0.06,
+    "end": 1.11,
+    "duration": 1.05
+  },
+  {
+    "id": 178,
+    "speaker": "lead",
+    "text": "Wait, how is it 2:30 AM?!",
+    "source": "lead_a",
+    "start": 4.66,
+    "end": 6.965,
+    "duration": 2.305
+  },
+  {
+    "id": 179,
+    "speaker": "blogger",
+    "text": "...Oh my God. OK, goodnight.",
+    "source": "blogger",
+    "start": 39.37,
+    "end": 41.84,
+    "duration": 2.47
+  },
+  {
+    "id": 180,
+    "speaker": "lead",
+    "text": "Goodnight!",
+    "source": "lead_a",
+    "start": 7.275,
+    "end": 8.045,
+    "duration": 0.77
+  },
+  {
+    "id": 187,
+    "speaker": "lead",
+    "text": "I'm going to be in your city next week.",
+    "source": "lead_a",
+    "start": 8.35,
+    "end": 10.755,
+    "duration": 2.405
+  },
+  {
+    "id": 188,
+    "speaker": "blogger",
+    "text": "We should meet up!",
+    "source": "friend2",
+    "start": 1.91,
+    "end": 3.06,
+    "duration": 1.15
+  },
+  {
+    "id": 190,
+    "speaker": "lead",
+    "text": "Hi.",
+    "source": "lead_a",
+    "start": 11.015,
+    "end": 11.695,
+    "duration": 0.68
+  },
+  {
+    "id": 191,
+    "speaker": "blogger",
+    "text": "Hey.",
+    "source": "blogger",
+    "start": 42.255,
+    "end": 42.81,
+    "duration": 0.555
+  },
+  {
+    "id": 192,
+    "speaker": "blogger",
+    "text": "I love birch trees.",
+    "source": "friend1",
+    "start": 3.91,
+    "end": 5.75,
+    "duration": 1.85
+  },
+  {
+    "id": 193,
+    "speaker": "lead",
+    "text": "Yeah! They look like they belong in a painting.",
+    "source": "lead_a",
+    "start": 12.01,
+    "end": 14.665,
+    "duration": 2.655
+  },
+  {
+    "id": 204,
+    "speaker": "lead",
+    "text": "I don't think it's going to erupt any time soon.",
+    "source": "lead_a",
+    "start": 14.9,
+    "end": 17.115,
+    "duration": 2.215
+  },
+  {
+    "id": 205,
+    "speaker": "lead",
+    "text": "It's just cool.",
+    "source": "lead_a",
+    "start": 17.37,
+    "end": 18.38,
+    "duration": 1.01
+  },
+  {
+    "id": 207,
+    "speaker": "lead",
+    "text": "What?",
+    "source": "lead_a",
+    "start": 18.665,
+    "end": 19.12,
+    "duration": 0.455
+  },
+  {
+    "id": 209,
+    "speaker": "lead",
+    "text": "Where've you been hanging out, anyway?",
+    "source": "lead_a",
+    "start": 19.345,
+    "end": 20.93,
+    "duration": 1.585
+  },
+  {
+    "id": 210,
+    "speaker": "lead",
+    "text": "This stuff seems pretty out there.",
+    "source": "lead_a",
+    "start": 21.075,
+    "end": 22.93,
+    "duration": 1.855
+  },
+  {
+    "id": 214,
+    "speaker": "lead",
+    "text": "I worry about him. He's going down some deep rabbit holes.",
+    "source": "lead_a",
+    "start": 23.08,
+    "end": 26.565,
+    "duration": 3.485
+  },
+  {
+    "id": 215,
+    "speaker": "lead",
+    "text": "Spending too much time on weird corners of the internet.",
+    "source": "lead_a",
+    "start": 26.73,
+    "end": 29.78,
+    "duration": 3.05
+  },
+  {
+    "id": 219,
+    "speaker": "lead",
+    "text": "At least centralized platforms will leave less space for fringe conspiracy theories.",
+    "source": "lead_a",
+    "start": 29.97,
+    "end": 34.17,
+    "duration": 4.2
+  },
+  {
+    "id": 263,
+    "speaker": "lead",
+    "text": "I should check out the old forum.",
+    "source": "lead_a",
+    "start": 34.38,
+    "end": 36.0,
+    "duration": 1.62
+  },
+  {
+    "id": 264,
+    "speaker": "lead",
+    "text": "Oh, hey.",
+    "source": "lead_a",
+    "start": 36.24,
+    "end": 37.055,
+    "duration": 0.815
+  },
+  {
+    "id": 265,
+    "speaker": "lead",
+    "text": "This place is pretty quiet.",
+    "source": "lead_a",
+    "start": 37.28,
+    "end": 38.645,
+    "duration": 1.365
+  },
+  {
+    "id": 267,
+    "speaker": "lead",
+    "text": "What are you up to lately?",
+    "source": "lead_a",
+    "start": 38.965,
+    "end": 40.06,
+    "duration": 1.095
+  },
+  {
+    "id": 269,
+    "speaker": "lead",
+    "text": "Man, what weird communities are you hanging out in now?",
+    "source": "lead_a",
+    "start": 40.24,
+    "end": 43.38,
+    "duration": 3.14
+  },
+  {
+    "id": 271,
+    "speaker": "lead",
+    "text": "Huh? Everyone on my feed is talking about the Mars rover.",
+    "source": "lead_a",
+    "start": 43.505,
+    "end": 46.765,
+    "duration": 3.26
+  },
+  {
+    "id": 273,
+    "speaker": "blogger",
+    "text": "Everyone on my feed is talking about the Gorpman-Bleemer testimony.",
+    "source": "blogger",
+    "start": 43.2,
+    "end": 47.005,
+    "duration": 3.805
+  },
+  {
+    "id": 283,
+    "speaker": "lead",
+    "text": "Man, suddenly there are a million new websites filled with garbage text.",
+    "source": "lead_b",
+    "start": 0.0,
+    "end": 4.88,
+    "duration": 4.88
+  },
+  {
+    "id": 289,
+    "speaker": "lead",
+    "text": "Oh, great, more email.",
+    "source": "lead_b",
+    "start": 5.335,
+    "end": 7.625,
+    "duration": 2.29
+  },
+  {
+    "id": 294,
+    "speaker": "lead",
+    "text": "Claude Shannon calculated that English text has about 1 bit of information per letter.",
+    "source": "lead_b",
+    "start": 8.045,
+    "end": 12.775,
+    "duration": 4.73
+  },
+  {
+    "id": 297,
+    "speaker": "lead",
+    "text": "In a sense, each letter is a record of one yes/no decision you made.",
+    "source": "lead_b",
+    "start": 13.09,
+    "end": 17.82,
+    "duration": 4.73
+  },
+  {
+    "id": 298,
+    "speaker": "lead",
+    "text": "Writing is a receipt for your thoughts.",
+    "source": "lead_b",
+    "start": 18.17,
+    "end": 20.49,
+    "duration": 2.32
+  },
+  {
+    "id": 299,
+    "speaker": "lead",
+    "text": "When you produce a bunch of AI text and sign your name to it, it just makes text from you less valuable.",
+    "source": "lead_b",
+    "start": 20.855,
+    "end": 26.38,
+    "duration": 5.525
+  },
+  {
+    "id": 300,
+    "speaker": "lead",
+    "text": "Reading it won't help me understand your thoughts because they're not there.",
+    "source": "lead_b",
+    "start": 26.72,
+    "end": 30.115,
+    "duration": 3.395
+  },
+  {
+    "id": 301,
+    "speaker": "lead",
+    "text": "It's just work you had a bot assign me.",
+    "source": "lead_b",
+    "start": 30.455,
+    "end": 32.72,
+    "duration": 2.265
+  },
+  {
+    "id": 302,
+    "speaker": "lead",
+    "text": "When you get an AI email, how often would you rather just read the prompt they wrote to generate it?",
+    "source": "lead_b",
+    "start": 33.16,
+    "end": 37.925,
+    "duration": 4.765
+  },
+  {
+    "id": 307,
+    "speaker": "lead",
+    "text": "What are we even doing here?",
+    "source": "lead_b",
+    "start": 38.385,
+    "end": 39.96,
+    "duration": 1.575
+  },
+  {
+    "id": 312,
+    "speaker": "blogger",
+    "text": "Are any of these people even real?",
+    "source": "friend1",
+    "start": 6.39,
+    "end": 8.67,
+    "duration": 2.28
+  },
+  {
+    "id": 314,
+    "speaker": "lead",
+    "text": "Shhh.",
+    "source": "lead_b",
+    "start": 40.455,
+    "end": 41.21,
+    "duration": 0.755
+  },
+  {
+    "id": 316,
+    "speaker": "lead",
+    "text": "Oh wow.",
+    "source": "lead_b",
+    "start": 41.725,
+    "end": 43.08,
+    "duration": 1.355
+  },
+  {
+    "id": 318,
+    "speaker": "blogger",
+    "text": "She's not human.",
+    "source": "blogger",
+    "start": 47.355,
+    "end": 48.75,
+    "duration": 1.395
+  },
+  {
+    "id": 320,
+    "speaker": "lead",
+    "text": "I guess not? The trees are pretty.",
+    "source": "lead_b",
+    "start": 43.525,
+    "end": 46.12,
+    "duration": 2.595
+  },
+  {
+    "id": 339,
+    "speaker": "lead",
+    "text": "Honestly?",
+    "source": "lead_b",
+    "start": 46.58,
+    "end": 47.475,
+    "duration": 0.895
+  },
+  {
+    "id": 340,
+    "speaker": "lead",
+    "text": "I feel lonely.",
+    "source": "lead_b",
+    "start": 47.98,
+    "end": 49.025,
+    "duration": 1.045
+  },
+  {
+    "id": 350,
+    "speaker": "lead",
+    "text": "I dunno...",
+    "source": "lead_b",
+    "start": 49.605,
+    "end": 50.5,
+    "duration": 0.895
+  },
+  {
+    "id": 355,
+    "speaker": "lead",
+    "text": "...You're not my friend.",
+    "source": "lead_b",
+    "start": 50.845,
+    "end": 52.15,
+    "duration": 1.305
+  },
+  {
+    "id": 357,
+    "speaker": "lead",
+    "text": "I MISS MY FRIENDS.",
+    "source": "lead_b",
+    "start": 52.475,
+    "end": 54.22,
+    "duration": 1.745
+  },
+  {
+    "id": 362,
+    "speaker": "lead",
+    "text": "Hello?",
+    "source": "lead1",
+    "start": 17.035,
+    "end": 17.725,
+    "duration": 0.69
+  },
+  {
+    "id": 366,
+    "speaker": "blogger",
+    "text": "I can't believe this place is still around.",
+    "source": "blogger",
+    "start": 49.085,
+    "end": 51.58,
+    "duration": 2.495
+  },
+  {
+    "id": 369,
+    "speaker": "lead",
+    "text": "Yeah.",
+    "source": "lead_b",
+    "start": 54.555,
+    "end": 55.15,
+    "duration": 0.595
+  },
+  {
+    "id": 370,
+    "speaker": "lead",
+    "text": "I never thought I'd say this, but I miss internet strangers.",
+    "source": "lead_b",
+    "start": 55.54,
+    "end": 59.27,
+    "duration": 3.73
+  },
+  {
+    "id": 371,
+    "speaker": "lead",
+    "text": "I miss seeing a cool person online and thinking \u201cWow, I want to learn more about them!\u201d",
+    "source": "lead_b",
+    "start": 59.615,
+    "end": 64.08,
+    "duration": 4.465
+  },
+  {
+    "id": 372,
+    "speaker": "lead",
+    "text": "Now when I see a random account, I basically assume it's fake unless I know them IRL.",
+    "source": "lead_b",
+    "start": 64.315,
+    "end": 68.925,
+    "duration": 4.61
+  },
+  {
+    "id": 374,
+    "speaker": "lead",
+    "text": "Yeah. LLMs know so much but I know who my friends are.",
+    "source": "lead_b",
+    "start": 69.29,
+    "end": 73.605,
+    "duration": 4.315
+  },
+  {
+    "id": 375,
+    "speaker": "lead",
+    "text": "I wish there was some way to extend that to friends of friends, to figure out whether I'm talking to someone real.",
+    "source": "lead_b",
+    "start": 73.865,
+    "end": 78.935,
+    "duration": 5.07
+  },
+  {
+    "id": 393,
+    "speaker": "lead",
+    "text": "Hi.",
+    "source": "lead_b",
+    "start": 79.395,
+    "end": 79.95,
+    "duration": 0.555
+  },
+  {
+    "id": 395,
+    "speaker": "lead",
+    "text": "Where do you live? I'm in Boston.",
+    "source": "lead_b",
+    "start": 80.41,
+    "end": 82.265,
+    "duration": 1.855
+  },
+  {
+    "id": 400,
+    "speaker": "lead",
+    "text": "What's Ontario like?",
+    "source": "lead1",
+    "start": 21.31,
+    "end": 22.615,
+    "duration": 1.31
+  },
+  {
+    "id": 403,
+    "speaker": "lead",
+    "text": "Ooh, jealous!",
+    "source": "lead1",
+    "start": 23.0,
+    "end": 24.71,
+    "duration": 1.725
+  }
+]

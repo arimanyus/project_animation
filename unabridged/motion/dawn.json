@@ -1,0 +1,211 @@
+{
+  "endpoint_id": "alibaba/happy-wan/image-to-video",
+  "cap_usd": 2.4,
+  "seconds": 48,
+  "resolution": "720p",
+  "aspect_ratio": "9:16",
+  "audio": false,
+  "jobs": [
+    {
+      "name": "ask",
+      "seconds": 5,
+      "source": "pilot/picks/summer/ask.png",
+      "index": 0,
+      "status": "completed",
+      "prompt": "Static locked camera. Already looking over his shoulder, the boy asks a short question with two small lip movements, then closes his lips and listens, holding his gaze and pose. Restrained Japanese anime drawings, original hand-painted textures and fixed background. No zoom, pan, morph, roll, shift, transition, text or flicker.",
+      "quote_usd": 0.25,
+      "charge_usd": 0.25,
+      "file": "ask.mp4",
+      "trim_seconds": [
+        0,
+        5
+      ],
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 720,
+        "height": 1280,
+        "r_frame_rate": "24/1",
+        "duration": "5.041667",
+        "nb_frames": "121"
+      },
+      "peak_estimated_translation_px": 1.56,
+      "peak_estimated_scale_change_pct": 0.04
+    },
+    {
+      "name": "dial",
+      "seconds": 6,
+      "source": "pilot/picks/summer/desk.png",
+      "index": 1,
+      "status": "completed",
+      "prompt": "Static locked camera. The seated boy presses one key with his fingertip. The dark CRT screen smoothly lights up to an even blank paper white within its bezel, then stays steadily white. Boy holds his pose. Restrained Japanese anime drawings, original hand-painted textures and fixed background. No zoom, pan, morph, roll, shift, transition, text, graphics or flicker.",
+      "quote_usd": 0.3,
+      "charge_usd": 0.3,
+      "file": "dial.mp4",
+      "trim_seconds": [
+        0,
+        6
+      ],
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 720,
+        "height": 1280,
+        "r_frame_rate": "24/1",
+        "duration": "6.041667",
+        "nb_frames": "145"
+      },
+      "peak_estimated_translation_px": 0.48,
+      "peak_estimated_scale_change_pct": 0.06
+    },
+    {
+      "name": "glass",
+      "seconds": 4,
+      "source": "unabridged/rooms/018.png",
+      "index": 2,
+      "status": "completed",
+      "prompt": "Static locked camera. Only the glass face of the CRT changes: it smoothly brightens to pure blank paper white in the first second and holds solid white inside the bezel. Everything else remains perfectly still. Restrained Japanese anime drawings, original hand-painted textures and fixed background. No zoom, pan, morph, roll, shift, transition, text, graphics or flicker.",
+      "quote_usd": 0.2,
+      "charge_usd": 0.2,
+      "file": "glass.mp4",
+      "trim_seconds": [
+        0,
+        4
+      ],
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 720,
+        "height": 1280,
+        "r_frame_rate": "24/1",
+        "duration": "4.041667",
+        "nb_frames": "97"
+      },
+      "peak_estimated_translation_px": 0.12,
+      "peak_estimated_scale_change_pct": 0.01
+    },
+    {
+      "name": "recipe",
+      "seconds": 10,
+      "source": "unabridged/rooms/002.png",
+      "index": 3,
+      "status": "completed",
+      "prompt": "Static locked camera. Cheek resting on her hand, the girl types lightly with her other fingertips and smiles with quiet delight. She blinks once and lowers her eyes to the keys. Fine rain falls outside, the orange cat stays perched. Restrained Japanese anime drawings, original hand-painted textures and fixed background. No zoom, pan, morph, roll, shift, transition, text or flicker.",
+      "quote_usd": 0.5,
+      "charge_usd": 0.5,
+      "file": "recipe.mp4",
+      "trim_seconds": [
+        0,
+        10
+      ],
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 720,
+        "height": 1280,
+        "r_frame_rate": "24/1",
+        "duration": "10.041667",
+        "nb_frames": "241"
+      },
+      "peak_estimated_translation_px": 0.95,
+      "peak_estimated_scale_change_pct": 0.07
+    },
+    {
+      "name": "night",
+      "seconds": 6,
+      "source": "unabridged/rooms/010.png",
+      "index": 4,
+      "status": "completed",
+      "prompt": "Static locked camera. The boy keeps his cheek in his palm, looking at the monitor. His fingertip clicks the mouse once, then a small shy closed-mouth smile appears and holds. Restrained Japanese anime drawings, original hand-painted textures and fixed background. No zoom, pan, morph, roll, shift, transition, text or flicker.",
+      "quote_usd": 0.3,
+      "charge_usd": 0.3,
+      "file": "night.mp4",
+      "trim_seconds": [
+        0,
+        6
+      ],
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 720,
+        "height": 1280,
+        "r_frame_rate": "24/1",
+        "duration": "6.041667",
+        "nb_frames": "145"
+      },
+      "peak_estimated_translation_px": 0.45,
+      "peak_estimated_scale_change_pct": 0.02
+    },
+    {
+      "name": "window",
+      "seconds": 5,
+      "source": "unabridged/rooms/014.png",
+      "index": 5,
+      "status": "completed",
+      "prompt": "Static locked camera. The girl holds her exact profile, chin resting on her hand. One soft blink, then a tiny closed-mouth smile at the corner of her lips. Her gaze stays to the right. Restrained Japanese anime drawings, original hand-painted textures and fixed background. No zoom, pan, morph, roll, shift, transition, text or flicker.",
+      "quote_usd": 0.25,
+      "charge_usd": 0.25,
+      "file": "window.mp4",
+      "trim_seconds": [
+        0,
+        5
+      ],
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 720,
+        "height": 1280,
+        "r_frame_rate": "24/1",
+        "duration": "5.041667",
+        "nb_frames": "121"
+      },
+      "peak_estimated_translation_px": 1.18,
+      "peak_estimated_scale_change_pct": 0.09
+    },
+    {
+      "name": "bugs",
+      "seconds": 12,
+      "source": "pilot/picks/film/firefly.png",
+      "index": 6,
+      "status": "completed",
+      "prompt": "Static locked camera. The boy remains still, seen from behind with palm cupped. A few tiny pinpoints of soft yellow-green firefly light lift slowly from his palm one by one and float upward separately into the dusk. Subtle grass movement. Restrained Japanese anime drawings, original hand-painted textures and fixed background. No zoom, pan, morph, roll, shift, transition, text or flicker.",
+      "quote_usd": 0.6,
+      "charge_usd": 0.6,
+      "file": "bugs.mp4",
+      "trim_seconds": [
+        0,
+        12
+      ],
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 720,
+        "height": 1280,
+        "r_frame_rate": "24/1",
+        "duration": "12.041667",
+        "nb_frames": "289"
+      },
+      "peak_estimated_translation_px": 0.1,
+      "peak_estimated_scale_change_pct": 0.02
+    }
+  ],
+  "quote_usd": 2.4,
+  "edit_note": "Keep frames 0 through (24 * requested seconds - 1) inclusive for each original. All clips contain one additional endpoint frame. Trim times are in seconds, end exclusive.",
+  "review": {
+    "ask": "Small lip movements; lips closed and listening from about 3.5s.",
+    "dial": "Screen brightens at about 2.3s and holds blank warm white from 3.25s.",
+    "glass": "Rapid illumination between 0.5 and 0.75s. Use 0.8s onward for a white-to-white cut from dial.",
+    "recipe": "Broad initial smile softens; gaze lowers in the last third. Cat stays perched.",
+    "night": "Subtle mouse finger movement, smile visible by 4.3s.",
+    "window": "Gaze dips slightly as the smile forms in the final 1.5s.",
+    "bugs": "Small points of light rise above the cupped palm; strongest in the second half.",
+    "drift": "Feature tracking every 0.25s relative to the first frame: estimated global translation under 1.6 pixels and scale change under 0.1% throughout sampled frames."
+  },
+  "rate_usd_per_second": 0.05,
+  "pricing_source": "fal_request_estimate",
+  "confidence": "exact",
+  "priced_at": "account",
+  "percent_discount": 50,
+  "charge_usd": 2.4,
+  "charge_basis": "Successful jobs at exact account quotes. No separate invoice or charge field returned by fal."
+}

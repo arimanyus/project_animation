@@ -1,0 +1,34 @@
+{
+  "role": "ontario",
+  "name": "Jason",
+  "voice_id": "ddInHvnsYt4CIfy3fYLV",
+  "estimate": 14.5,
+  "charged": 14.500000000000002,
+  "model": "eleven_v4",
+  "words": [
+    {
+      "text": "[warmly]",
+      "type": "word",
+      "start": 0.0,
+      "end": 0.2
+    },
+    {
+      "text": "Hey.",
+      "type": "word",
+      "start": 0.24,
+      "end": 0.84
+    },
+    {
+      "text": "[pause]",
+      "type": "word",
+      "start": 0.88,
+      "end": 1.68
+    },
+    {
+      "text": "Ottawa.",
+      "type": "word",
+      "start": 1.76,
+      "end": 2.56
+    }
+  ]
+}

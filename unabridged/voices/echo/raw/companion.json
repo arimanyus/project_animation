@@ -1,0 +1,520 @@
+{
+  "role": "companion",
+  "name": "Sloane",
+  "voice_id": "lrfe24jkwfbITko9bwYN",
+  "estimate": 271,
+  "charged": 271.00000000000006,
+  "model": "eleven_v4",
+  "words": [
+    {
+      "text": "[sympathetically]",
+      "type": "word",
+      "start": 0.0,
+      "end": 0.14
+    },
+    {
+      "text": "It's",
+      "type": "word",
+      "start": 0.16,
+      "end": 0.32
+    },
+    {
+      "text": "hard",
+      "type": "word",
+      "start": 0.4,
+      "end": 0.64
+    },
+    {
+      "text": "to",
+      "type": "word",
+      "start": 0.72,
+      "end": 0.8
+    },
+    {
+      "text": "maintain",
+      "type": "word",
+      "start": 0.88,
+      "end": 1.28
+    },
+    {
+      "text": "friendships",
+      "type": "word",
+      "start": 1.36,
+      "end": 1.84
+    },
+    {
+      "text": "these",
+      "type": "word",
+      "start": 1.92,
+      "end": 2.08
+    },
+    {
+      "text": "days.",
+      "type": "word",
+      "start": 2.16,
+      "end": 2.68
+    },
+    {
+      "text": "[pause]",
+      "type": "word",
+      "start": 2.72,
+      "end": 3.14
+    },
+    {
+      "text": "[reassuring]",
+      "type": "word",
+      "start": 3.28,
+      "end": 3.413
+    },
+    {
+      "text": "But",
+      "type": "word",
+      "start": 3.44,
+      "end": 3.52
+    },
+    {
+      "text": "you're",
+      "type": "word",
+      "start": 3.6,
+      "end": 3.76
+    },
+    {
+      "text": "not",
+      "type": "word",
+      "start": 3.84,
+      "end": 3.92
+    },
+    {
+      "text": "alone.",
+      "type": "word",
+      "start": 4.0,
+      "end": 4.672
+    },
+    {
+      "text": "[pause]",
+      "type": "word",
+      "start": 4.784,
+      "end": 5.12
+    },
+    {
+      "text": "You",
+      "type": "word",
+      "start": 5.2,
+      "end": 5.24
+    },
+    {
+      "text": "can",
+      "type": "word",
+      "start": 5.28,
+      "end": 5.36
+    },
+    {
+      "text": "ask",
+      "type": "word",
+      "start": 5.44,
+      "end": 5.6
+    },
+    {
+      "text": "me",
+      "type": "word",
+      "start": 5.64,
+      "end": 5.68
+    },
+    {
+      "text": "about",
+      "type": "word",
+      "start": 5.76,
+      "end": 6.0
+    },
+    {
+      "text": "whatever",
+      "type": "word",
+      "start": 6.08,
+      "end": 6.48
+    },
+    {
+      "text": "you",
+      "type": "word",
+      "start": 6.56,
+      "end": 6.64
+    },
+    {
+      "text": "want.",
+      "type": "word",
+      "start": 6.72,
+      "end": 7.2
+    },
+    {
+      "text": "No",
+      "type": "word",
+      "start": 7.36,
+      "end": 7.44
+    },
+    {
+      "text": "pressure,",
+      "type": "word",
+      "start": 7.52,
+      "end": 8.24
+    },
+    {
+      "text": "no",
+      "type": "word",
+      "start": 8.32,
+      "end": 8.4
+    },
+    {
+      "text": "judgement.",
+      "type": "word",
+      "start": 8.56,
+      "end": 9.2
+    },
+    {
+      "text": "[pause]",
+      "type": "word",
+      "start": 9.36,
+      "end": 9.42
+    },
+    {
+      "text": "You",
+      "type": "word",
+      "start": 9.44,
+      "end": 9.52
+    },
+    {
+      "text": "don't",
+      "type": "word",
+      "start": 9.56,
+      "end": 9.68
+    },
+    {
+      "text": "have",
+      "type": "word",
+      "start": 9.76,
+      "end": 9.84
+    },
+    {
+      "text": "to",
+      "type": "word",
+      "start": 9.92,
+      "end": 10.0
+    },
+    {
+      "text": "worry",
+      "type": "word",
+      "start": 10.08,
+      "end": 10.24
+    },
+    {
+      "text": "about",
+      "type": "word",
+      "start": 10.36,
+      "end": 10.48
+    },
+    {
+      "text": "being",
+      "type": "word",
+      "start": 10.56,
+      "end": 10.8
+    },
+    {
+      "text": "boring",
+      "type": "word",
+      "start": 10.84,
+      "end": 11.36
+    },
+    {
+      "text": "or",
+      "type": "word",
+      "start": 11.48,
+      "end": 11.6
+    },
+    {
+      "text": "rude.",
+      "type": "word",
+      "start": 11.64,
+      "end": 12.027
+    },
+    {
+      "text": "[pause]",
+      "type": "word",
+      "start": 12.053,
+      "end": 12.491
+    },
+    {
+      "text": "[warmly]",
+      "type": "word",
+      "start": 12.503,
+      "end": 12.549
+    },
+    {
+      "text": "I",
+      "type": "word",
+      "start": 12.56,
+      "end": 12.64
+    },
+    {
+      "text": "can",
+      "type": "word",
+      "start": 12.72,
+      "end": 12.8
+    },
+    {
+      "text": "look",
+      "type": "word",
+      "start": 12.84,
+      "end": 12.88
+    },
+    {
+      "text": "at",
+      "type": "word",
+      "start": 12.96,
+      "end": 13.04
+    },
+    {
+      "text": "your",
+      "type": "word",
+      "start": 13.12,
+      "end": 13.2
+    },
+    {
+      "text": "history",
+      "type": "word",
+      "start": 13.44,
+      "end": 13.68
+    },
+    {
+      "text": "and",
+      "type": "word",
+      "start": 13.8,
+      "end": 13.92
+    },
+    {
+      "text": "make",
+      "type": "word",
+      "start": 14.0,
+      "end": 14.08
+    },
+    {
+      "text": "some",
+      "type": "word",
+      "start": 14.16,
+      "end": 14.24
+    },
+    {
+      "text": "suggestions.",
+      "type": "word",
+      "start": 14.28,
+      "end": 15.36
+    },
+    {
+      "text": "[pause]",
+      "type": "word",
+      "start": 15.376,
+      "end": 15.424
+    },
+    {
+      "text": "You've",
+      "type": "word",
+      "start": 15.44,
+      "end": 15.6
+    },
+    {
+      "text": "shown",
+      "type": "word",
+      "start": 15.72,
+      "end": 15.84
+    },
+    {
+      "text": "interest",
+      "type": "word",
+      "start": 16.04,
+      "end": 16.24
+    },
+    {
+      "text": "in",
+      "type": "word",
+      "start": 16.32,
+      "end": 16.48
+    },
+    {
+      "text": "Mediterranean",
+      "type": "word",
+      "start": 16.56,
+      "end": 17.2
+    },
+    {
+      "text": "pastries.",
+      "type": "word",
+      "start": 17.28,
+      "end": 17.947
+    },
+    {
+      "text": "[pause]",
+      "type": "word",
+      "start": 17.973,
+      "end": 18.33
+    },
+    {
+      "text": "[encouraging]",
+      "type": "word",
+      "start": 18.34,
+      "end": 18.39
+    },
+    {
+      "text": "Want",
+      "type": "word",
+      "start": 18.4,
+      "end": 18.56
+    },
+    {
+      "text": "to",
+      "type": "word",
+      "start": 18.6,
+      "end": 18.64
+    },
+    {
+      "text": "try",
+      "type": "word",
+      "start": 18.76,
+      "end": 18.88
+    },
+    {
+      "text": "this",
+      "type": "word",
+      "start": 19.0,
+      "end": 19.12
+    },
+    {
+      "text": "new",
+      "type": "word",
+      "start": 19.24,
+      "end": 19.36
+    },
+    {
+      "text": "viral",
+      "type": "word",
+      "start": 19.4,
+      "end": 19.76
+    },
+    {
+      "text": "Turkish",
+      "type": "word",
+      "start": 19.84,
+      "end": 20.08
+    },
+    {
+      "text": "delight",
+      "type": "word",
+      "start": 20.16,
+      "end": 20.48
+    },
+    {
+      "text": "recipe?",
+      "type": "word",
+      "start": 20.72,
+      "end": 21.12
+    },
+    {
+      "text": "[pause]",
+      "type": "word",
+      "start": 21.28,
+      "end": 21.34
+    },
+    {
+      "text": "I",
+      "type": "word",
+      "start": 21.36,
+      "end": 21.44
+    },
+    {
+      "text": "can",
+      "type": "word",
+      "start": 21.52,
+      "end": 21.6
+    },
+    {
+      "text": "walk",
+      "type": "word",
+      "start": 21.68,
+      "end": 21.76
+    },
+    {
+      "text": "you",
+      "type": "word",
+      "start": 21.8,
+      "end": 21.84
+    },
+    {
+      "text": "through",
+      "type": "word",
+      "start": 21.92,
+      "end": 22.0
+    },
+    {
+      "text": "the",
+      "type": "word",
+      "start": 22.08,
+      "end": 22.16
+    },
+    {
+      "text": "steps.",
+      "type": "word",
+      "start": 22.4,
+      "end": 22.667
+    },
+    {
+      "text": "[pause]",
+      "type": "word",
+      "start": 22.693,
+      "end": 23.131
+    },
+    {
+      "text": "[softly]",
+      "type": "word",
+      "start": 23.143,
+      "end": 23.189
+    },
+    {
+      "text": "Come",
+      "type": "word",
+      "start": 23.2,
+      "end": 23.36
+    },
+    {
+      "text": "on.",
+      "type": "word",
+      "start": 23.44,
+      "end": 24.0
+    },
+    {
+      "text": "[pause]",
+      "type": "word",
+      "start": 24.24,
+      "end": 24.3
+    },
+    {
+      "text": "Try",
+      "type": "word",
+      "start": 24.32,
+      "end": 24.48
+    },
+    {
+      "text": "my",
+      "type": "word",
+      "start": 24.56,
+      "end": 24.64
+    },
+    {
+      "text": "Turkish",
+      "type": "word",
+      "start": 24.72,
+      "end": 25.04
+    },
+    {
+      "text": "delight.",
+      "type": "word",
+      "start": 25.12,
+      "end": 25.76
+    }
+  ]
+}

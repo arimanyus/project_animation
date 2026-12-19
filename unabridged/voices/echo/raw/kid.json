@@ -1,0 +1,478 @@
+{
+  "role": "kid",
+  "name": "Valf",
+  "voice_id": "loY1uopAz31XyhAEhNSa",
+  "estimate": 248.5,
+  "charged": 248.50000000000003,
+  "model": "eleven_v4",
+  "words": [
+    {
+      "text": "[friendly]",
+      "type": "word",
+      "start": 0.0,
+      "end": 0.064
+    },
+    {
+      "text": "Hi!",
+      "type": "word",
+      "start": 0.08,
+      "end": 0.6
+    },
+    {
+      "text": "[pause]",
+      "type": "word",
+      "start": 0.64,
+      "end": 1.08
+    },
+    {
+      "text": "[curious]",
+      "type": "word",
+      "start": 1.12,
+      "end": 1.36
+    },
+    {
+      "text": "What's",
+      "type": "word",
+      "start": 1.44,
+      "end": 1.84
+    },
+    {
+      "text": "A",
+      "type": "word",
+      "start": 2.0,
+      "end": 2.08
+    },
+    {
+      "text": "S",
+      "type": "word",
+      "start": 2.4,
+      "end": 2.52
+    },
+    {
+      "text": "L?",
+      "type": "word",
+      "start": 2.64,
+      "end": 3.16
+    },
+    {
+      "text": "[pause]",
+      "type": "word",
+      "start": 3.44,
+      "end": 3.5
+    },
+    {
+      "text": "Location?",
+      "type": "word",
+      "start": 3.52,
+      "end": 4.44
+    },
+    {
+      "text": "[pause]",
+      "type": "word",
+      "start": 4.64,
+      "end": 4.667
+    },
+    {
+      "text": "[amazed]",
+      "type": "word",
+      "start": 4.676,
+      "end": 4.711
+    },
+    {
+      "text": "Oh",
+      "type": "word",
+      "start": 4.72,
+      "end": 4.96
+    },
+    {
+      "text": "wow.",
+      "type": "word",
+      "start": 5.12,
+      "end": 5.84
+    },
+    {
+      "text": "What's",
+      "type": "word",
+      "start": 6.0,
+      "end": 6.24
+    },
+    {
+      "text": "California",
+      "type": "word",
+      "start": 6.56,
+      "end": 6.88
+    },
+    {
+      "text": "like?",
+      "type": "word",
+      "start": 7.04,
+      "end": 7.4
+    },
+    {
+      "text": "[pause]",
+      "type": "word",
+      "start": 7.44,
+      "end": 7.84
+    },
+    {
+      "text": "[innocently]",
+      "type": "word",
+      "start": 7.92,
+      "end": 8.149
+    },
+    {
+      "text": "11.",
+      "type": "word",
+      "start": 8.194,
+      "end": 8.66
+    },
+    {
+      "text": "[pause]",
+      "type": "word",
+      "start": 8.76,
+      "end": 8.983
+    },
+    {
+      "text": "[warmly]",
+      "type": "word",
+      "start": 9.006,
+      "end": 9.097
+    },
+    {
+      "text": "Hey,",
+      "type": "word",
+      "start": 9.12,
+      "end": 9.64
+    },
+    {
+      "text": "nice",
+      "type": "word",
+      "start": 9.76,
+      "end": 10.0
+    },
+    {
+      "text": "to",
+      "type": "word",
+      "start": 10.04,
+      "end": 10.08
+    },
+    {
+      "text": "meet",
+      "type": "word",
+      "start": 10.16,
+      "end": 10.4
+    },
+    {
+      "text": "you.",
+      "type": "word",
+      "start": 10.48,
+      "end": 10.88
+    },
+    {
+      "text": "[pause]",
+      "type": "word",
+      "start": 11.04,
+      "end": 11.28
+    },
+    {
+      "text": "[disappointed]",
+      "type": "word",
+      "start": 11.36,
+      "end": 11.573
+    },
+    {
+      "text": "Never",
+      "type": "word",
+      "start": 11.627,
+      "end": 11.68
+    },
+    {
+      "text": "mind.",
+      "type": "word",
+      "start": 11.76,
+      "end": 12.44
+    },
+    {
+      "text": "[pause]",
+      "type": "word",
+      "start": 12.64,
+      "end": 12.667
+    },
+    {
+      "text": "[excited]",
+      "type": "word",
+      "start": 12.676,
+      "end": 12.711
+    },
+    {
+      "text": "Oh",
+      "type": "word",
+      "start": 12.72,
+      "end": 12.96
+    },
+    {
+      "text": "wow!",
+      "type": "word",
+      "start": 13.12,
+      "end": 13.72
+    },
+    {
+      "text": "Can",
+      "type": "word",
+      "start": 13.84,
+      "end": 13.92
+    },
+    {
+      "text": "I",
+      "type": "word",
+      "start": 14.0,
+      "end": 14.08
+    },
+    {
+      "text": "save",
+      "type": "word",
+      "start": 14.16,
+      "end": 14.4
+    },
+    {
+      "text": "it?",
+      "type": "word",
+      "start": 14.48,
+      "end": 14.8
+    },
+    {
+      "text": "[pause]",
+      "type": "word",
+      "start": 14.96,
+      "end": 15.08
+    },
+    {
+      "text": "Oooh,",
+      "type": "word",
+      "start": 15.12,
+      "end": 15.8
+    },
+    {
+      "text": "neat!",
+      "type": "word",
+      "start": 15.92,
+      "end": 16.68
+    },
+    {
+      "text": "[pause]",
+      "type": "word",
+      "start": 16.88,
+      "end": 17.0
+    },
+    {
+      "text": "[shyly]",
+      "type": "word",
+      "start": 17.04,
+      "end": 17.383
+    },
+    {
+      "text": "Hi.",
+      "type": "word",
+      "start": 17.451,
+      "end": 17.76
+    },
+    {
+      "text": "[pause]",
+      "type": "word",
+      "start": 18.0,
+      "end": 18.18
+    },
+    {
+      "text": "I",
+      "type": "word",
+      "start": 18.24,
+      "end": 18.28
+    },
+    {
+      "text": "don't",
+      "type": "word",
+      "start": 18.32,
+      "end": 18.48
+    },
+    {
+      "text": "know",
+      "type": "word",
+      "start": 18.52,
+      "end": 18.56
+    },
+    {
+      "text": "what",
+      "type": "word",
+      "start": 18.64,
+      "end": 18.72
+    },
+    {
+      "text": "that",
+      "type": "word",
+      "start": 18.8,
+      "end": 18.96
+    },
+    {
+      "text": "is.",
+      "type": "word",
+      "start": 19.04,
+      "end": 19.64
+    },
+    {
+      "text": "[pause]",
+      "type": "word",
+      "start": 19.84,
+      "end": 19.96
+    },
+    {
+      "text": "[nervous]",
+      "type": "word",
+      "start": 20.0,
+      "end": 20.064
+    },
+    {
+      "text": "No,",
+      "type": "word",
+      "start": 20.08,
+      "end": 20.64
+    },
+    {
+      "text": "I",
+      "type": "word",
+      "start": 20.8,
+      "end": 20.84
+    },
+    {
+      "text": "don't",
+      "type": "word",
+      "start": 20.88,
+      "end": 21.0
+    },
+    {
+      "text": "want",
+      "type": "word",
+      "start": 21.04,
+      "end": 21.12
+    },
+    {
+      "text": "to",
+      "type": "word",
+      "start": 21.16,
+      "end": 21.2
+    },
+    {
+      "text": "get",
+      "type": "word",
+      "start": 21.28,
+      "end": 21.36
+    },
+    {
+      "text": "in",
+      "type": "word",
+      "start": 21.44,
+      "end": 21.52
+    },
+    {
+      "text": "trouble.",
+      "type": "word",
+      "start": 21.6,
+      "end": 22.2
+    },
+    {
+      "text": "[pause]",
+      "type": "word",
+      "start": 22.4,
+      "end": 22.46
+    },
+    {
+      "text": "[disgusted]",
+      "type": "word",
+      "start": 22.48,
+      "end": 22.594
+    },
+    {
+      "text": "Oh",
+      "type": "word",
+      "start": 22.617,
+      "end": 22.64
+    },
+    {
+      "text": "my",
+      "type": "word",
+      "start": 22.72,
+      "end": 23.04
+    },
+    {
+      "text": "God,",
+      "type": "word",
+      "start": 23.12,
+      "end": 23.72
+    },
+    {
+      "text": "ewwww!",
+      "type": "word",
+      "start": 23.84,
+      "end": 24.84
+    },
+    {
+      "text": "[pause]",
+      "type": "word",
+      "start": 25.04,
+      "end": 25.1
+    },
+    {
+      "text": "[flatly]",
+      "type": "word",
+      "start": 25.12,
+      "end": 25.184
+    },
+    {
+      "text": "No.",
+      "type": "word",
+      "start": 25.2,
+      "end": 25.8
+    },
+    {
+      "text": "[pause]",
+      "type": "word",
+      "start": 26.0,
+      "end": 26.048
+    },
+    {
+      "text": "[annoyed]",
+      "type": "word",
+      "start": 26.064,
+      "end": 26.144
+    },
+    {
+      "text": "No!",
+      "type": "word",
+      "start": 26.16,
+      "end": 26.8
+    },
+    {
+      "text": "[pause]",
+      "type": "word",
+      "start": 26.96,
+      "end": 27.013
+    },
+    {
+      "text": "[delighted]",
+      "type": "word",
+      "start": 27.031,
+      "end": 27.102
+    },
+    {
+      "text": "Ooh,",
+      "type": "word",
+      "start": 27.12,
+      "end": 27.6
+    },
+    {
+      "text": "thanks!",
+      "type": "word",
+      "start": 27.68,
+      "end": 28.48
+    }
+  ]
+}

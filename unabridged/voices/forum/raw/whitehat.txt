@@ -1,0 +1,45 @@
+[matter of fact] Sending encrypted messages over public channels requires a shared secret password.
+[pause]
+[dryly] Scram, Microsoft kid.
+[pause]
+[warmly] Better. Come on in.
+[pause]
+Oh, you again. Welcome back.
+[pause]
+[amused] Those later books did get weird.
+[pause]
+[optimistic] It's gonna be the future of email!
+[pause]
+[firmly] Absolutely not. Get Firefox or get lost.
+[pause]
+[wistful] At least the internet still has weird corners.
+[pause]
+Everything is getting devoured by a few closed-source platforms.
+[pause]
+[reluctantly] I guess...
+[pause]
+[dryly] I don't touch those evil corporate platforms.
+[pause]
+My feed uses a new open-source federated system I'm developing.
+[pause]
+[deadpan] So far it's just me, but I'm very active.
+[pause]
+[intrigued] You need a distributed system for verifying identity and transferring trust?
+[pause]
+[quietly excited] I've been waiting for this moment for 30 long years.
+[pause]
+For decades, my protocols have been a solution in search of a problem.
+[pause]
+[slowly] And finally,
+[pause]
+[satisfied] We have a problem.
+[pause]
+[patiently] Okay, we've distributed the clients. Now we sign the keys of the people we know, to vouch for their identities.
+[pause]
+Then we create cryptographically secure links...
+[pause]
+[warmly] ...to the people we trust...
+[pause]
+...and to some of the people they trust...
+[pause]
+...until we build a net.

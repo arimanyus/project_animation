@@ -1,0 +1,287 @@
+{
+  "endpoint_id": "alibaba/happy-wan/image-to-video",
+  "cap_usd": 2.8,
+  "seconds": 56,
+  "resolution": "720p",
+  "aspect_ratio": "9:16",
+  "audio": false,
+  "rate_usd_per_second": 0.05,
+  "pricing_source": "fal_request_estimate",
+  "confidence": "exact",
+  "priced_at": "account",
+  "percent_discount": 50,
+  "quote_usd": 2.8,
+  "jobs": [
+    {
+      "name": "arrive",
+      "seconds": 7,
+      "source": "unabridged/plates/029.png",
+      "index": 0,
+      "status": "completed",
+      "prompt": "Absolute camera lock. Fixed wide composition. The small figure in red at lower right takes slow alternating steps away from us up the bridge toward the treehouse. Loose pages drift gently. Bridge and tree stay anchored. Restrained anime, original hand-painted frame textures. No zoom, pan, wobble, roll, morphing, text artifacts, flicker or cuts.",
+      "quote_usd": 0.35,
+      "charge_usd": 0.35,
+      "file": "arrive.mp4",
+      "trim_seconds": [
+        0,
+        7
+      ],
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 720,
+        "height": 1280,
+        "r_frame_rate": "24/1",
+        "duration": "7.041667",
+        "nb_frames": "169"
+      },
+      "decoded_frames": 169,
+      "drift": {
+        "samples": 29,
+        "max_center_px": 0.508,
+        "max_scale_delta_pct": 0.066,
+        "max_rotation_deg": 0.027,
+        "min_inliers": 400
+      }
+    },
+    {
+      "name": "club",
+      "seconds": 8,
+      "source": "unabridged/plates/018.png",
+      "index": 1,
+      "status": "completed",
+      "prompt": "Absolute camera lock. The four readers settle quietly around the books, tiny shifts and blinks. The reader in white gently turns a single page, then everyone reads in stillness. Fixed room and window. Restrained anime, original hand-painted frame textures. No zoom, pan, wobble, roll, morphing, text artifacts, flicker or cuts.",
+      "quote_usd": 0.4,
+      "charge_usd": 0.4,
+      "file": "club.mp4",
+      "trim_seconds": [
+        0,
+        8
+      ],
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 720,
+        "height": 1280,
+        "r_frame_rate": "24/1",
+        "duration": "8.041667",
+        "nb_frames": "193"
+      },
+      "decoded_frames": 193,
+      "drift": {
+        "samples": 33,
+        "max_center_px": 0.108,
+        "max_scale_delta_pct": 0.012,
+        "max_rotation_deg": 0.003,
+        "min_inliers": 579
+      }
+    },
+    {
+      "name": "meet",
+      "seconds": 5,
+      "source": "unabridged/plates/077.png",
+      "index": 2,
+      "status": "completed",
+      "prompt": "Absolute camera lock. Beneath the birches the two exchange shy polite greetings: he dips his head slightly, she returns a small nod, they look up at one another. Feet planted, suitcase still, fixed background. Restrained anime, original hand-painted frame textures. No zoom, pan, wobble, roll, morphing, text artifacts, flicker or cuts.",
+      "quote_usd": 0.25,
+      "charge_usd": 0.25,
+      "file": "meet.mp4",
+      "trim_seconds": [
+        0,
+        5
+      ],
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 720,
+        "height": 1280,
+        "r_frame_rate": "24/1",
+        "duration": "5.041667",
+        "nb_frames": "121"
+      },
+      "decoded_frames": 121,
+      "drift": {
+        "samples": 21,
+        "max_center_px": 0.112,
+        "max_scale_delta_pct": 0.007,
+        "max_rotation_deg": 0.023,
+        "min_inliers": 528
+      }
+    },
+    {
+      "name": "spring",
+      "seconds": 7,
+      "source": "unabridged/plates/184.png",
+      "index": 3,
+      "status": "completed",
+      "prompt": "Absolute camera lock. Soft white steam steadily curls up and right from the Yellowstone hot spring. The solitary man remains completely still with his back to us. Only steam moves; landscape fixed. Restrained anime, original hand-painted frame textures. No zoom, pan, wobble, roll, morphing, text artifacts, flicker or cuts.",
+      "quote_usd": 0.35,
+      "charge_usd": 0.35,
+      "file": "spring.mp4",
+      "trim_seconds": [
+        0,
+        7
+      ],
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 720,
+        "height": 1280,
+        "r_frame_rate": "24/1",
+        "duration": "7.041667",
+        "nb_frames": "169"
+      },
+      "decoded_frames": 169,
+      "drift": {
+        "samples": 29,
+        "max_center_px": 0.13,
+        "max_scale_delta_pct": 0.012,
+        "max_rotation_deg": 0.009,
+        "min_inliers": 570
+      }
+    },
+    {
+      "name": "station",
+      "seconds": 7,
+      "source": "unabridged/plates/040.png",
+      "index": 4,
+      "status": "completed",
+      "prompt": "Absolute camera lock. The crowded commuters slowly lower their heads a fraction at different times. Distant streaks of light pass softly behind the train windows. Keep doors and display fixed. Restrained anime, original hand-painted frame textures. No zoom, pan, wobble, roll, morphing, text artifacts, flicker or cuts.",
+      "quote_usd": 0.35,
+      "charge_usd": 0.35,
+      "file": "station.mp4",
+      "trim_seconds": [
+        0,
+        7
+      ],
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 720,
+        "height": 1280,
+        "r_frame_rate": "24/1",
+        "duration": "7.041667",
+        "nb_frames": "169"
+      },
+      "decoded_frames": 169,
+      "drift": {
+        "samples": 29,
+        "max_center_px": 1.429,
+        "max_scale_delta_pct": 0.009,
+        "max_rotation_deg": 0.004,
+        "min_inliers": 296
+      }
+    },
+    {
+      "name": "paper",
+      "seconds": 7,
+      "source": "unabridged/plates/067.png",
+      "index": 5,
+      "status": "completed",
+      "prompt": "Absolute camera lock. An endless fountain of white paper gushes down from the brass spout. More thin paper sheets flutter, fold and tumble over the existing cascade continuously. Furniture, lamp and spout fixed. Restrained anime, original hand-painted frame textures. No zoom, pan, wobble, roll, morphing, text artifacts, flicker or cuts.",
+      "quote_usd": 0.35,
+      "charge_usd": 0.35,
+      "file": "paper.mp4",
+      "trim_seconds": [
+        0,
+        7
+      ],
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 720,
+        "height": 1280,
+        "r_frame_rate": "24/1",
+        "duration": "7.041667",
+        "nb_frames": "169"
+      },
+      "decoded_frames": 169,
+      "drift": {
+        "samples": 29,
+        "max_center_px": 0.079,
+        "max_scale_delta_pct": 0.014,
+        "max_rotation_deg": 0.003,
+        "min_inliers": 267
+      }
+    },
+    {
+      "name": "pony",
+      "seconds": 8,
+      "source": "unabridged/plates/125.png",
+      "index": 6,
+      "status": "completed",
+      "prompt": "Absolute camera lock. She speaks a few words with small natural mouth shapes, expressive eyes and brows. Her raised index finger makes one little emphatic beat, then holds. Other hand stays on the desk. Fixed background. Restrained anime, original hand-painted frame textures. No zoom, pan, wobble, roll, morphing, text artifacts, captions, flicker or cuts.",
+      "quote_usd": 0.4,
+      "charge_usd": 0.4,
+      "file": "pony.mp4",
+      "trim_seconds": [
+        0,
+        8
+      ],
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 720,
+        "height": 1280,
+        "r_frame_rate": "24/1",
+        "duration": "8.041667",
+        "nb_frames": "193"
+      },
+      "decoded_frames": 193,
+      "drift": {
+        "samples": 33,
+        "max_center_px": 0.066,
+        "max_scale_delta_pct": 0.004,
+        "max_rotation_deg": 0.001,
+        "min_inliers": 414
+      }
+    },
+    {
+      "name": "receipt",
+      "seconds": 7,
+      "source": "unabridged/plates/136.png",
+      "index": 7,
+      "status": "completed",
+      "prompt": "Absolute camera lock. The hand writes lightly with the pen, just a few tiny short marks on the receipt with little pauses. Keep the same grip. Paper, terminal, keys and counter perfectly still. Restrained anime, original hand-painted frame textures. No zoom, pan, wobble, roll, morphing, text artifacts, flicker or cuts.",
+      "quote_usd": 0.35,
+      "charge_usd": 0.35,
+      "file": "receipt.mp4",
+      "trim_seconds": [
+        0,
+        7
+      ],
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 720,
+        "height": 1280,
+        "r_frame_rate": "24/1",
+        "duration": "7.041667",
+        "nb_frames": "169"
+      },
+      "decoded_frames": 169,
+      "drift": {
+        "samples": 29,
+        "max_center_px": 0.029,
+        "max_scale_delta_pct": 0.005,
+        "max_rotation_deg": 0.003,
+        "min_inliers": 539
+      }
+    }
+  ],
+  "charge_usd": 2.8,
+  "charge_basis": "Completed requests at exact fal account quotes; not a separate invoice.",
+  "edit_note": "Trim times are end-exclusive. Keep the first 24 * requested seconds frames, dropping any extra endpoint frame.",
+  "drift_method": "Static perimeter features vs first frame, sampled every 6 frames plus final retained frame. RANSAC similarity transform; center shift in full-resolution pixels.",
+  "review": {
+    "arrive": "Slow walk toward treehouse; still on the bridge at the cut.",
+    "club": "Single page turns around 3-5s, then settles.",
+    "meet": "Shy bows around 1.5-3s; both lift their gaze before the cut.",
+    "spring": "Steam curls subtly; figure stays still.",
+    "station": "Small head shifts and faint window light. Largest measured drift in this batch, 1.43 px.",
+    "paper": "White cascade at first. Individual sheets emerge by 2s; strongest paper effect from 3-7s.",
+    "pony": "Raised finger and emphatic expression, mouth shapes in the latter half.",
+    "receipt": "Pen moves across the slip, leaving several small cursive-like marks.",
+    "drift": "At sampled frames maximum center displacement 1.429 px, scale change 0.066%, rotation 0.027 degrees. No large reframing."
+  }
+}

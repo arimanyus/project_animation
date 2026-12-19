@@ -1,0 +1,5 @@
+[confident] Wrong! You can do it with public key algorithms. Check out this paper.
+[pause]
+[sternly] Hey! Read the chat rules. You have to connect with an open-source client.
+[pause]
+[patiently] See, once you confirm someone's identity in person, you can sign their key. Then everyone who trusts you will partially trust those people, too, creating a decentralized web of trust.

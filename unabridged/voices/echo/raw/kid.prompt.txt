@@ -1,0 +1,16 @@
+[friendly] Hi!
+[pause] [curious] What's A S L?
+[pause] Location?
+[pause] [amazed] Oh wow. What's California like?
+[pause] [innocently] 11.
+[pause] [warmly] Hey, nice to meet you.
+[pause] [disappointed] Never mind.
+[pause] [excited] Oh wow! Can I save it?
+[pause] Oooh, neat!
+[pause] [shyly] Hi.
+[pause] I don't know what that is.
+[pause] [nervous] No, I don't want to get in trouble.
+[pause] [disgusted] Oh my God, ewwww!
+[pause] [flatly] No.
+[pause] [annoyed] No!
+[pause] [delighted] Ooh, thanks!

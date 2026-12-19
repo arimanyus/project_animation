@@ -1,0 +1,246 @@
+{
+  "endpoint_id": "alibaba/happy-wan/image-to-video",
+  "cap_usd": 2.8,
+  "seconds": 56,
+  "resolution": "720p",
+  "aspect_ratio": "9:16",
+  "audio": false,
+  "jobs": [
+    {
+      "name": "companion",
+      "seconds": 8,
+      "source": "unabridged/plates/034.png",
+      "index": 0,
+      "prompt": "Absolute locked camera. She blinks once, nods slightly with a perfectly friendly smile, speaks softly with subtle lip movements, then settles. Restrained anime; preserve the original hand-painted textures and fixed background. No zoom, pan, wobble, roll, morph, text or artifacts.",
+      "status": "completed",
+      "quote_usd": 0.4,
+      "charge_usd": 0.4,
+      "file": "companion.mp4",
+      "stream": {
+        "codec_name": "h264",
+        "width": 720,
+        "height": 1280,
+        "r_frame_rate": "24/1",
+        "duration": "8.041667",
+        "nb_frames": "193"
+      },
+      "trim_seconds": [
+        0,
+        8
+      ],
+      "peak_estimated_translation_px": 0.6,
+      "peak_estimated_scale_change_pct": 0.042,
+      "peak_estimated_roll_deg": 0.011,
+      "min_inliers": 328
+    },
+    {
+      "name": "offer",
+      "seconds": 5,
+      "source": "unabridged/plates/115.png",
+      "index": 1,
+      "prompt": "Absolute locked camera. Both cupped hands gently slide the little saucer of dessert a few centimeters toward the guest, then hold it steady. Restrained anime; preserve the original hand-painted textures and fixed background. No zoom, pan, wobble, roll, morph, added text or artifacts.",
+      "status": "completed",
+      "quote_usd": 0.25,
+      "charge_usd": 0.25,
+      "file": "offer.mp4",
+      "stream": {
+        "codec_name": "h264",
+        "width": 720,
+        "height": 1280,
+        "r_frame_rate": "24/1",
+        "duration": "5.041667",
+        "nb_frames": "121"
+      },
+      "trim_seconds": [
+        0,
+        5
+      ],
+      "peak_estimated_translation_px": 1.67,
+      "peak_estimated_scale_change_pct": 0.341,
+      "peak_estimated_roll_deg": 0.036,
+      "min_inliers": 290
+    },
+    {
+      "name": "refusal",
+      "seconds": 6,
+      "source": "unabridged/plates/140.png",
+      "index": 2,
+      "prompt": "Absolute locked camera. His tired eyes slowly look up with quiet sadness. An almost imperceptible side to side shake of the head, then stillness. Lips stay closed. Restrained anime; preserve the original hand-painted textures and fixed background. No zoom, pan, wobble, roll, morph, text or artifacts.",
+      "status": "completed",
+      "quote_usd": 0.3,
+      "charge_usd": 0.3,
+      "file": "refusal.mp4",
+      "stream": {
+        "codec_name": "h264",
+        "width": 720,
+        "height": 1280,
+        "r_frame_rate": "24/1",
+        "duration": "6.041667",
+        "nb_frames": "145"
+      },
+      "trim_seconds": [
+        0,
+        6
+      ],
+      "peak_estimated_translation_px": 0.3,
+      "peak_estimated_scale_change_pct": 0.074,
+      "peak_estimated_roll_deg": 0.02,
+      "min_inliers": 597
+    },
+    {
+      "name": "porch",
+      "seconds": 8,
+      "source": "unabridged/plates/155.png",
+      "index": 3,
+      "prompt": "Absolute locked camera. Three old friends seated on a porch lean in slightly to listen to one another. A windy summer morning stirs loose hair and evergreen tips. Restrained anime; preserve the original hand-painted textures and fixed background. No zoom, pan, wobble, roll, morph, text or artifacts.",
+      "status": "completed",
+      "quote_usd": 0.4,
+      "charge_usd": 0.4,
+      "file": "porch.mp4",
+      "stream": {
+        "codec_name": "h264",
+        "width": 720,
+        "height": 1280,
+        "r_frame_rate": "24/1",
+        "duration": "8.041667",
+        "nb_frames": "193"
+      },
+      "trim_seconds": [
+        0,
+        8
+      ],
+      "peak_estimated_translation_px": 0.45,
+      "peak_estimated_scale_change_pct": 0.067,
+      "peak_estimated_roll_deg": 0.009,
+      "min_inliers": 460
+    },
+    {
+      "name": "protocol",
+      "seconds": 7,
+      "source": "unabridged/plates/130.png",
+      "index": 4,
+      "prompt": "Absolute locked camera. The older man breaks into a triumphant grin and raises the brass key between his fingers a little higher, proudly holding it aloft. Restrained anime; preserve the original hand-painted textures and fixed background. No zoom, pan, wobble, roll, morph, text or artifacts.",
+      "status": "completed",
+      "quote_usd": 0.35,
+      "charge_usd": 0.35,
+      "file": "protocol.mp4",
+      "stream": {
+        "codec_name": "h264",
+        "width": 720,
+        "height": 1280,
+        "r_frame_rate": "24/1",
+        "duration": "7.041667",
+        "nb_frames": "169"
+      },
+      "trim_seconds": [
+        0,
+        7
+      ],
+      "peak_estimated_translation_px": 0.4,
+      "peak_estimated_scale_change_pct": 0.024,
+      "peak_estimated_roll_deg": 0.025,
+      "min_inliers": 355
+    },
+    {
+      "name": "ontario",
+      "seconds": 5,
+      "source": "unabridged/plates/118.png",
+      "index": 5,
+      "prompt": "Absolute locked camera. The person in the red knit cap gives a subtle welcoming wave with the already raised hand and smiles gently, feet planted. Restrained anime; preserve the original hand-painted textures and fixed background. No zoom, pan, wobble, roll, morph, text or artifacts.",
+      "status": "completed",
+      "quote_usd": 0.25,
+      "charge_usd": 0.25,
+      "file": "ontario.mp4",
+      "stream": {
+        "codec_name": "h264",
+        "width": 720,
+        "height": 1280,
+        "r_frame_rate": "24/1",
+        "duration": "5.041667",
+        "nb_frames": "121"
+      },
+      "trim_seconds": [
+        0,
+        5
+      ],
+      "peak_estimated_translation_px": 0.25,
+      "peak_estimated_scale_change_pct": 0.035,
+      "peak_estimated_roll_deg": 0.015,
+      "min_inliers": 474
+    },
+    {
+      "name": "road",
+      "seconds": 5,
+      "source": "pilot/picks/film/road.png",
+      "index": 6,
+      "prompt": "Absolute locked camera, static high view. The only red car drives smoothly away from us, following the bend of the empty country road, growing smaller in the distance. Restrained anime; preserve the original hand-painted textures and fixed background. No zoom, pan, wobble, roll, morph, text or artifacts.",
+      "status": "completed",
+      "quote_usd": 0.25,
+      "charge_usd": 0.25,
+      "file": "road.mp4",
+      "stream": {
+        "codec_name": "h264",
+        "width": 720,
+        "height": 1280,
+        "r_frame_rate": "24/1",
+        "duration": "5.041667",
+        "nb_frames": "121"
+      },
+      "trim_seconds": [
+        0,
+        5
+      ],
+      "peak_estimated_translation_px": 0.11,
+      "peak_estimated_scale_change_pct": 0.012,
+      "peak_estimated_roll_deg": 0.009,
+      "min_inliers": 933
+    },
+    {
+      "name": "meteors",
+      "seconds": 12,
+      "source": "unabridged/plates/107.png",
+      "index": 7,
+      "prompt": "Absolute locked camera. Six friends seen from behind remain still looking up. The first delicate meteor streak glides and fades. After a quiet pause a second fine shooting star crosses the sky and fades. Only two, one at a time. Grass barely stirs. Long stillness. Restrained anime; preserve the original hand-painted textures and fixed background. No zoom, pan, wobble, roll, morph, text or artifacts.",
+      "status": "completed",
+      "quote_usd": 0.6,
+      "charge_usd": 0.6,
+      "file": "meteors.mp4",
+      "stream": {
+        "codec_name": "h264",
+        "width": 720,
+        "height": 1280,
+        "r_frame_rate": "24/1",
+        "duration": "12.041667",
+        "nb_frames": "289"
+      },
+      "trim_seconds": [
+        0,
+        12
+      ],
+      "peak_estimated_translation_px": 0.12,
+      "peak_estimated_scale_change_pct": 0.029,
+      "peak_estimated_roll_deg": 0.022,
+      "min_inliers": 779
+    }
+  ],
+  "rate_usd_per_second": 0.05,
+  "pricing_source": "fal_request_estimate",
+  "priced_at": "account",
+  "confidence": "exact",
+  "percent_discount": 50,
+  "quote_usd": 2.8,
+  "charge_usd": 2.8,
+  "charge_basis": "Successful jobs at exact fal account estimates. No separate invoice provided.",
+  "edit_note": "All eight originals have one extra frame. Keep frames 0 through (24 * requested seconds - 1) inclusive. Trim seconds exclude endpoint. All frames decoded. Single video stream per file, no audio.",
+  "review": {
+    "companion": "Nod and lowered gaze around 3-4s, soft speech and smile as she looks back up.",
+    "offer": "Saucer moves forward during first half and holds. Static menu tracked separately: under 0.08 px displacement and 0.014% scale change, every 6 frames. Whole-frame estimate includes moving hands.",
+    "refusal": "Eyes lift by the midpoint. Sad expression reads more strongly than the slight head movement.",
+    "porch": "Small inward shift, with breeze visible in hair and tree tips. All three stay seated.",
+    "protocol": "Key lifts during the first 2s. Grin and raised key hold.",
+    "ontario": "Small wave and smile; figure stays on the bridge.",
+    "road": "Car recedes around the bend and leaves an empty road in the final second.",
+    "meteors": "Six friends stay in place. First streak visible from start to about 4s, second fainter streak around 6-10.5s. Quiet final hold.",
+    "drift": "Sampled every 6 frames and last kept frame, relative to frame 0, using RANSAC on tracked corners. Translation measured at image center. Maximum whole-frame estimate 1.67 px on offer; all others under 0.6 px."
+  }
+}

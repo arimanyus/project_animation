@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="2400" viewBox="0 0 1200 1200" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <defs>
+    <linearGradient id="case" x2="0.16" y2="1">
+      <stop stop-color="#91acae"/><stop offset=".015" stop-color="#506777"/>
+      <stop offset=".17" stop-color="#405564"/><stop offset=".77" stop-color="#304554"/>
+      <stop offset=".97" stop-color="#183346"/><stop offset="1" stop-color="#0a1b2e"/>
+    </linearGradient>
+    <linearGradient id="rim" x2=".04" y2="1">
+      <stop stop-color="#112534"/><stop offset=".48" stop-color="#528b9d"/>
+      <stop offset=".9" stop-color="#6ba6b2"/><stop offset="1" stop-color="#e6fef5"/>
+    </linearGradient>
+    <radialGradient id="phosphor" r=".74">
+      <stop stop-color="#fffdec"/><stop offset=".64" stop-color="#fcfff8"/>
+      <stop offset=".9" stop-color="#b3f7f5"/><stop offset=".97" stop-color="#54baca"/>
+      <stop offset="1" stop-color="#267998"/>
+    </radialGradient>
+    <linearGradient id="light" x2=".89" y2=".13">
+      <stop stop-color="#26536a"/><stop offset=".27" stop-color="#a5e8e6"/>
+      <stop offset=".81" stop-color="#5e9bad"/><stop offset="1" stop-color="#193346"/>
+    </linearGradient>
+    <path id="key" d="M0 0H45L47 11H-2Z" fill="#397487" stroke="#081928" stroke-width="3"/>
+    <g id="row">
+      <use xlink:href="#key"/><use xlink:href="#key" x="49"/><use xlink:href="#key" x="98"/>
+      <use xlink:href="#key" x="147"/><use xlink:href="#key" x="196"/><use xlink:href="#key" x="245"/>
+      <use xlink:href="#key" x="294"/><use xlink:href="#key" x="343"/><use xlink:href="#key" x="392"/>
+      <use xlink:href="#key" x="441"/><use xlink:href="#key" x="490"/><use xlink:href="#key" x="539"/>
+      <use xlink:href="#key" x="588"/><use xlink:href="#key" x="637"/><use xlink:href="#key" x="686"/>
+      <use xlink:href="#key" x="735"/><use xlink:href="#key" x="784"/>
+    </g>
+    <g id="button">
+      <rect width="34" height="16" rx="5" fill="#0a1627"/>
+      <rect x="2" y="2" width="30" height="10" rx="3" fill="#355264" stroke="#639ba8" stroke-width="1.5"/>
+    </g>
+  </defs>
+  <g stroke="#061626" stroke-width="5" stroke-linejoin="round">
+    <path fill="#081929" d="M0 1066H1200V1200H0Z"/>
+    <path fill="url(#light)" d="M0 1072H1200V1114H0Z"/>
+    <path fill="url(#case)" d="M158 980Q161 967 175 967L1025 966Q1042 968 1043 982L1047 1080H153Z"/>
+    <path fill="#0a1b2a" d="M169 981L1039 980 1039 1001 906 997 880 1004 228 992 167 1011Z"/>
+    <path fill="#0e2434" d="M346 925H860V962L928 966 925 976 275 974 270 964 345 958Z"/>
+    <path stroke="#417686" d="M367 945L858 947M274 965L892 967"/>
+    <rect x="604" y="1002" width="358" height="54" rx="4" fill="#112639"/>
+    <path stroke="#000e1e" stroke-width="10" d="M633 1025H930"/>
+    <path stroke="#4c798d" stroke-width="3" d="M638 1031H923M613 1050H943M196 1009H248M195 1019H248M195 1029H248"/>
+    <rect x="888" y="1036" width="38" height="13" fill="#365468" stroke-width="3"/>
+    <circle cx="279" cy="1030" r="13" fill="url(#case)"/>
+    <path fill="#0d2639" d="M128 1054L1062 1054 1159 1134 1151 1175 48 1179 39 1136Z"/>
+    <path fill="url(#light)" d="M128 1054L1062 1054 1159 1134 39 1136Z"/>
+    <path fill="#081623" d="M145 1057H1044L1122 1120H76Z"/>
+    <use xlink:href="#row" transform="translate(160 1058) scale(1.05 .8)"/>
+    <use xlink:href="#row" transform="translate(144 1071) scale(1.1 .9)"/>
+    <use xlink:href="#row" transform="translate(127 1086) scale(1.14 1)"/>
+    <use xlink:href="#row" transform="translate(101 1102) scale(1.2 1.1)"/>
+    <path fill="#518da0" stroke-width="2" d="M339 1102H705L709 1115H337Z"/>
+    <path fill="url(#case)" d="M210 249Q596 242 991 249Q1023 251 1029 284L1037 908Q1037 947 1003 950Q590 955 197 950Q163 948 163 908L171 283Q174 252 210 249Z"/>
+    <path fill="none" stroke="#a2dfda" stroke-width="3" d="M174 400L177 284Q180 256 211 254L462 251M839 252L996 255Q1021 259 1024 287L1025 344"/>
+    <path stroke="#142b3c" stroke-width="3" fill="none" d="M187 680L186 903Q185 929 213 931L1000 930 1008 924M1013 491L1017 833"/>
+    <path fill="url(#rim)" d="M236 294Q597 285 961 294Q982 294 982 316L987 850Q987 875 964 876Q593 882 234 876Q212 876 213 850L218 316Q218 295 236 294Z"/>
+    <path fill="#071524" stroke-width="2" d="M244 304Q606 296 957 304Q974 305 973 327L978 839Q978 863 958 865Q615 871 239 865Q221 864 222 841L226 326Q226 307 244 304Z"/>
+    <path fill="url(#phosphor)" stroke="#5ea3af" stroke-width="3" d="M298 310Q601 297 906 310C960 313 968 318 971 377Q982 586 973 801C969 849 961 857 906 860Q608 873 292 860C238 857 228 850 227 795Q219 580 229 369C232 325 238 313 298 310Z"/>
+    <rect x="223" y="895" width="98" height="17" rx="2" fill="#162b3e" stroke-width="2"/>
+    <path stroke="#63919c" stroke-width="2" d="M231 900L297 899M232 905L273 905"/>
+    <use xlink:href="#button" x="727" y="895"/><use xlink:href="#button" x="773" y="895"/>
+    <use xlink:href="#button" x="820" y="895"/><use xlink:href="#button" x="866" y="895"/>
+    <circle cx="922" cy="901" r="5" fill="#ffcd60" stroke-width="1"/>
+    <rect x="940" y="885" width="42" height="32" fill="url(#case)" rx="6" stroke-width="3"/>
+    <path fill="none" stroke="#6699a0" stroke-width="2" d="M956 896a7 7 0 1 0 9 0M960 891V900M738 888L748 888M788 881V891M783 886H793"/>
+    <path fill="#8fd2d4" stroke="none" opacity=".68" d="M178 821L186 808 186 824 180 830 177 842 174 841ZM185 855L195 836 198 842 191 859 183 865ZM987 759L999 742 1003 744 997 764 988 771ZM993 794L1002 784 1001 798 996 800 991 810ZM995 870L1006 831 1016 845 1028 824 1033 888 1024 882 1016 887 1009 872ZM987 902L999 893 1001 907 992 922 980 925 991 911Z"/>
+  </g>
+</svg>

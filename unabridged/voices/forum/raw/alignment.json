@@ -1,0 +1,561 @@
+[
+  {
+    "source": "pilot.mp3",
+    "speaker": "whitehat",
+    "text": "Soon it won't have any weird corners at all. Just a few big walled gardens.",
+    "file": "218.wav",
+    "start": 0.05,
+    "stop": 4.775,
+    "duration": 4.935
+  },
+  {
+    "source": "pilot.mp3",
+    "speaker": "whitehat",
+    "text": "Everybody stand back.",
+    "file": "377.wav",
+    "start": 5.75,
+    "stop": 7.3,
+    "duration": 1.76
+  },
+  {
+    "source": "pilot.mp3",
+    "speaker": "whitehat",
+    "text": "I know about protocols.",
+    "file": "379.wav",
+    "start": 7.855,
+    "stop": 9.51,
+    "duration": 1.865
+  },
+  {
+    "source": "whitehat.mp3",
+    "speaker": "whitehat",
+    "text": "Sending encrypted messages over public channels requires a shared secret password.",
+    "file": "068.wav",
+    "start": 0.065,
+    "stop": 4.675,
+    "duration": 4.82
+  },
+  {
+    "source": "whitehat.mp3",
+    "speaker": "whitehat",
+    "text": "Scram, Microsoft kid.",
+    "file": "073.wav",
+    "start": 4.98,
+    "stop": 6.845,
+    "duration": 2.075
+  },
+  {
+    "source": "whitehat.mp3",
+    "speaker": "whitehat",
+    "text": "Better. Come on in.",
+    "file": "081.wav",
+    "start": 7.225,
+    "stop": 8.5,
+    "duration": 1.485
+  },
+  {
+    "source": "whitehat.mp3",
+    "speaker": "whitehat",
+    "text": "Oh, you again. Welcome back.",
+    "file": "109.wav",
+    "start": 8.81,
+    "stop": 10.975,
+    "duration": 2.375
+  },
+  {
+    "source": "whitehat.mp3",
+    "speaker": "whitehat",
+    "text": "It's gonna be the future of email!",
+    "file": "150.wav",
+    "start": 13.56,
+    "stop": 15.43,
+    "duration": 2.08
+  },
+  {
+    "source": "whitehat.mp3",
+    "speaker": "whitehat",
+    "text": "Absolutely not. Get Firefox or get lost.",
+    "file": "168.wav",
+    "start": 15.695,
+    "stop": 18.755,
+    "duration": 3.27
+  },
+  {
+    "source": "whitehat.mp3",
+    "speaker": "whitehat",
+    "text": "At least the internet still has weird corners.",
+    "file": "216.wav",
+    "start": 19.09,
+    "stop": 21.43,
+    "duration": 2.55
+  },
+  {
+    "source": "whitehat.mp3",
+    "speaker": "whitehat",
+    "text": "Everything is getting devoured by a few closed-source platforms.",
+    "file": "217.wav",
+    "start": 21.7,
+    "stop": 25.085,
+    "duration": 3.595
+  },
+  {
+    "source": "whitehat.mp3",
+    "speaker": "whitehat",
+    "text": "I guess...",
+    "file": "220.wav",
+    "start": 25.43,
+    "stop": 26.51,
+    "duration": 1.29
+  },
+  {
+    "source": "whitehat.mp3",
+    "speaker": "whitehat",
+    "text": "I don't touch those evil corporate platforms.",
+    "file": "274.wav",
+    "start": 26.775,
+    "stop": 29.16,
+    "duration": 2.595
+  },
+  {
+    "source": "whitehat.mp3",
+    "speaker": "whitehat",
+    "text": "My feed uses a new open-source federated system I'm developing.",
+    "file": "275.wav",
+    "start": 29.475,
+    "stop": 32.85,
+    "duration": 3.585
+  },
+  {
+    "source": "whitehat.mp3",
+    "speaker": "whitehat",
+    "text": "So far it's just me, but I'm very active.",
+    "file": "276.wav",
+    "start": 33.175,
+    "stop": 36.025,
+    "duration": 3.06
+  },
+  {
+    "source": "whitehat.mp3",
+    "speaker": "whitehat",
+    "text": "You need a distributed system for verifying identity and transferring trust?",
+    "file": "380.wav",
+    "start": 36.295,
+    "stop": 40.025,
+    "duration": 3.94
+  },
+  {
+    "source": "whitehat.mp3",
+    "speaker": "whitehat",
+    "text": "I've been waiting for this moment for 30 long years.",
+    "file": "381.wav",
+    "start": 40.29,
+    "stop": 43.41,
+    "duration": 3.33
+  },
+  {
+    "source": "whitehat.mp3",
+    "speaker": "whitehat",
+    "text": "For decades, my protocols have been a solution in search of a problem.",
+    "file": "382.wav",
+    "start": 43.695,
+    "stop": 47.375,
+    "duration": 3.89
+  },
+  {
+    "source": "whitehat.mp3",
+    "speaker": "whitehat",
+    "text": "And finally,",
+    "file": "383.wav",
+    "start": 47.695,
+    "stop": 48.985,
+    "duration": 1.5
+  },
+  {
+    "source": "whitehat.mp3",
+    "speaker": "whitehat",
+    "text": "We have a problem.",
+    "file": "384.wav",
+    "start": 49.325,
+    "stop": 50.445,
+    "duration": 1.33
+  },
+  {
+    "source": "whitehat.mp3",
+    "speaker": "whitehat",
+    "text": "Okay, we've distributed the clients. Now we sign the keys of the people we know, to vouch for their identities.",
+    "file": "386.wav",
+    "start": 50.765,
+    "stop": 56.595,
+    "duration": 6.04
+  },
+  {
+    "source": "whitehat.mp3",
+    "speaker": "whitehat",
+    "text": "Then we create cryptographically secure links...",
+    "file": "387.wav",
+    "start": 56.855,
+    "stop": 59.61,
+    "duration": 2.965
+  },
+  {
+    "source": "whitehat.mp3",
+    "speaker": "whitehat",
+    "text": "...to the people we trust...",
+    "file": "389.wav",
+    "start": 59.795,
+    "stop": 61.05,
+    "duration": 1.465
+  },
+  {
+    "source": "whitehat.mp3",
+    "speaker": "whitehat",
+    "text": "...and to some of the people they trust...",
+    "file": "390.wav",
+    "start": 61.295,
+    "stop": 63.125,
+    "duration": 2.04
+  },
+  {
+    "source": "whitehat.mp3",
+    "speaker": "whitehat",
+    "text": "...until we build a net.",
+    "file": "391.wav",
+    "start": 63.39,
+    "stop": 65.055,
+    "duration": 1.875
+  },
+  {
+    "source": "pony.mp3",
+    "speaker": "pony",
+    "text": "Well, it started as a message board for a friend group at East Valley High School. But then it grew into a big Star Trek fanfic hub for a while.",
+    "file": "083.wav",
+    "start": 0.12,
+    "stop": 8.015,
+    "duration": 8.105
+  },
+  {
+    "source": "pony.mp3",
+    "speaker": "pony",
+    "text": "Now we mostly hang out.",
+    "file": "084.wav",
+    "start": 8.59,
+    "stop": 10.17,
+    "duration": 1.79
+  },
+  {
+    "source": "pony.mp3",
+    "speaker": "pony",
+    "text": "The first time I read the Narnia books, I didn't get that they were Christian.",
+    "file": "114.wav",
+    "start": 10.64,
+    "stop": 14.6,
+    "duration": 4.17
+  },
+  {
+    "source": "pony.mp3",
+    "speaker": "pony",
+    "text": "Everyone on my feed is talking about Anne Hathaway for some reason.",
+    "file": "272.wav",
+    "start": 15.12,
+    "stop": 18.58,
+    "duration": 3.67
+  },
+  {
+    "source": "pony.mp3",
+    "speaker": "pony",
+    "text": "It sucks!",
+    "file": "284.wav",
+    "start": 19.01,
+    "stop": 20.115,
+    "duration": 1.315
+  },
+  {
+    "source": "pony.mp3",
+    "speaker": "pony",
+    "text": "A big wall of text used to mean someone had a lot of thoughts to share.",
+    "file": "285.wav",
+    "start": 20.625,
+    "stop": 24.455,
+    "duration": 4.04
+  },
+  {
+    "source": "pony.mp3",
+    "speaker": "pony",
+    "text": "Sometimes they were all thoughts about Sherlock, but that's a risk you took.",
+    "file": "286.wav",
+    "start": 24.945,
+    "stop": 28.905,
+    "duration": 4.17
+  },
+  {
+    "source": "pony.mp3",
+    "speaker": "pony",
+    "text": "Now it just means someone left the word faucet running.",
+    "file": "287.wav",
+    "start": 29.35,
+    "stop": 32.02,
+    "duration": 2.88
+  },
+  {
+    "source": "pony.mp3",
+    "speaker": "pony",
+    "text": "That misses the point of writing!",
+    "file": "290.wav",
+    "start": 32.47,
+    "stop": 34.36,
+    "duration": 2.1
+  },
+  {
+    "source": "pony.mp3",
+    "speaker": "pony",
+    "text": "Writing is communication.",
+    "file": "291.wav",
+    "start": 34.73,
+    "stop": 36.47,
+    "duration": 1.95
+  },
+  {
+    "source": "pony.mp3",
+    "speaker": "pony",
+    "text": "It's a way to sync up your brain with someone else's.",
+    "file": "292.wav",
+    "start": 36.79,
+    "stop": 39.38,
+    "duration": 2.8
+  },
+  {
+    "source": "pony.mp3",
+    "speaker": "pony",
+    "text": "Sending someone AI output doesn't do that.",
+    "file": "293.wav",
+    "start": 39.765,
+    "stop": 42.41,
+    "duration": 2.855
+  },
+  {
+    "source": "pony.mp3",
+    "speaker": "pony",
+    "text": "No, an old one.",
+    "file": "296.wav",
+    "start": 42.86,
+    "stop": 44.31,
+    "duration": 1.66
+  },
+  {
+    "source": "pony.mp3",
+    "speaker": "pony",
+    "text": "Right! The prompt is the actual thought.",
+    "file": "304.wav",
+    "start": 44.725,
+    "stop": 47.29,
+    "duration": 2.775
+  },
+  {
+    "source": "pony.mp3",
+    "speaker": "pony",
+    "text": "Hey, I saw you were online.",
+    "file": "365.wav",
+    "start": 47.665,
+    "stop": 49.545,
+    "duration": 2.09
+  },
+  {
+    "source": "pony.mp3",
+    "speaker": "pony",
+    "text": "Man, everything is so broken.",
+    "file": "367.wav",
+    "start": 50.05,
+    "stop": 52.715,
+    "duration": 2.875
+  },
+  {
+    "source": "pony.mp3",
+    "speaker": "pony",
+    "text": "I hate that I can't trust anyone.",
+    "file": "368.wav",
+    "start": 53.08,
+    "stop": 54.975,
+    "duration": 2.105
+  },
+  {
+    "source": "pony.mp3",
+    "speaker": "pony",
+    "text": "Or if a friend vouches for them.",
+    "file": "373.wav",
+    "start": 55.38,
+    "stop": 57.145,
+    "duration": 1.975
+  },
+  {
+    "source": "pony.mp3",
+    "speaker": "pony",
+    "text": "Yeah, some kind of, like, distributed network of trust.",
+    "file": "376.wav",
+    "start": 57.59,
+    "stop": 61.18,
+    "duration": 3.8
+  },
+  {
+    "source": "spike.mp3",
+    "speaker": "spike",
+    "text": "I tried so hard and got so far.",
+    "file": "091.wav",
+    "start": 0.005,
+    "stop": 3.2,
+    "duration": 3.405
+  },
+  {
+    "source": "spike.mp3",
+    "speaker": "spike",
+    "text": "I tried so hard and got so far.",
+    "file": "093.wav",
+    "start": 3.815,
+    "stop": 6.825,
+    "duration": 3.22
+  },
+  {
+    "source": "spike.mp3",
+    "speaker": "spike",
+    "text": "I've been learning about the Yellowstone supervolcano. It's pretty scary stuff.",
+    "file": "203.wav",
+    "start": 7.49,
+    "stop": 12.115,
+    "duration": 4.835
+  },
+  {
+    "source": "spike.mp3",
+    "speaker": "spike",
+    "text": "There's actually evidence it's about to erupt but FEMA is covering it up.",
+    "file": "206.wav",
+    "start": 12.695,
+    "stop": 16.67,
+    "duration": 4.185
+  },
+  {
+    "source": "spike.mp3",
+    "speaker": "spike",
+    "text": "It's all tied in with 9/11 and the Denver airport project.",
+    "file": "208.wav",
+    "start": 17.25,
+    "stop": 20.605,
+    "duration": 3.565
+  },
+  {
+    "source": "spike.mp3",
+    "speaker": "spike",
+    "text": "I've found these forums where FEMA insiders post leaked tips.",
+    "file": "211.wav",
+    "start": 21.18,
+    "stop": 24.525,
+    "duration": 3.635,
+    "edit": "Opening from 7.390-7.675 s; body from 21.275 s; 10 ms crossfade."
+  },
+  {
+    "source": "spike.mp3",
+    "speaker": "spike",
+    "text": "There's so much here once you start looking.",
+    "file": "212.wav",
+    "start": 25.04,
+    "stop": 27.31,
+    "duration": 2.48
+  },
+  {
+    "source": "spike.mp3",
+    "speaker": "spike",
+    "text": "Yeah.",
+    "file": "266.wav",
+    "start": 27.735,
+    "stop": 28.425,
+    "duration": 0.9
+  },
+  {
+    "source": "spike.mp3",
+    "speaker": "spike",
+    "text": "Just reading about the huge scandal at FEMA.",
+    "file": "268.wav",
+    "start": 28.79,
+    "stop": 31.13,
+    "duration": 2.55
+  },
+  {
+    "source": "spike.mp3",
+    "speaker": "spike",
+    "text": "I'm not hanging out anywhere. It's just all anyone on my feed is talking about.",
+    "file": "270.wav",
+    "start": 31.58,
+    "stop": 35.49,
+    "duration": 4.12
+  },
+  {
+    "source": "spike.mp3",
+    "speaker": "spike",
+    "text": "It is nice that it can write emails.",
+    "file": "288.wav",
+    "start": 35.98,
+    "stop": 38.11,
+    "duration": 2.34
+  },
+  {
+    "source": "spike.mp3",
+    "speaker": "spike",
+    "text": "What's Claude Shannon? A new version of Claude?",
+    "file": "295.wav",
+    "start": 38.355,
+    "stop": 41.14,
+    "duration": 2.995
+  },
+  {
+    "source": "spike.mp3",
+    "speaker": "spike",
+    "text": "I mean, always...",
+    "file": "303.wav",
+    "start": 41.48,
+    "stop": 43.25,
+    "duration": 1.98
+  },
+  {
+    "source": "spike.mp3",
+    "speaker": "spike",
+    "text": "Ooh, I'll have my AI read their email, reverse engineer their prompt, and show me that!",
+    "file": "305.wav",
+    "start": 43.565,
+    "stop": 48.79,
+    "duration": 5.435
+  },
+  {
+    "source": "beard.mp3",
+    "speaker": "beard",
+    "text": "Wrong! You can do it with public key algorithms. Check out this paper.",
+    "file": "069.wav",
+    "start": 0.095,
+    "stop": 4.355,
+    "duration": 4.47
+  },
+  {
+    "source": "beard.mp3",
+    "speaker": "beard",
+    "text": "See, once you confirm someone's identity in person, you can sign their key. Then everyone who trusts you will partially trust those people, too, creating a decentralized web of trust.",
+    "file": "148.wav",
+    "start": 10.09,
+    "stop": 21.03,
+    "duration": 11.15
+  },
+  {
+    "source": "whitehat-072.mp3",
+    "speaker": "whitehat",
+    "text": "Hey! Read the chat rules. You have to connect with an open-source client.",
+    "file": "072.wav",
+    "start": 0.04,
+    "stop": 4.645,
+    "duration": 4.815
+  },
+  {
+    "source": "pony-117.mp3",
+    "speaker": "pony",
+    "text": "Those later books did get weird.",
+    "file": "117.wav",
+    "start": 0.02,
+    "stop": 2.62,
+    "duration": 2.81
+  }
+]

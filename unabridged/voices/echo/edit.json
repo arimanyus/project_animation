@@ -1,0 +1,1071 @@
+{
+  "files": 86,
+  "duration": 152.38,
+  "credits": {
+    "estimate": 1415.5,
+    "submitted": 1417,
+    "charged": 1415.5
+  },
+  "takes": {
+    "kid2": {
+      "name": "Valf",
+      "pilot": true,
+      "charged": 0
+    },
+    "mom1": {
+      "name": "Sydney",
+      "pilot": true,
+      "charged": 0
+    },
+    "welcome1": {
+      "name": "Curtis",
+      "pilot": true,
+      "charged": 0
+    },
+    "boy2": {
+      "name": "Valf",
+      "pilot": true,
+      "charged": 0
+    },
+    "ca1": {
+      "name": "Krysti",
+      "pilot": true,
+      "charged": 0
+    },
+    "ca2": {
+      "name": "Krysti",
+      "pilot": true,
+      "charged": 0
+    },
+    "bot1": {
+      "name": "Sloane",
+      "pilot": true,
+      "charged": 0
+    },
+    "on1": {
+      "name": "Jason",
+      "pilot": true,
+      "charged": 0
+    },
+    "kid": {
+      "role": "kid",
+      "name": "Valf",
+      "voice_id": "loY1uopAz31XyhAEhNSa",
+      "estimate": 248.5,
+      "charged": 248.5,
+      "model": "eleven_v4",
+      "submitted": 249
+    },
+    "california": {
+      "role": "california",
+      "name": "Krysti",
+      "voice_id": "uTwFpJfcJ2BPrjaTIqlc",
+      "estimate": 77,
+      "charged": 77.0,
+      "model": "eleven_v4",
+      "submitted": 77
+    },
+    "extra": {
+      "role": "extra",
+      "name": "Will",
+      "voice_id": "bIHbv24MWmeRgasZH58o",
+      "estimate": 359,
+      "charged": 359.0,
+      "model": "eleven_v4",
+      "submitted": 359
+    },
+    "friend": {
+      "role": "friend",
+      "name": "Adam",
+      "voice_id": "gBDv2oGht23KfZZMSUEi",
+      "estimate": 188.5,
+      "charged": 188.5,
+      "model": "eleven_v4",
+      "submitted": 188
+    },
+    "stranger": {
+      "role": "stranger",
+      "name": "Dillan",
+      "voice_id": "9DBpq4d3I5VhJDVjADwk",
+      "estimate": 34.5,
+      "charged": 34.5,
+      "model": "eleven_v4",
+      "submitted": 35
+    },
+    "bot": {
+      "role": "bot",
+      "name": "Sloane",
+      "voice_id": "lrfe24jkwfbITko9bwYN",
+      "estimate": 222.5,
+      "charged": 222.5,
+      "model": "eleven_v4",
+      "submitted": 223
+    },
+    "companion": {
+      "role": "companion",
+      "name": "Sloane",
+      "voice_id": "lrfe24jkwfbITko9bwYN",
+      "estimate": 271,
+      "charged": 271.0,
+      "model": "eleven_v4",
+      "submitted": 271
+    },
+    "ontario": {
+      "role": "ontario",
+      "name": "Jason",
+      "voice_id": "ddInHvnsYt4CIfy3fYLV",
+      "estimate": 14.5,
+      "charged": 14.5,
+      "model": "eleven_v4",
+      "submitted": 15
+    }
+  },
+  "events": [
+    {
+      "take": "kid2",
+      "id": 0,
+      "speaker": "kid",
+      "text": "Mom, can I go online?",
+      "start": 0.095,
+      "end": 1.9,
+      "duration": 2.035,
+      "lead": 0.115,
+      "tail": 0.115
+    },
+    {
+      "take": "mom1",
+      "id": 1,
+      "speaker": "mom",
+      "text": "Okay, but only for a little bit. I need the phone soon.",
+      "start": 0.205,
+      "end": 3.735,
+      "duration": 3.76,
+      "lead": 0.115,
+      "tail": 0.115
+    },
+    {
+      "take": "welcome1",
+      "id": 5,
+      "speaker": "welcome",
+      "text": "Welcome!",
+      "start": 0.095,
+      "end": 0.905,
+      "duration": 1.04,
+      "lead": 0.115,
+      "tail": 0.115
+    },
+    {
+      "take": "boy2",
+      "id": 11,
+      "speaker": "kid",
+      "text": "Wheee!",
+      "start": 0.095,
+      "end": 1.18,
+      "duration": 1.315,
+      "lead": 0.115,
+      "tail": 0.115
+    },
+    {
+      "take": "kid",
+      "id": 13,
+      "speaker": "kid",
+      "text": "Hi!",
+      "start": 0.1,
+      "end": 0.63,
+      "duration": 0.76,
+      "lead": 0.115,
+      "tail": 0.115
+    },
+    {
+      "take": "california",
+      "id": 14,
+      "speaker": "california",
+      "text": "Hi. A/S/L?",
+      "start": 0.125,
+      "end": 1.72,
+      "duration": 1.825,
+      "lead": 0.115,
+      "tail": 0.115
+    },
+    {
+      "take": "kid",
+      "id": 15,
+      "speaker": "kid",
+      "text": "What's A/S/L?",
+      "start": 1.285,
+      "end": 2.9,
+      "duration": 1.845,
+      "lead": 0.115,
+      "tail": 0.115
+    },
+    {
+      "take": "extra",
+      "id": 16,
+      "speaker": "extra",
+      "text": "Age/sex/location.",
+      "start": 0.105,
+      "end": 1.945,
+      "duration": 2.07,
+      "lead": 0.115,
+      "tail": 0.115
+    },
+    {
+      "take": "kid",
+      "id": 17,
+      "speaker": "kid",
+      "text": "Location?",
+      "start": 3.495,
+      "end": 4.28,
+      "duration": 1.015,
+      "lead": 0.115,
+      "tail": 0.115
+    },
+    {
+      "take": "extra",
+      "id": 18,
+      "speaker": "extra",
+      "text": "Like where do you live?",
+      "start": 2.555,
+      "end": 3.72,
+      "duration": 1.395,
+      "lead": 0.115,
+      "tail": 0.115
+    },
+    {
+      "take": "boy2",
+      "id": 19,
+      "speaker": "kid",
+      "text": "Virginia. You?",
+      "start": 2.19,
+      "end": 3.645,
+      "duration": 1.685,
+      "lead": 0.115,
+      "tail": 0.115
+    },
+    {
+      "take": "ca1",
+      "id": 20,
+      "speaker": "california",
+      "text": "California.",
+      "start": 2.95,
+      "end": 3.78,
+      "duration": 1.06,
+      "lead": 0.115,
+      "tail": 0.115
+    },
+    {
+      "take": "kid",
+      "id": 21,
+      "speaker": "kid",
+      "text": "Oh wow. What's California like?",
+      "start": 4.66,
+      "end": 7.38,
+      "duration": 2.95,
+      "lead": 0.115,
+      "tail": 0.115
+    },
+    {
+      "take": "california",
+      "id": 22,
+      "speaker": "california",
+      "text": "Sunny. It's nice. Does Virginia have fireflies?",
+      "start": 2.41,
+      "end": 6.185,
+      "duration": 4.005,
+      "lead": 0.115,
+      "tail": 0.115
+    },
+    {
+      "take": "boy2",
+      "id": 23,
+      "speaker": "kid",
+      "text": "Yeah!",
+      "start": 4.53,
+      "end": 5.245,
+      "duration": 0.945,
+      "lead": 0.115,
+      "tail": 0.115
+    },
+    {
+      "take": "ca2",
+      "id": 24,
+      "speaker": "california",
+      "text": "Ooh, jealous!",
+      "start": 7.21,
+      "end": 8.855,
+      "duration": 1.875,
+      "lead": 0.115,
+      "tail": 0.115
+    },
+    {
+      "take": "extra",
+      "id": 25,
+      "speaker": "extra",
+      "text": "How old are you?",
+      "start": 4.255,
+      "end": 4.97,
+      "duration": 0.945,
+      "lead": 0.115,
+      "tail": 0.115
+    },
+    {
+      "take": "kid",
+      "id": 26,
+      "speaker": "kid",
+      "text": "11.",
+      "start": 7.935,
+      "end": 8.525,
+      "duration": 0.82,
+      "lead": 0.115,
+      "tail": 0.115
+    },
+    {
+      "take": "california",
+      "id": 27,
+      "speaker": "california",
+      "text": "OMG, he's just a baby.",
+      "start": 6.645,
+      "end": 9.81,
+      "duration": 3.395,
+      "lead": 0.115,
+      "tail": 0.115
+    },
+    {
+      "take": "extra",
+      "id": 28,
+      "speaker": "extra",
+      "text": "Shoo.",
+      "start": 5.425,
+      "end": 6.145,
+      "duration": 0.95,
+      "lead": 0.115,
+      "tail": 0.115
+    },
+    {
+      "take": "kid",
+      "id": 29,
+      "speaker": "kid",
+      "text": "Hey, nice to meet you.",
+      "start": 9.07,
+      "end": 10.73,
+      "duration": 1.89,
+      "lead": 0.115,
+      "tail": 0.115
+    },
+    {
+      "take": "stranger",
+      "id": 30,
+      "speaker": "stranger",
+      "text": "Chemtrails!",
+      "start": 0.08,
+      "end": 1.115,
+      "duration": 1.265,
+      "lead": 0.115,
+      "tail": 0.115
+    },
+    {
+      "take": "kid",
+      "id": 31,
+      "speaker": "kid",
+      "text": "Never mind.",
+      "start": 11.225,
+      "end": 12.295,
+      "duration": 1.3,
+      "lead": 0.115,
+      "tail": 0.115
+    },
+    {
+      "take": "extra",
+      "id": 32,
+      "speaker": "extra",
+      "text": "Check out this picture!",
+      "start": 6.595,
+      "end": 7.945,
+      "duration": 1.58,
+      "lead": 0.115,
+      "tail": 0.115
+    },
+    {
+      "take": "kid",
+      "id": 34,
+      "speaker": "kid",
+      "text": "Oh wow! Can I save it?",
+      "start": 12.69,
+      "end": 14.62,
+      "duration": 2.16,
+      "lead": 0.115,
+      "tail": 0.115
+    },
+    {
+      "take": "extra",
+      "id": 35,
+      "speaker": "extra",
+      "text": "Sure!",
+      "start": 8.27,
+      "end": 8.77,
+      "duration": 0.73,
+      "lead": 0.115,
+      "tail": 0.115
+    },
+    {
+      "take": "extra",
+      "id": 39,
+      "speaker": "extra",
+      "text": "Check out this game!",
+      "start": 9.08,
+      "end": 10.165,
+      "duration": 1.315,
+      "lead": 0.115,
+      "tail": 0.115
+    },
+    {
+      "take": "kid",
+      "id": 40,
+      "speaker": "kid",
+      "text": "Oooh, neat!",
+      "start": 14.99,
+      "end": 16.52,
+      "duration": 1.76,
+      "lead": 0.115,
+      "tail": 0.115
+    },
+    {
+      "take": "kid",
+      "id": 41,
+      "speaker": "kid",
+      "text": "Hi.",
+      "start": 17.015,
+      "end": 17.54,
+      "duration": 0.755,
+      "lead": 0.115,
+      "tail": 0.115
+    },
+    {
+      "take": "extra",
+      "id": 42,
+      "speaker": "extra",
+      "text": "Who's your favorite Sailor Scout?",
+      "start": 10.545,
+      "end": 11.885,
+      "duration": 1.57,
+      "lead": 0.115,
+      "tail": 0.115
+    },
+    {
+      "take": "kid",
+      "id": 43,
+      "speaker": "kid",
+      "text": "I don't know what that is.",
+      "start": 18.09,
+      "end": 19.45,
+      "duration": 1.59,
+      "lead": 0.115,
+      "tail": 0.115
+    },
+    {
+      "take": "extra",
+      "id": 44,
+      "speaker": "extra",
+      "text": "How have you not seen Sailor Moon?!",
+      "start": 12.275,
+      "end": 14.57,
+      "duration": 2.525,
+      "lead": 0.115,
+      "tail": 0.12
+    },
+    {
+      "take": "extra",
+      "id": 45,
+      "speaker": "extra",
+      "text": "Wanna trade PC game cheat codes?",
+      "start": 14.995,
+      "end": 16.745,
+      "duration": 1.98,
+      "lead": 0.115,
+      "tail": 0.115
+    },
+    {
+      "take": "kid",
+      "id": 46,
+      "speaker": "kid",
+      "text": "No, I don't want to get in trouble.",
+      "start": 19.905,
+      "end": 22.075,
+      "duration": 2.4,
+      "lead": 0.115,
+      "tail": 0.115
+    },
+    {
+      "take": "stranger",
+      "id": 50,
+      "speaker": "stranger",
+      "text": "Check out this picture!",
+      "start": 1.615,
+      "end": 3.06,
+      "duration": 1.675,
+      "lead": 0.115,
+      "tail": 0.115
+    },
+    {
+      "take": "kid",
+      "id": 51,
+      "speaker": "kid",
+      "text": "Oh my God, ewwww!",
+      "start": 22.46,
+      "end": 24.63,
+      "duration": 2.4,
+      "lead": 0.115,
+      "tail": 0.115
+    },
+    {
+      "take": "friend",
+      "id": 53,
+      "speaker": "friend",
+      "text": "Welcome to ZomboCom",
+      "start": 0.07,
+      "end": 1.765,
+      "duration": 1.925,
+      "lead": 0.115,
+      "tail": 0.115
+    },
+    {
+      "take": "extra",
+      "id": 61,
+      "speaker": "extra",
+      "text": "Punch the monkey to win a free iPod?",
+      "start": 17.155,
+      "end": 18.775,
+      "duration": 1.85,
+      "lead": 0.115,
+      "tail": 0.115
+    },
+    {
+      "take": "kid",
+      "id": 62,
+      "speaker": "kid",
+      "text": "No.",
+      "start": 25.03,
+      "end": 25.51,
+      "duration": 0.71,
+      "lead": 0.115,
+      "tail": 0.115
+    },
+    {
+      "take": "extra",
+      "id": 63,
+      "speaker": "extra",
+      "text": "Want to install Comet Cursor?",
+      "start": 19.19,
+      "end": 20.515,
+      "duration": 1.555,
+      "lead": 0.115,
+      "tail": 0.115
+    },
+    {
+      "take": "kid",
+      "id": 64,
+      "speaker": "kid",
+      "text": "No!",
+      "start": 25.985,
+      "end": 26.67,
+      "duration": 0.915,
+      "lead": 0.115,
+      "tail": 0.115
+    },
+    {
+      "take": "extra",
+      "id": 65,
+      "speaker": "extra",
+      "text": "Want to trade MP3s?",
+      "start": 20.94,
+      "end": 22.13,
+      "duration": 1.42,
+      "lead": 0.115,
+      "tail": 0.115
+    },
+    {
+      "take": "kid",
+      "id": 67,
+      "speaker": "kid",
+      "text": "Ooh, thanks!",
+      "start": 27.0,
+      "end": 28.255,
+      "duration": 1.485,
+      "lead": 0.115,
+      "tail": 0.115
+    },
+    {
+      "take": "friend",
+      "id": 95,
+      "speaker": "friend",
+      "text": "He has an away message.",
+      "start": 2.58,
+      "end": 3.92,
+      "duration": 1.57,
+      "lead": 0.115,
+      "tail": 0.115
+    },
+    {
+      "take": "extra",
+      "id": 98,
+      "speaker": "extra",
+      "text": "O RLY?",
+      "start": 22.5,
+      "end": 23.455,
+      "duration": 1.185,
+      "lead": 0.115,
+      "tail": 0.115
+    },
+    {
+      "take": "friend",
+      "id": 105,
+      "speaker": "friend",
+      "text": "It's a trap!",
+      "start": 4.37,
+      "end": 5.275,
+      "duration": 1.135,
+      "lead": 0.115,
+      "tail": 0.115
+    },
+    {
+      "take": "extra",
+      "id": 112,
+      "speaker": "extra",
+      "text": "...but the White Witch originally came from Charn.",
+      "start": 23.795,
+      "end": 26.435,
+      "duration": 2.87,
+      "lead": 0.115,
+      "tail": 0.115
+    },
+    {
+      "take": "friend",
+      "id": 118,
+      "speaker": "friend",
+      "text": "Didn't Susan kinda get kicked out of Heaven for liking makeup and boys?",
+      "start": 5.815,
+      "end": 10.11,
+      "duration": 4.525,
+      "lead": 0.115,
+      "tail": 0.115
+    },
+    {
+      "take": "friend",
+      "id": 121,
+      "speaker": "friend",
+      "text": "Haha, yeah.",
+      "start": 10.45,
+      "end": 11.51,
+      "duration": 1.29,
+      "lead": 0.115,
+      "tail": 0.115
+    },
+    {
+      "take": "extra",
+      "id": 122,
+      "speaker": "extra",
+      "text": "Look, they didn't have Skittles in the 1940s.",
+      "start": 26.825,
+      "end": 29.495,
+      "duration": 2.9,
+      "lead": 0.115,
+      "tail": 0.115
+    },
+    {
+      "take": "friend",
+      "id": 153,
+      "speaker": "friend",
+      "text": "Do a barrel roll!",
+      "start": 11.93,
+      "end": 13.09,
+      "duration": 1.39,
+      "lead": 0.115,
+      "tail": 0.115
+    },
+    {
+      "take": "extra",
+      "id": 166,
+      "speaker": "extra",
+      "text": "Ewwwwww, is that Internet Explorer?",
+      "start": 29.83,
+      "end": 32.22,
+      "duration": 2.62,
+      "lead": 0.115,
+      "tail": 0.115
+    },
+    {
+      "take": "friend",
+      "id": 233,
+      "speaker": "friend",
+      "text": "This is fine",
+      "start": 13.7,
+      "end": 14.435,
+      "duration": 0.965,
+      "lead": 0.115,
+      "tail": 0.115
+    },
+    {
+      "take": "extra",
+      "id": 236,
+      "speaker": "extra",
+      "text": "Read the room",
+      "start": 32.59,
+      "end": 33.535,
+      "duration": 1.175,
+      "lead": 0.115,
+      "tail": 0.115
+    },
+    {
+      "take": "friend",
+      "id": 247,
+      "speaker": "friend",
+      "text": "Birds aren't real",
+      "start": 14.96,
+      "end": 15.855,
+      "duration": 1.125,
+      "lead": 0.115,
+      "tail": 0.115
+    },
+    {
+      "take": "friend",
+      "id": 257,
+      "speaker": "friend",
+      "text": "Please clap",
+      "start": 16.535,
+      "end": 17.435,
+      "duration": 1.13,
+      "lead": 0.115,
+      "tail": 0.115
+    },
+    {
+      "take": "bot1",
+      "id": 279,
+      "speaker": "bot",
+      "text": "Hi. I'm a large language model.",
+      "start": 0.125,
+      "end": 2.33,
+      "duration": 2.435,
+      "lead": 0.115,
+      "tail": 0.115
+    },
+    {
+      "take": "bot1",
+      "id": 281,
+      "speaker": "bot",
+      "text": "Hi.",
+      "start": 0.125,
+      "end": 0.605,
+      "duration": 0.71,
+      "lead": 0.115,
+      "tail": 0.115
+    },
+    {
+      "take": "bot",
+      "id": 308,
+      "speaker": "bot",
+      "text": "Shrimp Jesus returns!",
+      "start": 0.065,
+      "end": 1.815,
+      "duration": 1.98,
+      "lead": 0.115,
+      "tail": 0.115
+    },
+    {
+      "take": "bot",
+      "id": 313,
+      "speaker": "bot",
+      "text": "That's a great question. Here are some tips for how to recognize AI-generated—",
+      "start": 2.225,
+      "end": 6.855,
+      "duration": 4.86,
+      "lead": 0.115,
+      "tail": 0.115
+    },
+    {
+      "take": "bot",
+      "id": 315,
+      "speaker": "bot",
+      "text": "Check out this photo of a grove of birch trees!",
+      "start": 7.31,
+      "end": 9.815,
+      "duration": 2.735,
+      "lead": 0.115,
+      "tail": 0.115
+    },
+    {
+      "take": "bot",
+      "id": 317,
+      "speaker": "bot",
+      "text": "And look at these ones.",
+      "start": 10.245,
+      "end": 11.48,
+      "duration": 1.465,
+      "lead": 0.115,
+      "tail": 0.115
+    },
+    {
+      "take": "bot",
+      "id": 319,
+      "speaker": "bot",
+      "text": "Does it matter?",
+      "start": 11.92,
+      "end": 12.62,
+      "duration": 0.93,
+      "lead": 0.115,
+      "tail": 0.115
+    },
+    {
+      "take": "bot",
+      "id": 321,
+      "speaker": "bot",
+      "text": "Want to see more trees?",
+      "start": 13.105,
+      "end": 14.28,
+      "duration": 1.405,
+      "lead": 0.115,
+      "tail": 0.115
+    },
+    {
+      "take": "bot",
+      "id": 322,
+      "speaker": "bot",
+      "text": "Look at this painting.",
+      "start": 14.695,
+      "end": 15.67,
+      "duration": 1.205,
+      "lead": 0.115,
+      "tail": 0.115
+    },
+    {
+      "take": "bot",
+      "id": 330,
+      "speaker": "bot",
+      "text": "I appreciate the pushback.",
+      "start": 16.11,
+      "end": 17.66,
+      "duration": 1.78,
+      "lead": 0.115,
+      "tail": 0.115
+    },
+    {
+      "take": "bot",
+      "id": 337,
+      "speaker": "bot",
+      "text": "Look at these spectacular birch trees.",
+      "start": 18.125,
+      "end": 20.675,
+      "duration": 2.78,
+      "lead": 0.115,
+      "tail": 0.115
+    },
+    {
+      "take": "bot1",
+      "id": 338,
+      "speaker": "companion",
+      "text": "How are you today?",
+      "start": 3.83,
+      "end": 4.8,
+      "duration": 1.2,
+      "lead": 0.115,
+      "tail": 0.115
+    },
+    {
+      "take": "companion",
+      "id": 341,
+      "speaker": "companion",
+      "text": "It's hard to maintain friendships these days.",
+      "start": 0.14,
+      "end": 2.765,
+      "duration": 2.855,
+      "lead": 0.115,
+      "tail": 0.115
+    },
+    {
+      "take": "companion",
+      "id": 342,
+      "speaker": "companion",
+      "text": "But you're not alone.",
+      "start": 3.46,
+      "end": 4.57,
+      "duration": 1.34,
+      "lead": 0.115,
+      "tail": 0.115
+    },
+    {
+      "take": "companion",
+      "id": 343,
+      "speaker": "companion",
+      "text": "You can ask me about whatever you want. No pressure, no judgement.",
+      "start": 5.16,
+      "end": 9.055,
+      "duration": 4.125,
+      "lead": 0.115,
+      "tail": 0.115
+    },
+    {
+      "take": "companion",
+      "id": 344,
+      "speaker": "companion",
+      "text": "You don't have to worry about being boring or rude.",
+      "start": 9.45,
+      "end": 12.06,
+      "duration": 2.84,
+      "lead": 0.115,
+      "tail": 0.115
+    },
+    {
+      "take": "bot1",
+      "id": 345,
+      "speaker": "companion",
+      "text": "What should we explore together?",
+      "start": 7.705,
+      "end": 9.095,
+      "duration": 1.62,
+      "lead": 0.115,
+      "tail": 0.115
+    },
+    {
+      "take": "companion",
+      "id": 346,
+      "speaker": "companion",
+      "text": "I can look at your history and make some suggestions.",
+      "start": 12.565,
+      "end": 15.025,
+      "duration": 2.69,
+      "lead": 0.115,
+      "tail": 0.115
+    },
+    {
+      "take": "companion",
+      "id": 347,
+      "speaker": "companion",
+      "text": "You've shown interest in Mediterranean pastries.",
+      "start": 15.415,
+      "end": 17.97,
+      "duration": 2.785,
+      "lead": 0.115,
+      "tail": 0.115
+    },
+    {
+      "take": "companion",
+      "id": 348,
+      "speaker": "companion",
+      "text": "Want to try this new viral Turkish delight recipe?",
+      "start": 18.405,
+      "end": 20.965,
+      "duration": 2.79,
+      "lead": 0.115,
+      "tail": 0.115
+    },
+    {
+      "take": "companion",
+      "id": 349,
+      "speaker": "companion",
+      "text": "I can walk you through the steps.",
+      "start": 21.36,
+      "end": 22.68,
+      "duration": 1.55,
+      "lead": 0.115,
+      "tail": 0.115
+    },
+    {
+      "take": "companion",
+      "id": 351,
+      "speaker": "companion",
+      "text": "Come on.",
+      "start": 23.205,
+      "end": 23.72,
+      "duration": 0.745,
+      "lead": 0.115,
+      "tail": 0.115
+    },
+    {
+      "take": "companion",
+      "id": 352,
+      "speaker": "companion",
+      "text": "Try my Turkish delight.",
+      "start": 24.31,
+      "end": 25.48,
+      "duration": 1.4,
+      "lead": 0.115,
+      "tail": 0.115
+    },
+    {
+      "take": "ontario",
+      "id": 394,
+      "speaker": "ontario",
+      "text": "Hey.",
+      "start": 0.255,
+      "end": 0.84,
+      "duration": 0.815,
+      "lead": 0.115,
+      "tail": 0.115
+    },
+    {
+      "take": "ontario",
+      "id": 396,
+      "speaker": "ontario",
+      "text": "Ottawa.",
+      "start": 1.72,
+      "end": 2.23,
+      "duration": 0.74,
+      "lead": 0.115,
+      "tail": 0.115
+    },
+    {
+      "take": "extra",
+      "id": 397,
+      "speaker": "extra",
+      "text": "Denver.",
+      "start": 33.905,
+      "end": 34.495,
+      "duration": 0.82,
+      "lead": 0.115,
+      "tail": 0.115
+    },
+    {
+      "take": "friend",
+      "id": 398,
+      "speaker": "friend",
+      "text": "Toronto.",
+      "start": 17.99,
+      "end": 18.62,
+      "duration": 0.86,
+      "lead": 0.115,
+      "tail": 0.115
+    },
+    {
+      "take": "california",
+      "id": 399,
+      "speaker": "california",
+      "text": "St. Louis.",
+      "start": 10.22,
+      "end": 10.91,
+      "duration": 0.92,
+      "lead": 0.115,
+      "tail": 0.115
+    },
+    {
+      "take": "on1",
+      "id": 401,
+      "speaker": "ontario",
+      "text": "Beautiful summers.",
+      "start": 5.785,
+      "end": 6.955,
+      "duration": 1.4,
+      "lead": 0.115,
+      "tail": 0.115
+    },
+    {
+      "take": "on1",
+      "id": 402,
+      "speaker": "ontario",
+      "text": "Great stargazing outside the cities.",
+      "start": 7.405,
+      "end": 9.45,
+      "duration": 2.275,
+      "lead": 0.115,
+      "tail": 0.115
+    }
+  ]
+}

@@ -1,0 +1,4132 @@
+[
+  {
+    "panel": "e001",
+    "scene": "e_dialup",
+    "kind": "speech",
+    "speaker": "kid",
+    "text": "Mom, can I go online?",
+    "beat": "Eleven-year-old stands beside an empty chair and a bulky CRT on a desk.",
+    "id": 0,
+    "voice": true
+  },
+  {
+    "panel": "e001",
+    "scene": "e_dialup",
+    "kind": "speech",
+    "speaker": "mom",
+    "text": "Okay, but only for a little bit. I need the phone soon.",
+    "beat": "Mom calls from offscreen at upper right.",
+    "id": 1,
+    "voice": true
+  },
+  {
+    "panel": "e002",
+    "scene": "e_dialup",
+    "kind": "silent",
+    "speaker": "kid",
+    "text": "",
+    "beat": "Seated now, he reaches across the keyboard to the mouse.",
+    "id": 2,
+    "voice": false
+  },
+  {
+    "panel": "e003",
+    "scene": "e_dialup",
+    "kind": "prop",
+    "speaker": "",
+    "text": "America Online",
+    "beat": "An arrow clicks the script logo under the triangular eye.",
+    "id": 3,
+    "voice": false
+  },
+  {
+    "panel": "e004",
+    "scene": "e_dialup",
+    "kind": "sfx",
+    "speaker": "",
+    "text": "BEEP BEEP BEEEEP\nBEEEE-OOOOO\n*KSHHHHHHH*",
+    "beat": "Modem tones dissolve into static above the computer.",
+    "id": 4,
+    "voice": false
+  },
+  {
+    "panel": "e004",
+    "scene": "e_dialup",
+    "kind": "speech",
+    "speaker": "welcome",
+    "text": "Welcome!",
+    "beat": "A voice bursts out of the monitor.",
+    "id": 5,
+    "voice": true
+  },
+  {
+    "panel": "e005",
+    "scene": "e_screen",
+    "kind": "silent",
+    "speaker": "",
+    "text": "",
+    "beat": "Front view in darkness: the whole CRT glows over the keyboard, mouse and desk.",
+    "id": 6,
+    "voice": false
+  },
+  {
+    "panel": "e006",
+    "scene": "e_screen",
+    "kind": "silent",
+    "speaker": "",
+    "text": "",
+    "beat": "Push in until the keyboard grazes the bottom edge.",
+    "id": 7,
+    "voice": false
+  },
+  {
+    "panel": "e007",
+    "scene": "e_screen",
+    "kind": "silent",
+    "speaker": "",
+    "text": "",
+    "beat": "The bezel and controls fill the frame.",
+    "id": 8,
+    "voice": false
+  },
+  {
+    "panel": "e008",
+    "scene": "e_screen",
+    "kind": "silent",
+    "speaker": "",
+    "text": "",
+    "beat": "Pass through the white glare, leaving only slivers of bezel.",
+    "id": 9,
+    "voice": false
+  },
+  {
+    "panel": "e009",
+    "scene": "e_drift",
+    "kind": "silent",
+    "speaker": "kid",
+    "text": "",
+    "beat": "The boy floats curled up in a little circle in a white void.",
+    "id": 10,
+    "voice": false
+  },
+  {
+    "panel": "e010",
+    "scene": "e_drift",
+    "kind": "speech",
+    "speaker": "kid",
+    "text": "Wheee!",
+    "beat": "Three successive poses trace a tumbling dashed loop.",
+    "id": 11,
+    "voice": true
+  },
+  {
+    "panel": "e011",
+    "scene": "e_drift",
+    "kind": "silent",
+    "speaker": "kid",
+    "text": "",
+    "beat": "He passes a large bubble of five people as another traveler skims by underneath.",
+    "id": 12,
+    "voice": false
+  },
+  {
+    "panel": "e012",
+    "scene": "e_asl",
+    "kind": "speech",
+    "speaker": "kid",
+    "text": "Hi!",
+    "beat": "He docks at the left edge of the group.",
+    "id": 13,
+    "voice": true
+  },
+  {
+    "panel": "e012",
+    "scene": "e_asl",
+    "kind": "speech",
+    "speaker": "california",
+    "text": "Hi. A/S/L?",
+    "beat": "Short-haired chatter near the opening greets him.",
+    "id": 14,
+    "voice": true
+  },
+  {
+    "panel": "e012",
+    "scene": "e_asl",
+    "kind": "speech",
+    "speaker": "kid",
+    "text": "What's A/S/L?",
+    "beat": "Still sideways, he peers inside.",
+    "id": 15,
+    "voice": true
+  },
+  {
+    "panel": "e012",
+    "scene": "e_asl",
+    "kind": "speech",
+    "speaker": "extra",
+    "text": "Age/sex/location.",
+    "beat": "Another member at the right spells it out.",
+    "id": 16,
+    "voice": true
+  },
+  {
+    "panel": "e013",
+    "scene": "e_asl",
+    "kind": "speech",
+    "speaker": "kid",
+    "text": "Location?",
+    "beat": "Now inside on the left, he faces two chatters.",
+    "id": 17,
+    "voice": true
+  },
+  {
+    "panel": "e013",
+    "scene": "e_asl",
+    "kind": "speech",
+    "speaker": "extra",
+    "text": "Like where do you live?",
+    "beat": "The tied-haired chatter above right clarifies.",
+    "id": 18,
+    "voice": true
+  },
+  {
+    "panel": "e013",
+    "scene": "e_asl",
+    "kind": "speech",
+    "speaker": "kid",
+    "text": "Virginia. You?",
+    "beat": "He turns to the figure in the middle.",
+    "id": 19,
+    "voice": true
+  },
+  {
+    "panel": "e013",
+    "scene": "e_asl",
+    "kind": "speech",
+    "speaker": "california",
+    "text": "California.",
+    "beat": "The short-haired chatter answers from the middle.",
+    "id": 20,
+    "voice": true
+  },
+  {
+    "panel": "e014",
+    "scene": "e_asl",
+    "kind": "speech",
+    "speaker": "kid",
+    "text": "Oh wow. What's California like?",
+    "beat": "The boy floats closer on the left.",
+    "id": 21,
+    "voice": true
+  },
+  {
+    "panel": "e014",
+    "scene": "e_asl",
+    "kind": "speech",
+    "speaker": "california",
+    "text": "Sunny. It's nice. Does Virginia have fireflies?",
+    "beat": "The Californian leans back at right.",
+    "id": 22,
+    "voice": true
+  },
+  {
+    "panel": "e014",
+    "scene": "e_asl",
+    "kind": "speech",
+    "speaker": "kid",
+    "text": "Yeah!",
+    "beat": "Quick reply from the left.",
+    "id": 23,
+    "voice": true
+  },
+  {
+    "panel": "e014",
+    "scene": "e_asl",
+    "kind": "speech",
+    "speaker": "california",
+    "text": "Ooh, jealous!",
+    "beat": "The Californian tilts forward.",
+    "id": 24,
+    "voice": true
+  },
+  {
+    "panel": "e015",
+    "scene": "e_asl",
+    "kind": "speech",
+    "speaker": "extra",
+    "text": "How old are you?",
+    "beat": "The tied-haired chatter descends from above.",
+    "id": 25,
+    "voice": true
+  },
+  {
+    "panel": "e015",
+    "scene": "e_asl",
+    "kind": "speech",
+    "speaker": "kid",
+    "text": "11.",
+    "beat": "The small figure at left answers.",
+    "id": 26,
+    "voice": true
+  },
+  {
+    "panel": "e015",
+    "scene": "e_asl",
+    "kind": "speech",
+    "speaker": "california",
+    "text": "OMG, he's just a baby.",
+    "beat": "The Californian recoils below right.",
+    "id": 27,
+    "voice": true
+  },
+  {
+    "panel": "e016",
+    "scene": "e_asl",
+    "kind": "speech",
+    "speaker": "extra",
+    "text": "Shoo.",
+    "beat": "The group pinches him off into a tiny bubble that shoots right.",
+    "id": 28,
+    "voice": true
+  },
+  {
+    "panel": "e017",
+    "scene": "e_sharing",
+    "kind": "speech",
+    "speaker": "kid",
+    "text": "Hey, nice to meet you.",
+    "beat": "His bubble passes one with a spiky-haired stranger.",
+    "id": 29,
+    "voice": true
+  },
+  {
+    "panel": "e017",
+    "scene": "e_sharing",
+    "kind": "speech",
+    "speaker": "stranger",
+    "text": "Chemtrails!",
+    "beat": "The stranger blurts from above right.",
+    "id": 30,
+    "voice": true
+  },
+  {
+    "panel": "e017",
+    "scene": "e_sharing",
+    "kind": "speech",
+    "speaker": "kid",
+    "text": "Never mind.",
+    "beat": "The boy continues along the dashed path.",
+    "id": 31,
+    "voice": true
+  },
+  {
+    "panel": "e018",
+    "scene": "e_sharing",
+    "kind": "speech",
+    "speaker": "extra",
+    "text": "Check out this picture!",
+    "beat": "A headband-wearing user holds up a dark astronomical picture.",
+    "id": 32,
+    "voice": true
+  },
+  {
+    "panel": "e018",
+    "scene": "e_sharing",
+    "kind": "prop",
+    "speaker": "",
+    "text": "APOD",
+    "beat": "Small heading above the star field on the tilted print.",
+    "id": 33,
+    "voice": false
+  },
+  {
+    "panel": "e018",
+    "scene": "e_sharing",
+    "kind": "speech",
+    "speaker": "kid",
+    "text": "Oh wow! Can I save it?",
+    "beat": "He floats on his back in the lower-right bubble.",
+    "id": 34,
+    "voice": true
+  },
+  {
+    "panel": "e018",
+    "scene": "e_sharing",
+    "kind": "speech",
+    "speaker": "extra",
+    "text": "Sure!",
+    "beat": "The picture's owner offers it over.",
+    "id": 35,
+    "voice": true
+  },
+  {
+    "panel": "e019",
+    "scene": "e_sharing",
+    "kind": "silent",
+    "speaker": "kid",
+    "text": "",
+    "beat": "Left inset: he carries the picture away in his bubble.",
+    "id": 36,
+    "voice": false
+  },
+  {
+    "panel": "e020",
+    "scene": "e_sharing",
+    "kind": "prop",
+    "speaker": "",
+    "text": "[C:]\nMy Documents\nPictures\nPretty\nSpace\nTrees\nPeople\nMisc",
+    "beat": "Over the boy at his desk, expand the folder tree and drag the file onto highlighted Space under Pretty. Misc is clipped.",
+    "id": 37,
+    "voice": false
+  },
+  {
+    "panel": "e021",
+    "scene": "e_sharing",
+    "kind": "silent",
+    "speaker": "kid",
+    "text": "",
+    "beat": "Right inset: empty-handed again, he drifts back out.",
+    "id": 38,
+    "voice": false
+  },
+  {
+    "panel": "e022",
+    "scene": "e_sharing",
+    "kind": "speech",
+    "speaker": "extra",
+    "text": "Check out this game!",
+    "beat": "A capped player passes a rectangular game board down through the wall of a larger room.",
+    "id": 39,
+    "voice": true
+  },
+  {
+    "panel": "e022",
+    "scene": "e_sharing",
+    "kind": "speech",
+    "speaker": "kid",
+    "text": "Oooh, neat!",
+    "beat": "The reclining boy takes the game as two other players watch.",
+    "id": 40,
+    "voice": true
+  },
+  {
+    "panel": "e023",
+    "scene": "e_encounters",
+    "kind": "speech",
+    "speaker": "kid",
+    "text": "Hi.",
+    "beat": "The boy glides in at lower left.",
+    "id": 41,
+    "voice": true
+  },
+  {
+    "panel": "e023",
+    "scene": "e_encounters",
+    "kind": "speech",
+    "speaker": "extra",
+    "text": "Who's your favorite Sailor Scout?",
+    "beat": "A costumed fan floats at right.",
+    "id": 42,
+    "voice": true
+  },
+  {
+    "panel": "e023",
+    "scene": "e_encounters",
+    "kind": "speech",
+    "speaker": "kid",
+    "text": "I don't know what that is.",
+    "beat": "The boy keeps moving.",
+    "id": 43,
+    "voice": true
+  },
+  {
+    "panel": "e023",
+    "scene": "e_encounters",
+    "kind": "speech",
+    "speaker": "extra",
+    "text": "How have you not seen Sailor Moon?!",
+    "beat": "The fan raises both hands to their face.",
+    "id": 44,
+    "voice": true
+  },
+  {
+    "panel": "e024",
+    "scene": "e_encounters",
+    "kind": "speech",
+    "speaker": "extra",
+    "text": "Wanna trade PC game cheat codes?",
+    "beat": "A player with a backwards cap approaches from the left.",
+    "id": 45,
+    "voice": true
+  },
+  {
+    "panel": "e024",
+    "scene": "e_encounters",
+    "kind": "speech",
+    "speaker": "kid",
+    "text": "No, I don't want to get in trouble.",
+    "beat": "He curls away at lower right.",
+    "id": 46,
+    "voice": true
+  },
+  {
+    "panel": "e025",
+    "scene": "e_encounters",
+    "kind": "crowd",
+    "speaker": "",
+    "text": "All your base are belong to us!",
+    "beat": "One of two raised-arm figures calls out from the top-right room.",
+    "id": 47,
+    "voice": false
+  },
+  {
+    "panel": "e025",
+    "scene": "e_encounters",
+    "kind": "thought",
+    "speaker": "kid",
+    "text": "!?",
+    "beat": "Punctuation hangs over him between the two rooms.",
+    "id": 48,
+    "voice": false
+  },
+  {
+    "panel": "e025",
+    "scene": "e_encounters",
+    "kind": "crowd",
+    "speaker": "",
+    "text": "All your base are belong to us!",
+    "beat": "A hat-wearing figure in a separate bubble echoes it from below left.",
+    "id": 49,
+    "voice": false
+  },
+  {
+    "panel": "e026",
+    "scene": "e_encounters",
+    "kind": "speech",
+    "speaker": "stranger",
+    "text": "Check out this picture!",
+    "beat": "A stranger holds a second, very different picture toward him.",
+    "id": 50,
+    "voice": true
+  },
+  {
+    "panel": "e026",
+    "scene": "e_encounters",
+    "kind": "speech",
+    "speaker": "kid",
+    "text": "Oh my God, ewwww!",
+    "beat": "He flinches back and covers his face.",
+    "id": 51,
+    "voice": true
+  },
+  {
+    "panel": "e027",
+    "scene": "e_zombo",
+    "kind": "crowd",
+    "speaker": "",
+    "text": "My spoon is too big",
+    "beat": "Upper left: a densely packed room along the winding trail.",
+    "id": 52,
+    "voice": false
+  },
+  {
+    "panel": "e027",
+    "scene": "e_zombo",
+    "kind": "crowd",
+    "speaker": "friend",
+    "text": "Welcome to ZomboCom",
+    "beat": "A lone greeter floats next to the spoon crowd.",
+    "id": 53,
+    "voice": true
+  },
+  {
+    "panel": "e027",
+    "scene": "e_zombo",
+    "kind": "crowd",
+    "speaker": "",
+    "text": "We like the moon",
+    "beat": "Musical notes span a large central crowd and a small linked room.",
+    "id": 54,
+    "voice": false
+  },
+  {
+    "panel": "e027",
+    "scene": "e_zombo",
+    "kind": "crowd",
+    "speaker": "",
+    "text": "You're the man now, dog",
+    "beat": "Lower left: voices spill from a cluster joined by thin lines.",
+    "id": 55,
+    "voice": false
+  },
+  {
+    "panel": "e027",
+    "scene": "e_zombo",
+    "kind": "crowd",
+    "speaker": "",
+    "text": "I kiss you!",
+    "beat": "A single person calls down beside the trail.",
+    "id": 56,
+    "voice": false
+  },
+  {
+    "panel": "e027",
+    "scene": "e_zombo",
+    "kind": "crowd",
+    "speaker": "",
+    "text": "A winner is you!",
+    "beat": "Below center, one small bubble links several others.",
+    "id": 57,
+    "voice": false
+  },
+  {
+    "panel": "e027",
+    "scene": "e_zombo",
+    "kind": "crowd",
+    "speaker": "",
+    "text": "Fail!",
+    "beat": "A tiny room under the central crowd shouts as the boy dips past.",
+    "id": 58,
+    "voice": false
+  },
+  {
+    "panel": "e027",
+    "scene": "e_zombo",
+    "kind": "crowd",
+    "speaker": "",
+    "text": "Gonads and strife",
+    "beat": "Notes rise from the lower middle rooms.",
+    "id": 59,
+    "voice": false
+  },
+  {
+    "panel": "e027",
+    "scene": "e_zombo",
+    "kind": "crowd",
+    "speaker": "",
+    "text": "It's peanut butter jelly time",
+    "beat": "At far right, a singing pair links to a room full of pictures.",
+    "id": 60,
+    "voice": false
+  },
+  {
+    "panel": "e028",
+    "scene": "e_downloads",
+    "kind": "speech",
+    "speaker": "extra",
+    "text": "Punch the monkey to win a free iPod?",
+    "beat": "A pitchman holds a sheet with a monkey face in the upper bubble.",
+    "id": 61,
+    "voice": true
+  },
+  {
+    "panel": "e028",
+    "scene": "e_downloads",
+    "kind": "speech",
+    "speaker": "kid",
+    "text": "No.",
+    "beat": "The boy sails beneath the ad.",
+    "id": 62,
+    "voice": true
+  },
+  {
+    "panel": "e028",
+    "scene": "e_downloads",
+    "kind": "speech",
+    "speaker": "extra",
+    "text": "Want to install Comet Cursor?",
+    "beat": "The same pitchman tries again.",
+    "id": 63,
+    "voice": true
+  },
+  {
+    "panel": "e028",
+    "scene": "e_downloads",
+    "kind": "speech",
+    "speaker": "kid",
+    "text": "No!",
+    "beat": "He snaps back from the lower bubble.",
+    "id": 64,
+    "voice": true
+  },
+  {
+    "panel": "e029",
+    "scene": "e_downloads",
+    "kind": "speech",
+    "speaker": "extra",
+    "text": "Want to trade MP3s?",
+    "beat": "An upside-down trader unfurls a scrolling file list.",
+    "id": 65,
+    "voice": true
+  },
+  {
+    "panel": "e029",
+    "scene": "e_downloads",
+    "kind": "prop",
+    "speaker": "",
+    "text": "The Clash - My Sharona.mp3\nBob Marley - Red Red Wine.mp3\nNeil Young-Horse With No Name.mp3\nPhish - Gin N Juice.mp3\nSystem Of A Down - Zelda.mp3\nWeezer - Teenage Wasteland.mp3\nRockapella - Title Of The Song.mp3\nWeird Al - Cows With Guns.mp3\nNo Doubt - Come On Eileen.mp3",
+    "beat": "Keep all the misattributions. Show a scrollbar at right and crop the last filename along its baseline.",
+    "id": 66,
+    "voice": false
+  },
+  {
+    "panel": "e029",
+    "scene": "e_downloads",
+    "kind": "speech",
+    "speaker": "kid",
+    "text": "Ooh, thanks!",
+    "beat": "Three poses below the list: drift, reach up to take a file, drift on.",
+    "id": 67,
+    "voice": true
+  },
+  {
+    "panel": "e030",
+    "scene": "e_keys",
+    "kind": "speech",
+    "speaker": "whitehat",
+    "text": "Sending encrypted messages over public channels requires a shared secret password.",
+    "beat": "A flat-brimmed hat speaks inside a busy room overhead.",
+    "id": 68,
+    "voice": true
+  },
+  {
+    "panel": "e030",
+    "scene": "e_keys",
+    "kind": "speech",
+    "speaker": "beard",
+    "text": "Wrong! You can do it with public key algorithms. Check out this paper.",
+    "beat": "The man with the beard holds the paper up to White Hat.",
+    "id": 69,
+    "voice": true
+  },
+  {
+    "panel": "e030",
+    "scene": "e_keys",
+    "kind": "speech",
+    "speaker": "teen",
+    "text": "Whoa, can I see that?",
+    "beat": "The young visitor stops below the room and looks up.",
+    "id": 70,
+    "voice": true
+  },
+  {
+    "panel": "e031",
+    "scene": "e_keys",
+    "kind": "speech",
+    "speaker": "teen",
+    "text": "Coool.",
+    "beat": "Inset at right: he slips through a neck in the wall to read the paper.",
+    "id": 71,
+    "voice": true
+  },
+  {
+    "panel": "e032",
+    "scene": "e_client",
+    "kind": "speech",
+    "speaker": "whitehat",
+    "text": "Hey! Read the chat rules. You have to connect with an open-source client.",
+    "beat": "Both linked warnings point to White Hat as he lunges toward the visitor.",
+    "id": 72,
+    "voice": true
+  },
+  {
+    "panel": "e032",
+    "scene": "e_client",
+    "kind": "speech",
+    "speaker": "whitehat",
+    "text": "Scram, Microsoft kid.",
+    "beat": "The hatted regular lunges toward him.",
+    "id": 73,
+    "voice": true
+  },
+  {
+    "panel": "e032",
+    "scene": "e_client",
+    "kind": "speech",
+    "speaker": "teen",
+    "text": "Huh?",
+    "beat": "He clutches the paper near the bottom of the room.",
+    "id": 74,
+    "voice": true
+  },
+  {
+    "panel": "e033",
+    "scene": "e_client",
+    "kind": "silent",
+    "speaker": "teen",
+    "text": "",
+    "beat": "Top inset: the room spits him out upside down amid little dots.",
+    "id": 75,
+    "voice": false
+  },
+  {
+    "panel": "e034",
+    "scene": "e_client",
+    "kind": "thought",
+    "speaker": "teen",
+    "text": "???",
+    "beat": "Bottom inset: back at his computer, he stares in confusion.",
+    "id": 76,
+    "voice": false
+  },
+  {
+    "panel": "e035",
+    "scene": "e_client",
+    "kind": "prop",
+    "speaker": "",
+    "text": "Google™",
+    "beat": "The search page floats above his CRT, with two buttons below the box.",
+    "id": 77,
+    "voice": false
+  },
+  {
+    "panel": "e035",
+    "scene": "e_client",
+    "kind": "prop",
+    "speaker": "",
+    "text": "open source",
+    "beat": "He types the two words into the search box.",
+    "id": 78,
+    "voice": false
+  },
+  {
+    "panel": "e036",
+    "scene": "e_client",
+    "kind": "prop",
+    "speaker": "",
+    "text": "Downloading...",
+    "beat": "A jagged lead points to the monitor.",
+    "id": 79,
+    "voice": false
+  },
+  {
+    "panel": "e036",
+    "scene": "e_client",
+    "kind": "prop",
+    "speaker": "",
+    "text": "Installing...",
+    "beat": "Second status appears underneath.",
+    "id": 80,
+    "voice": false
+  },
+  {
+    "panel": "e037",
+    "scene": "e_client",
+    "kind": "speech",
+    "speaker": "whitehat",
+    "text": "Better. Come on in.",
+    "beat": "The hatted regular beckons. The teen's bubble now has a dashed outer ring.",
+    "id": 81,
+    "voice": true
+  },
+  {
+    "panel": "e038",
+    "scene": "e_forum",
+    "kind": "speech",
+    "speaker": "teen",
+    "text": "So what is this place?",
+    "beat": "Inside the double-edged room, he passes two pinned sheets and a reclining reader.",
+    "id": 82,
+    "voice": true
+  },
+  {
+    "panel": "e039",
+    "scene": "e_forum",
+    "kind": "speech",
+    "speaker": "pony",
+    "text": "Well, it started as a message board for a friend group at East Valley High School. But then it grew into a big Star Trek fanfic hub for a while.",
+    "beat": "A ponytailed member at right recounts the history to the teen.",
+    "id": 83,
+    "voice": true
+  },
+  {
+    "panel": "e039",
+    "scene": "e_forum",
+    "kind": "speech",
+    "speaker": "pony",
+    "text": "Now we mostly hang out.",
+    "beat": "The two hover together in the open space.",
+    "id": 84,
+    "voice": true
+  },
+  {
+    "panel": "e040",
+    "scene": "e_forum",
+    "kind": "prop",
+    "speaker": "",
+    "text": "Links",
+    "beat": "Tour the pinned banners, starting at upper left.",
+    "id": 85,
+    "voice": false
+  },
+  {
+    "panel": "e040",
+    "scene": "e_forum",
+    "kind": "prop",
+    "speaker": "",
+    "text": "RIAA",
+    "beat": "A slash crosses the letters on a protest placard held high at upper right.",
+    "id": 86,
+    "voice": false
+  },
+  {
+    "panel": "e040",
+    "scene": "e_forum",
+    "kind": "prop",
+    "speaker": "",
+    "text": "Teh prØn\n1337 h4x0rz\nONLY!!!",
+    "beat": "Small leetspeak sign under the crossed-out RIAA placard; stylized letters ambiguous.",
+    "id": 87,
+    "voice": false
+  },
+  {
+    "panel": "e040",
+    "scene": "e_forum",
+    "kind": "prop",
+    "speaker": "",
+    "text": "Warez",
+    "beat": "Along the dashed path, a tilted notice hangs above a floating reader and loose pages.",
+    "id": 88,
+    "voice": false
+  },
+  {
+    "panel": "e040",
+    "scene": "e_forum",
+    "kind": "prop",
+    "speaker": "",
+    "text": "Inside jokes",
+    "beat": "The lower board passes as the teen winds right.",
+    "id": 89,
+    "voice": false
+  },
+  {
+    "panel": "e041",
+    "scene": "e_forum",
+    "kind": "speech",
+    "speaker": "teen",
+    "text": "Hi. I'm new.",
+    "beat": "He introduces himself to a member holding a sheet.",
+    "id": 90,
+    "voice": true
+  },
+  {
+    "panel": "e041",
+    "scene": "e_forum",
+    "kind": "speech",
+    "speaker": "spike",
+    "text": "I tried so hard and got so far.",
+    "beat": "The spiky-haired member in the middle automatically replies.",
+    "id": 91,
+    "voice": true
+  },
+  {
+    "panel": "e041",
+    "scene": "e_forum",
+    "kind": "speech",
+    "speaker": "teen",
+    "text": "Tried what?",
+    "beat": "The newcomer leans in from the left.",
+    "id": 92,
+    "voice": true
+  },
+  {
+    "panel": "e041",
+    "scene": "e_forum",
+    "kind": "speech",
+    "speaker": "spike",
+    "text": "I tried so hard and got so far.",
+    "beat": "Exactly the same reply from the middle.",
+    "id": 93,
+    "voice": true
+  },
+  {
+    "panel": "e041",
+    "scene": "e_forum",
+    "kind": "speech",
+    "speaker": "teen",
+    "text": "Huh?",
+    "beat": "He waits for an explanation.",
+    "id": 94,
+    "voice": true
+  },
+  {
+    "panel": "e041",
+    "scene": "e_forum",
+    "kind": "speech",
+    "speaker": "friend",
+    "text": "He has an away message.",
+    "beat": "A tied-haired bystander explains from the right.",
+    "id": 95,
+    "voice": true
+  },
+  {
+    "panel": "e042",
+    "scene": "e_badgers",
+    "kind": "crowd",
+    "speaker": "",
+    "text": "Badger badger\nBadger badger\nMushroom\nMushroom",
+    "beat": "The trail dips under a chant from the upper-left rooms; stress both mushrooms.",
+    "id": 96,
+    "voice": false
+  },
+  {
+    "panel": "e042",
+    "scene": "e_badgers",
+    "kind": "crowd",
+    "speaker": "",
+    "text": "G.I. Joooooe",
+    "beat": "A small bubble at top center-left stretches out the name.",
+    "id": 97,
+    "voice": false
+  },
+  {
+    "panel": "e042",
+    "scene": "e_badgers",
+    "kind": "crowd",
+    "speaker": "extra",
+    "text": "O RLY?",
+    "beat": "Above the trail, a tiny room answers.",
+    "id": 98,
+    "voice": true
+  },
+  {
+    "panel": "e042",
+    "scene": "e_badgers",
+    "kind": "crowd",
+    "speaker": "",
+    "text": "Trogdor!!",
+    "beat": "A packed room calls out at upper right.",
+    "id": 99,
+    "voice": false
+  },
+  {
+    "panel": "e042",
+    "scene": "e_badgers",
+    "kind": "crowd",
+    "speaker": "",
+    "text": "W00t!",
+    "beat": "Below the G.I. Joe shout, a pair cheers.",
+    "id": 100,
+    "voice": false
+  },
+  {
+    "panel": "e042",
+    "scene": "e_badgers",
+    "kind": "crowd",
+    "speaker": "",
+    "text": "OMGWTFBBQ",
+    "beat": "A lone figure on the rising path fires off letters.",
+    "id": 101,
+    "voice": false
+  },
+  {
+    "panel": "e042",
+    "scene": "e_badgers",
+    "kind": "crowd",
+    "speaker": "",
+    "text": "But I am le tired",
+    "beat": "A small cluster near the right edge replies.",
+    "id": 102,
+    "voice": false
+  },
+  {
+    "panel": "e042",
+    "scene": "e_badgers",
+    "kind": "crowd",
+    "speaker": "",
+    "text": "Pics or it didn't happen",
+    "beat": "The left cluster calls across the dashed route.",
+    "id": 103,
+    "voice": false
+  },
+  {
+    "panel": "e042",
+    "scene": "e_badgers",
+    "kind": "crowd",
+    "speaker": "",
+    "text": "I put on my robe and wizard hat",
+    "beat": "Two figures float to the right of the words.",
+    "id": 104,
+    "voice": false
+  },
+  {
+    "panel": "e042",
+    "scene": "e_badgers",
+    "kind": "crowd",
+    "speaker": "friend",
+    "text": "It's a trap!",
+    "beat": "A warning comes from the large room at lower left.",
+    "id": 105,
+    "voice": true
+  },
+  {
+    "panel": "e042",
+    "scene": "e_badgers",
+    "kind": "crowd",
+    "speaker": "",
+    "text": "ROFLcopter!",
+    "beat": "A bubble of tiny pictures shouts from below center.",
+    "id": 106,
+    "voice": false
+  },
+  {
+    "panel": "e042",
+    "scene": "e_badgers",
+    "kind": "crowd",
+    "speaker": "",
+    "text": "How do I shot web?",
+    "beat": "A tiny room below the wizard-hat exchange asks.",
+    "id": 107,
+    "voice": false
+  },
+  {
+    "panel": "e042",
+    "scene": "e_badgers",
+    "kind": "crowd",
+    "speaker": "",
+    "text": "Numa numa",
+    "beat": "Musical notes around the pair at lower right.",
+    "id": 108,
+    "voice": false
+  },
+  {
+    "panel": "e043",
+    "scene": "e_narnia",
+    "kind": "speech",
+    "speaker": "whitehat",
+    "text": "Oh, you again. Welcome back.",
+    "beat": "The hat greets the familiar double-ringed bubble below a forum full of readers.",
+    "id": 109,
+    "voice": true
+  },
+  {
+    "panel": "e043",
+    "scene": "e_narnia",
+    "kind": "speech",
+    "speaker": "teen",
+    "text": "Hi!",
+    "beat": "The teen arrives from the lower left.",
+    "id": 110,
+    "voice": true
+  },
+  {
+    "panel": "e044",
+    "scene": "e_narnia",
+    "kind": "silent",
+    "speaker": "teen",
+    "text": "",
+    "beat": "Inset: he crosses the dashed boundary and approaches a bearded reader and a loose sheet.",
+    "id": 111,
+    "voice": false
+  },
+  {
+    "panel": "e045",
+    "scene": "e_narnia",
+    "kind": "speech",
+    "speaker": "extra",
+    "text": "...but the White Witch originally came from Charn.",
+    "beat": "A voice enters from offscreen right as the bearded regular reads.",
+    "id": 112,
+    "voice": true
+  },
+  {
+    "panel": "e045",
+    "scene": "e_narnia",
+    "kind": "thought",
+    "speaker": "teen",
+    "text": "Ooh, they're talking about Narnia!",
+    "beat": "The teen perks up at left under a thought cloud.",
+    "id": 113,
+    "voice": true
+  },
+  {
+    "panel": "e046",
+    "scene": "e_narnia",
+    "kind": "speech",
+    "speaker": "pony",
+    "text": "The first time I read the Narnia books, I didn't get that they were Christian.",
+    "beat": "The ponytailed member speaks beside the hat and a tied-haired friend.",
+    "id": 114,
+    "voice": true
+  },
+  {
+    "panel": "e046",
+    "scene": "e_narnia",
+    "kind": "speech",
+    "speaker": "blogger",
+    "text": "Same!",
+    "beat": "A dark-haired girl floats upside down to their right.",
+    "id": 115,
+    "voice": true
+  },
+  {
+    "panel": "e046",
+    "scene": "e_narnia",
+    "kind": "thought",
+    "speaker": "teen",
+    "text": "Hey, me too.",
+    "beat": "The teen hangs back at lower left; another reader dives in at far right.",
+    "id": 116,
+    "voice": true
+  },
+  {
+    "panel": "e047",
+    "scene": "e_narnia",
+    "kind": "speech",
+    "speaker": "pony",
+    "text": "Those later books did get weird.",
+    "beat": "The curved speech tail ends at the ponytailed reader beside White Hat.",
+    "id": 117,
+    "voice": true
+  },
+  {
+    "panel": "e047",
+    "scene": "e_narnia",
+    "kind": "speech",
+    "speaker": "friend",
+    "text": "Didn't Susan kinda get kicked out of Heaven for liking makeup and boys?",
+    "beat": "The tied-haired member gestures toward the reclining girl.",
+    "id": 118,
+    "voice": true
+  },
+  {
+    "panel": "e047",
+    "scene": "e_narnia",
+    "kind": "speech",
+    "speaker": "blogger",
+    "text": "Basically!",
+    "beat": "Still upside down on the right, she answers.",
+    "id": 119,
+    "voice": true
+  },
+  {
+    "panel": "e048",
+    "scene": "e_narnia",
+    "kind": "speech",
+    "speaker": "teen",
+    "text": "My problem with Narnia is that it made Turkish delight sound amazing. Edmund betrayed them all to the Witch for it! When I finally had it, I was so disappointed.",
+    "beat": "The teen finally joins in from the left of the group.",
+    "id": 120,
+    "voice": true
+  },
+  {
+    "panel": "e048",
+    "scene": "e_narnia",
+    "kind": "speech",
+    "speaker": "friend",
+    "text": "Haha, yeah.",
+    "beat": "The tied-haired member laughs beside the ponytail.",
+    "id": 121,
+    "voice": true
+  },
+  {
+    "panel": "e048",
+    "scene": "e_narnia",
+    "kind": "speech",
+    "speaker": "extra",
+    "text": "Look, they didn't have Skittles in the 1940s.",
+    "beat": "The glasses-wearing regular at far right delivers the punchline.",
+    "id": 122,
+    "voice": true
+  },
+  {
+    "panel": "e049",
+    "scene": "e_narnia",
+    "kind": "speech",
+    "speaker": "blogger",
+    "text": "Actually, a lot of confections sold as “Turkish delight” aren't the real thing. Genuine Turkish delight is good!",
+    "beat": "The dark-haired girl swoops down headfirst between the hat and the teen.",
+    "id": 123,
+    "voice": true
+  },
+  {
+    "panel": "e049",
+    "scene": "e_narnia",
+    "kind": "speech",
+    "speaker": "teen",
+    "text": "Oh?",
+    "beat": "He turns toward her as the others drift back.",
+    "id": 124,
+    "voice": true
+  },
+  {
+    "panel": "e050",
+    "scene": "e_recipes",
+    "kind": "speech",
+    "speaker": "blogger",
+    "text": "My fantasy recipe LiveJournal explains how to make it properly.",
+    "beat": "She spreads five recipe sheets around the two of them.",
+    "id": 125,
+    "voice": true
+  },
+  {
+    "panel": "e051",
+    "scene": "e_recipes",
+    "kind": "speech",
+    "speaker": "teen",
+    "text": "Ooh, you have a Redwall section!",
+    "beat": "He picks up a page on the left.",
+    "id": 126,
+    "voice": true
+  },
+  {
+    "panel": "e051",
+    "scene": "e_recipes",
+    "kind": "speech",
+    "speaker": "blogger",
+    "text": "Yes! I loved those feast descriptions.",
+    "beat": "She floats among the other sheets at right.",
+    "id": 127,
+    "voice": true
+  },
+  {
+    "panel": "e051",
+    "scene": "e_recipes",
+    "kind": "speech",
+    "speaker": "teen",
+    "text": "This tag system is really well structured.",
+    "beat": "He studies the page in his hands.",
+    "id": 128,
+    "voice": true
+  },
+  {
+    "panel": "e051",
+    "scene": "e_recipes",
+    "kind": "speech",
+    "speaker": "blogger",
+    "text": "Thank you!",
+    "beat": "She holds up two pages.",
+    "id": 129,
+    "voice": true
+  },
+  {
+    "panel": "e052",
+    "scene": "e_recipes",
+    "kind": "speech",
+    "speaker": "teen",
+    "text": "Oh, this one looks amazing. And honestly not too hard!",
+    "beat": "He singles out a recipe above her, emphasizing this.",
+    "id": 130,
+    "voice": true
+  },
+  {
+    "panel": "e052",
+    "scene": "e_recipes",
+    "kind": "speech",
+    "speaker": "blogger",
+    "text": "If we ever meet up IRL we should make it.",
+    "beat": "The girl suggests it casually from below.",
+    "id": 131,
+    "voice": true
+  },
+  {
+    "panel": "e053",
+    "scene": "e_goodnight",
+    "kind": "speech",
+    "speaker": "blogger",
+    "text": "Anyway, I gotta go! It's bedtime here.",
+    "beat": "She waves and streaks away toward the upper left.",
+    "id": 132,
+    "voice": true
+  },
+  {
+    "panel": "e053",
+    "scene": "e_goodnight",
+    "kind": "speech",
+    "speaker": "teen",
+    "text": "Goodnight!",
+    "beat": "He stays behind with one drifting recipe.",
+    "id": 133,
+    "voice": true
+  },
+  {
+    "panel": "e054",
+    "scene": "e_goodnight",
+    "kind": "silent",
+    "speaker": "teen",
+    "text": "",
+    "beat": "Black frame: only a gray silhouette at the desk and a bright crescent on his face.",
+    "id": 134,
+    "voice": false
+  },
+  {
+    "panel": "e055",
+    "scene": "e_goodnight",
+    "kind": "thought",
+    "speaker": "teen",
+    "text": "“If we ever meet up IRL.”",
+    "beat": "At his desk facing right, he replays her suggestion.",
+    "id": 135,
+    "voice": true
+  },
+  {
+    "panel": "e056",
+    "scene": "e_goodnight",
+    "kind": "thought",
+    "speaker": "blogger",
+    "text": "“This tag system is really well structured.”",
+    "beat": "At her mirrored desk facing left, she replays his compliment.",
+    "id": 136,
+    "voice": true
+  },
+  {
+    "panel": "e057",
+    "scene": "e_geology",
+    "kind": "speech",
+    "speaker": "teen",
+    "text": "I question the geology of Tolkien's world. How did these mountains form?",
+    "beat": "He points to the mountain ranges on a map between him and the dark-haired girl.",
+    "id": 137,
+    "voice": true
+  },
+  {
+    "panel": "e057",
+    "scene": "e_geology",
+    "kind": "speech",
+    "speaker": "blogger",
+    "text": "Maybe there's a mantle hotspot, like under the Yellowstone supervolcano.",
+    "beat": "She studies the map from its right side.",
+    "id": 138,
+    "voice": true
+  },
+  {
+    "panel": "e057",
+    "scene": "e_geology",
+    "kind": "speech",
+    "speaker": "teen",
+    "text": "The Yellowstone what?",
+    "beat": "The map holder stresses the last word.",
+    "id": 139,
+    "voice": true
+  },
+  {
+    "panel": "e057",
+    "scene": "e_geology",
+    "kind": "speech",
+    "speaker": "blogger",
+    "text": "Ooh, let me show you!",
+    "beat": "She answers as a ponytailed traveler crosses the right edge.",
+    "id": 140,
+    "voice": true
+  },
+  {
+    "panel": "e058",
+    "scene": "e_web",
+    "kind": "crowd",
+    "speaker": "",
+    "text": "Pirates vs ninjas!",
+    "beat": "Pull far back: hundreds of linked rooms flank a winding dashed route, starting at upper left.",
+    "id": 141,
+    "voice": false
+  },
+  {
+    "panel": "e058",
+    "scene": "e_web",
+    "kind": "crowd",
+    "speaker": "",
+    "text": "ZALGO",
+    "beat": "Diacritics swarm above and below the letters near the top fork.",
+    "id": 142,
+    "voice": false
+  },
+  {
+    "panel": "e058",
+    "scene": "e_web",
+    "kind": "crowd",
+    "speaker": "",
+    "text": "Electronik Supersonik",
+    "beat": "Notes surround the words above the right-hand cluster.",
+    "id": 143,
+    "voice": false
+  },
+  {
+    "panel": "e058",
+    "scene": "e_web",
+    "kind": "crowd",
+    "speaker": "",
+    "text": "I'm Captain Jean-Luc Picard of the USS Enterprise",
+    "beat": "A song stretches over the cluster on the left.",
+    "id": 144,
+    "voice": false
+  },
+  {
+    "panel": "e058",
+    "scene": "e_web",
+    "kind": "crowd",
+    "speaker": "",
+    "text": "You wouldn't steal a car",
+    "beat": "Heavy uneven type with the small a raised between steal and car.",
+    "id": 145,
+    "voice": false
+  },
+  {
+    "panel": "e058",
+    "scene": "e_web",
+    "kind": "crowd",
+    "speaker": "",
+    "text": "Bill S. Preston and Theodore Logan, Spock, the Rock, Doc Ock, and Hulk Hogan",
+    "beat": "A musical list runs down the right edge.",
+    "id": 146,
+    "voice": false
+  },
+  {
+    "panel": "e058",
+    "scene": "e_web",
+    "kind": "crowd",
+    "speaker": "",
+    "text": "Chuck Norris doesn't sleep. He waits.",
+    "beat": "The route bends down and left around a one-liner.",
+    "id": 147,
+    "voice": false
+  },
+  {
+    "panel": "e059",
+    "scene": "e_web",
+    "kind": "speech",
+    "speaker": "beard",
+    "text": "See, once you confirm someone's identity in person, you can sign their key. Then everyone who trusts you will partially trust those people, too, creating a decentralized web of trust.",
+    "beat": "Right inset: the bearded regular gestures at a drawing of linked keys beside the hat.",
+    "id": 148,
+    "voice": true
+  },
+  {
+    "panel": "e059",
+    "scene": "e_web",
+    "kind": "speech",
+    "speaker": "teen",
+    "text": "That's cool!",
+    "beat": "The teen faces the diagram, with a bespectacled regular behind him.",
+    "id": 149,
+    "voice": true
+  },
+  {
+    "panel": "e059",
+    "scene": "e_web",
+    "kind": "speech",
+    "speaker": "whitehat",
+    "text": "It's gonna be the future of email!",
+    "beat": "The hatted regular next to the diagram makes a prediction.",
+    "id": 150,
+    "voice": true
+  },
+  {
+    "panel": "e060",
+    "scene": "e_web",
+    "kind": "crowd",
+    "speaker": "",
+    "text": "They're taking the hobbits to Isengard!",
+    "beat": "Resume the route through music at the left of the inset.",
+    "id": 151,
+    "voice": false
+  },
+  {
+    "panel": "e060",
+    "scene": "e_web",
+    "kind": "crowd",
+    "speaker": "",
+    "text": "I herd u liek Mudkips",
+    "beat": "Tiny satellites encircle a large room below the misspelled message.",
+    "id": 152,
+    "voice": false
+  },
+  {
+    "panel": "e060",
+    "scene": "e_web",
+    "kind": "crowd",
+    "speaker": "friend",
+    "text": "Do a barrel roll!",
+    "beat": "A command between the two large left-hand rooms.",
+    "id": 153,
+    "voice": true
+  },
+  {
+    "panel": "e060",
+    "scene": "e_web",
+    "kind": "crowd",
+    "speaker": "",
+    "text": "Leeeeroy Jennnkins",
+    "beat": "A drawn-out cry echoes beside the path.",
+    "id": 154,
+    "voice": false
+  },
+  {
+    "panel": "e060",
+    "scene": "e_web",
+    "kind": "crowd",
+    "speaker": "",
+    "text": "Longcat is long",
+    "beat": "A small community sits below the vast central bubble.",
+    "id": 155,
+    "voice": false
+  },
+  {
+    "panel": "e060",
+    "scene": "e_web",
+    "kind": "crowd",
+    "speaker": "",
+    "text": "Candleja—",
+    "beat": "At the lower-left edge the name cuts off abruptly.",
+    "id": 156,
+    "voice": false
+  },
+  {
+    "panel": "e060",
+    "scene": "e_web",
+    "kind": "crowd",
+    "speaker": "",
+    "text": "It's over 9000!!!",
+    "beat": "The dashed route sweeps right beneath the web-of-trust inset.",
+    "id": 157,
+    "voice": false
+  },
+  {
+    "panel": "e061",
+    "scene": "e_search",
+    "kind": "prop",
+    "speaker": "",
+    "text": "Statue of Liberty wiki",
+    "beat": "Left inset: a blinking caret and dropdown arrow follow the search query.",
+    "id": 158,
+    "voice": false
+  },
+  {
+    "panel": "e061",
+    "scene": "e_search",
+    "kind": "prop",
+    "speaker": "",
+    "text": "Statue of Liberty on Wikipedia, the free encyclopedia",
+    "beat": "First autocomplete result in the outlined box.",
+    "id": 159,
+    "voice": false
+  },
+  {
+    "panel": "e061",
+    "scene": "e_search",
+    "kind": "prop",
+    "speaker": "",
+    "text": "Statue of Liberty on wikiFeet, your source for celebrity feet pics",
+    "beat": "The second result fills the row immediately below.",
+    "id": 160,
+    "voice": false
+  },
+  {
+    "panel": "e061",
+    "scene": "e_search",
+    "kind": "speech",
+    "speaker": "teen",
+    "text": "Um...",
+    "beat": "He pauses at the computer underneath the results.",
+    "id": 161,
+    "voice": true
+  },
+  {
+    "panel": "e062",
+    "scene": "e_search",
+    "kind": "crowd",
+    "speaker": "",
+    "text": "It's a series of tubes",
+    "beat": "The route turns between rooms over the next inset.",
+    "id": 162,
+    "voice": false
+  },
+  {
+    "panel": "e062",
+    "scene": "e_search",
+    "kind": "crowd",
+    "speaker": "",
+    "text": "Will it blend?",
+    "beat": "The trail doubles back past the central question.",
+    "id": 163,
+    "voice": false
+  },
+  {
+    "panel": "e062",
+    "scene": "e_search",
+    "kind": "crowd",
+    "speaker": "",
+    "text": "How is babby formed?",
+    "beat": "A misspelled question just right of the search inset.",
+    "id": 164,
+    "voice": false
+  },
+  {
+    "panel": "e063",
+    "scene": "e_search",
+    "kind": "speech",
+    "speaker": "teen",
+    "text": "Haha, look at this screenshot.",
+    "beat": "Right inset: he presents a screenshot to two forum regulars.",
+    "id": 165,
+    "voice": true
+  },
+  {
+    "panel": "e063",
+    "scene": "e_search",
+    "kind": "speech",
+    "speaker": "extra",
+    "text": "Ewwwwww, is that Internet Explorer?",
+    "beat": "The bespectacled regular at far right peers at it.",
+    "id": 166,
+    "voice": true
+  },
+  {
+    "panel": "e063",
+    "scene": "e_search",
+    "kind": "speech",
+    "speaker": "teen",
+    "text": "Yeah but ignore that and look at the—",
+    "beat": "He tries to redirect them to the actual content.",
+    "id": 167,
+    "voice": true
+  },
+  {
+    "panel": "e063",
+    "scene": "e_search",
+    "kind": "speech",
+    "speaker": "whitehat",
+    "text": "Absolutely not. Get Firefox or get lost.",
+    "beat": "The hatted member in the middle cuts him off.",
+    "id": 168,
+    "voice": true
+  },
+  {
+    "panel": "e064",
+    "scene": "e_search",
+    "kind": "crowd",
+    "speaker": "",
+    "text": "None pizza with left beef",
+    "beat": "The winding route leaves the screenshot and passes a small central bubble.",
+    "id": 169,
+    "voice": false
+  },
+  {
+    "panel": "e064",
+    "scene": "e_search",
+    "kind": "crowd",
+    "speaker": "",
+    "text": "Don't tase me, bro!",
+    "beat": "A shout just below the search box.",
+    "id": 170,
+    "voice": false
+  },
+  {
+    "panel": "e064",
+    "scene": "e_search",
+    "kind": "crowd",
+    "speaker": "",
+    "text": "The cake is a lie",
+    "beat": "At left a chain of tiny communities wraps around the words.",
+    "id": 171,
+    "voice": false
+  },
+  {
+    "panel": "e064",
+    "scene": "e_search",
+    "kind": "crowd",
+    "speaker": "",
+    "text": "09 F9 11 02 9D 74\nE3 5B D8 41 56\nC5 63 56 88 C0",
+    "beat": "Three rows of hexadecimal digits hang over a small linked room.",
+    "id": 172,
+    "voice": false
+  },
+  {
+    "panel": "e064",
+    "scene": "e_search",
+    "kind": "crowd",
+    "speaker": "",
+    "text": "I can haz cheezburger",
+    "beat": "The dashed trail curls down the left margin through ever more rooms.",
+    "id": 173,
+    "voice": false
+  },
+  {
+    "panel": "e065",
+    "scene": "e_late",
+    "kind": "speech",
+    "speaker": "lead",
+    "text": "...and I just suddenly go from relaxed and comfortable to totally freezing up.",
+    "beat": "The young adult floats on the left, alone with the dark-haired blogger.",
+    "id": 174,
+    "voice": true
+  },
+  {
+    "panel": "e065",
+    "scene": "e_late",
+    "kind": "speech",
+    "speaker": "blogger",
+    "text": "I know, right??? People talk to me and it's like I'm staring at myself from outside.",
+    "beat": "She throws up both hands in recognition.",
+    "id": 175,
+    "voice": true
+  },
+  {
+    "panel": "e066",
+    "scene": "e_late",
+    "kind": "speech",
+    "speaker": "lead",
+    "text": "I've never talked to someone about this stuff before.",
+    "beat": "He tips toward her across the blank space.",
+    "id": 176,
+    "voice": true
+  },
+  {
+    "panel": "e066",
+    "scene": "e_late",
+    "kind": "speech",
+    "speaker": "blogger",
+    "text": "Me neither.",
+    "beat": "She reclines almost upside down.",
+    "id": 177,
+    "voice": true
+  },
+  {
+    "panel": "e067",
+    "scene": "e_late",
+    "kind": "speech",
+    "speaker": "lead",
+    "text": "Wait, how is it 2:30 AM?!",
+    "beat": "Cut back to his desk and narrow monitor.",
+    "id": 178,
+    "voice": true
+  },
+  {
+    "panel": "e067",
+    "scene": "e_late",
+    "kind": "speech",
+    "speaker": "blogger",
+    "text": "...Oh my God. OK, goodnight.",
+    "beat": "Her reply comes down a jagged line from the computer.",
+    "id": 179,
+    "voice": true
+  },
+  {
+    "panel": "e067",
+    "scene": "e_late",
+    "kind": "speech",
+    "speaker": "lead",
+    "text": "Goodnight!",
+    "beat": "He answers from his chair.",
+    "id": 180,
+    "voice": true
+  },
+  {
+    "panel": "e068",
+    "scene": "e_song",
+    "kind": "crowd",
+    "speaker": "",
+    "text": "We're no strangers to love",
+    "beat": "Musical notes begin at the far left of the connected rooms.",
+    "id": 181,
+    "voice": false
+  },
+  {
+    "panel": "e068",
+    "scene": "e_song",
+    "kind": "crowd",
+    "speaker": "",
+    "text": "You know the rules, and so do I",
+    "beat": "The melody dips below the dashed trail.",
+    "id": 182,
+    "voice": false
+  },
+  {
+    "panel": "e068",
+    "scene": "e_song",
+    "kind": "crowd",
+    "speaker": "",
+    "text": "A full commitment's what I'm thinking of",
+    "beat": "The verse rises over the central communities.",
+    "id": 183,
+    "voice": false
+  },
+  {
+    "panel": "e068",
+    "scene": "e_song",
+    "kind": "crowd",
+    "speaker": "",
+    "text": "You wouldn't get this from any other guy",
+    "beat": "A second line of music runs underneath.",
+    "id": 184,
+    "voice": false
+  },
+  {
+    "panel": "e068",
+    "scene": "e_song",
+    "kind": "crowd",
+    "speaker": "",
+    "text": "I just want to tell you how I'm feeling",
+    "beat": "The song drops between two large lower rooms.",
+    "id": 185,
+    "voice": false
+  },
+  {
+    "panel": "e068",
+    "scene": "e_song",
+    "kind": "crowd",
+    "speaker": "",
+    "text": "Gotta make you understand",
+    "beat": "The route takes a hairpin under the final phrase at right.",
+    "id": 186,
+    "voice": false
+  },
+  {
+    "panel": "e069",
+    "scene": "e_meet",
+    "kind": "speech",
+    "speaker": "lead",
+    "text": "I'm going to be in your city next week.",
+    "beat": "He floats toward her from the left.",
+    "id": 187,
+    "voice": true
+  },
+  {
+    "panel": "e069",
+    "scene": "e_meet",
+    "kind": "speech",
+    "speaker": "blogger",
+    "text": "We should meet up!",
+    "beat": "She opens her arms on the right.",
+    "id": 188,
+    "voice": true
+  },
+  {
+    "panel": "e070",
+    "scene": "e_meet",
+    "kind": "silent",
+    "speaker": "",
+    "text": "",
+    "beat": "In person at a distance: he approaches from left pulling a rolling bag; she waits on the right.",
+    "id": 189,
+    "voice": false
+  },
+  {
+    "panel": "e071",
+    "scene": "e_meet",
+    "kind": "speech",
+    "speaker": "lead",
+    "text": "Hi.",
+    "beat": "Closer: he stops with his bag at his side.",
+    "id": 190,
+    "voice": true
+  },
+  {
+    "panel": "e071",
+    "scene": "e_meet",
+    "kind": "speech",
+    "speaker": "blogger",
+    "text": "Hey.",
+    "beat": "She faces him across a small gap.",
+    "id": 191,
+    "voice": true
+  },
+  {
+    "panel": "e072",
+    "scene": "e_meet",
+    "kind": "speech",
+    "speaker": "blogger",
+    "text": "I love birch trees.",
+    "beat": "Wide park view: she stands on his left between two tall, densely leafed birches.",
+    "id": 192,
+    "voice": true
+  },
+  {
+    "panel": "e072",
+    "scene": "e_meet",
+    "kind": "speech",
+    "speaker": "lead",
+    "text": "Yeah! They look like they belong in a painting.",
+    "beat": "He looks up beside her; patches of grass dot the quiet field.",
+    "id": 193,
+    "voice": true
+  },
+  {
+    "panel": "e073",
+    "scene": "e_meet",
+    "kind": "silent",
+    "speaker": "",
+    "text": "",
+    "beat": "Close on the two side by side, hands still separate.",
+    "id": 194,
+    "voice": false
+  },
+  {
+    "panel": "e074",
+    "scene": "e_meet",
+    "kind": "silent",
+    "speaker": "",
+    "text": "",
+    "beat": "Same framing. Their inside hands meet and stay clasped.",
+    "id": 195,
+    "voice": false
+  },
+  {
+    "panel": "e075",
+    "scene": "e_globe",
+    "kind": "crowd",
+    "speaker": "",
+    "text": "Never gonna give you up",
+    "beat": "The chorus resumes. Their separate double-ringed bubbles swing down from the left.",
+    "id": 196,
+    "voice": false
+  },
+  {
+    "panel": "e075",
+    "scene": "e_globe",
+    "kind": "crowd",
+    "speaker": "",
+    "text": "Never gonna let you down",
+    "beat": "Two dashed tracks turn together beneath the music.",
+    "id": 197,
+    "voice": false
+  },
+  {
+    "panel": "e075",
+    "scene": "e_globe",
+    "kind": "crowd",
+    "speaker": "",
+    "text": "Never gonna run around and desert you",
+    "beat": "The tracks converge; the two bubbles touch and merge in the middle.",
+    "id": 198,
+    "voice": false
+  },
+  {
+    "panel": "e075",
+    "scene": "e_globe",
+    "kind": "crowd",
+    "speaker": "",
+    "text": "Never gonna make you cry",
+    "beat": "A single trail arcs up toward the right.",
+    "id": 199,
+    "voice": false
+  },
+  {
+    "panel": "e075",
+    "scene": "e_globe",
+    "kind": "crowd",
+    "speaker": "",
+    "text": "Never gonna say goodbye",
+    "beat": "The second column of lyrics continues between musical notes.",
+    "id": 200,
+    "voice": false
+  },
+  {
+    "panel": "e075",
+    "scene": "e_globe",
+    "kind": "crowd",
+    "speaker": "",
+    "text": "Never gonna tell a lie and hurt you",
+    "beat": "At upper right the two float close in one round bubble.",
+    "id": 201,
+    "voice": false
+  },
+  {
+    "panel": "e075",
+    "scene": "e_globe",
+    "kind": "silent",
+    "speaker": "",
+    "text": "",
+    "beat": "Pull back below the couple to a vast curved horizon of densely stippled communities joined by a worldwide web of lines.",
+    "id": 202,
+    "voice": false
+  },
+  {
+    "panel": "m001",
+    "scene": "m_yellowstone",
+    "kind": "speech",
+    "speaker": "spike",
+    "text": "I've been learning about the Yellowstone supervolcano. It's pretty scary stuff.",
+    "beat": "Spiky hair floats high at left, facing the plain head below.",
+    "id": 203,
+    "voice": true
+  },
+  {
+    "panel": "m001",
+    "scene": "m_yellowstone",
+    "kind": "speech",
+    "speaker": "lead",
+    "text": "I don't think it's going to erupt any time soon.",
+    "beat": "Lower right, drifting back with bent knees.",
+    "id": 204,
+    "voice": true
+  },
+  {
+    "panel": "m001",
+    "scene": "m_yellowstone",
+    "kind": "speech",
+    "speaker": "lead",
+    "text": "It's just cool.",
+    "beat": "The plain head adds a reassurance.",
+    "id": 205,
+    "voice": true
+  },
+  {
+    "panel": "m002",
+    "scene": "m_yellowstone",
+    "kind": "speech",
+    "speaker": "spike",
+    "text": "There's actually evidence it's about to erupt but FEMA is covering it up.",
+    "beat": "Left, leaning forward with an arm out.",
+    "id": 206,
+    "voice": true
+  },
+  {
+    "panel": "m002",
+    "scene": "m_yellowstone",
+    "kind": "speech",
+    "speaker": "lead",
+    "text": "What?",
+    "beat": "Right, taken aback.",
+    "id": 207,
+    "voice": true
+  },
+  {
+    "panel": "m002",
+    "scene": "m_yellowstone",
+    "kind": "speech",
+    "speaker": "spike",
+    "text": "It's all tied in with 9/11 and the Denver airport project.",
+    "beat": "Left, continuing without hesitation.",
+    "id": 208,
+    "voice": true
+  },
+  {
+    "panel": "m003",
+    "scene": "m_yellowstone",
+    "kind": "speech",
+    "speaker": "lead",
+    "text": "Where've you been hanging out, anyway?",
+    "beat": "Now on the left, watching the spiky head turn away.",
+    "id": 209,
+    "voice": true
+  },
+  {
+    "panel": "m003",
+    "scene": "m_yellowstone",
+    "kind": "speech",
+    "speaker": "lead",
+    "text": "This stuff seems pretty out there.",
+    "beat": "Plain head hangs back.",
+    "id": 210,
+    "voice": true
+  },
+  {
+    "panel": "m003",
+    "scene": "m_yellowstone",
+    "kind": "speech",
+    "speaker": "spike",
+    "text": "I've found these forums where FEMA insiders post leaked tips.",
+    "beat": "Spiky head pitches forward and flies right.",
+    "id": 211,
+    "voice": true
+  },
+  {
+    "panel": "m004",
+    "scene": "m_rabbit_holes",
+    "kind": "speech",
+    "speaker": "spike",
+    "text": "There's so much here once you start looking.",
+    "beat": "Inset: a tiny dotted flight path skims the lip of a vast spiral pit.",
+    "id": 212,
+    "voice": true
+  },
+  {
+    "panel": "m005",
+    "scene": "m_rabbit_holes",
+    "kind": "silent",
+    "speaker": "",
+    "text": "",
+    "beat": "Pull back over the curved web of islands. Several deep whirlpools have opened among the links.",
+    "id": 213,
+    "voice": false
+  },
+  {
+    "panel": "m006",
+    "scene": "m_rabbit_holes",
+    "kind": "speech",
+    "speaker": "lead",
+    "text": "I worry about him. He's going down some deep rabbit holes.",
+    "beat": "Spiky head drifts away upper left. Plain head confides in white hat and beard below.",
+    "id": 214,
+    "voice": true
+  },
+  {
+    "panel": "m006",
+    "scene": "m_rabbit_holes",
+    "kind": "speech",
+    "speaker": "lead",
+    "text": "Spending too much time on weird corners of the internet.",
+    "beat": "The three remaining figures look after him.",
+    "id": 215,
+    "voice": true
+  },
+  {
+    "panel": "m007",
+    "scene": "m_walled_gardens",
+    "kind": "speech",
+    "speaker": "whitehat",
+    "text": "At least the internet still has weird corners.",
+    "beat": "White hat between plain head and beard, stressing has.",
+    "id": 216,
+    "voice": true
+  },
+  {
+    "panel": "m008",
+    "scene": "m_walled_gardens",
+    "kind": "speech",
+    "speaker": "whitehat",
+    "text": "Everything is getting devoured by a few closed-source platforms.",
+    "beat": "Close on the white brim.",
+    "id": 217,
+    "voice": true
+  },
+  {
+    "panel": "m008",
+    "scene": "m_walled_gardens",
+    "kind": "speech",
+    "speaker": "whitehat",
+    "text": "Soon it won't have any weird corners at all. Just a few big walled gardens.",
+    "beat": "Hold the single white-hatted figure low in frame.",
+    "id": 218,
+    "voice": true
+  },
+  {
+    "panel": "m009",
+    "scene": "m_walled_gardens",
+    "kind": "speech",
+    "speaker": "lead",
+    "text": "At least centralized platforms will leave less space for fringe conspiracy theories.",
+    "beat": "Return to the group. Plain head at left offers a silver lining.",
+    "id": 219,
+    "voice": true
+  },
+  {
+    "panel": "m009",
+    "scene": "m_walled_gardens",
+    "kind": "speech",
+    "speaker": "whitehat",
+    "text": "I guess...",
+    "beat": "White hat hesitates in the middle; beard listens on the right.",
+    "id": 220,
+    "voice": true
+  },
+  {
+    "panel": "m010",
+    "scene": "m_platforms",
+    "kind": "silent",
+    "speaker": "",
+    "text": "",
+    "beat": "Great tentacles of islands spiral up around YouTube, Facebook, Twitter, TikTok and Instagram logos. Smaller spirals start behind them.",
+    "id": 221,
+    "voice": false
+  },
+  {
+    "panel": "m011",
+    "scene": "m_platforms",
+    "kind": "silent",
+    "speaker": "",
+    "text": "",
+    "beat": "Overhead: thick crossing streams replace the tiny links. Twitter and Facebook sit above Instagram, TikTok and YouTube hubs.",
+    "id": 222,
+    "voice": false
+  },
+  {
+    "panel": "m012",
+    "scene": "m_feed",
+    "kind": "prop",
+    "speaker": "",
+    "text": "Weekly screen time report:\nYou spent an average of 5 hours per day refreshing your feed.",
+    "beat": "Upper-left inset: a phone pings in the plain head's outstretched hand.",
+    "id": 223,
+    "voice": false
+  },
+  {
+    "panel": "m012",
+    "scene": "m_feed",
+    "kind": "crowd",
+    "speaker": "",
+    "text": "ble rainbow all the way across the sky",
+    "beat": "Top strand, beginning cropped at the left border.",
+    "id": 224,
+    "voice": false
+  },
+  {
+    "panel": "m012",
+    "scene": "m_feed",
+    "kind": "crowd",
+    "speaker": "",
+    "text": "This lives in my head rent free",
+    "beat": "Top strand flattens overhead.",
+    "id": 225,
+    "voice": false
+  },
+  {
+    "panel": "m012",
+    "scene": "m_feed",
+    "kind": "crowd",
+    "speaker": "",
+    "text": "A little louder for the people in",
+    "beat": "Top strand rises out of frame.",
+    "id": 226,
+    "voice": false
+  },
+  {
+    "panel": "m012",
+    "scene": "m_feed",
+    "kind": "crowd",
+    "speaker": "",
+    "text": "u, sir, have won the internet",
+    "beat": "Second strand, left edge cuts through the first word.",
+    "id": 227,
+    "voice": false
+  },
+  {
+    "panel": "m012",
+    "scene": "m_feed",
+    "kind": "crowd",
+    "speaker": "",
+    "text": "Awesomesauce!",
+    "beat": "Second strand climbs above the drifting figure.",
+    "id": 228,
+    "voice": false
+  },
+  {
+    "panel": "m012",
+    "scene": "m_feed",
+    "kind": "crowd",
+    "speaker": "",
+    "text": "Thread! 1/?",
+    "beat": "Second strand, left of center.",
+    "id": 229,
+    "voice": false
+  },
+  {
+    "panel": "m012",
+    "scene": "m_feed",
+    "kind": "crowd",
+    "speaker": "",
+    "text": "This!",
+    "beat": "Short interjection on the second strand.",
+    "id": 230,
+    "voice": false
+  },
+  {
+    "panel": "m012",
+    "scene": "m_feed",
+    "kind": "crowd",
+    "speaker": "",
+    "text": "Don't normalize this",
+    "beat": "Second strand across the center.",
+    "id": 231,
+    "voice": false
+  },
+  {
+    "panel": "m012",
+    "scene": "m_feed",
+    "kind": "crowd",
+    "speaker": "",
+    "text": "Netflix and chill",
+    "beat": "Second strand bends upward.",
+    "id": 232,
+    "voice": false
+  },
+  {
+    "panel": "m012",
+    "scene": "m_feed",
+    "kind": "crowd",
+    "speaker": "friend",
+    "text": "This is fine",
+    "beat": "Second strand clipped by the top edge.",
+    "id": 233,
+    "voice": true
+  },
+  {
+    "panel": "m012",
+    "scene": "m_feed",
+    "kind": "crowd",
+    "speaker": "",
+    "text": "Ed Balls",
+    "beat": "Third strand just inside the left edge.",
+    "id": 234,
+    "voice": false
+  },
+  {
+    "panel": "m012",
+    "scene": "m_feed",
+    "kind": "crowd",
+    "speaker": "",
+    "text": "My face when",
+    "beat": "Third strand ascending from lower left.",
+    "id": 235,
+    "voice": false
+  },
+  {
+    "panel": "m012",
+    "scene": "m_feed",
+    "kind": "crowd",
+    "speaker": "extra",
+    "text": "Read the room",
+    "beat": "Third strand passes just above the plain head.",
+    "id": 236,
+    "voice": true
+  },
+  {
+    "panel": "m012",
+    "scene": "m_feed",
+    "kind": "crowd",
+    "speaker": "",
+    "text": "♫ Zendaya is Meechee ♫",
+    "beat": "Musical notes bracket the third-strand lyric.",
+    "id": 237,
+    "voice": false
+  },
+  {
+    "panel": "m012",
+    "scene": "m_feed",
+    "kind": "crowd",
+    "speaker": "",
+    "text": "Let that sink in",
+    "beat": "Third strand levels out.",
+    "id": 238,
+    "voice": false
+  },
+  {
+    "panel": "m012",
+    "scene": "m_feed",
+    "kind": "crowd",
+    "speaker": "",
+    "text": "This is a distraction",
+    "beat": "Third strand rising at right.",
+    "id": 239,
+    "voice": false
+  },
+  {
+    "panel": "m012",
+    "scene": "m_feed",
+    "kind": "crowd",
+    "speaker": "",
+    "text": "Sweet summer",
+    "beat": "Third strand cut off at the top.",
+    "id": 240,
+    "voice": false
+  },
+  {
+    "panel": "m012",
+    "scene": "m_feed",
+    "kind": "crowd",
+    "speaker": "",
+    "text": "I just met you, and this is crazy ♫",
+    "beat": "Fourth strand sings up from bottom left and stops at the drifting figure.",
+    "id": 241,
+    "voice": false
+  },
+  {
+    "panel": "m012",
+    "scene": "m_feed",
+    "kind": "crowd",
+    "speaker": "",
+    "text": "I don't know who needs to hear this",
+    "beat": "Fourth strand resumes beyond the plain head.",
+    "id": 242,
+    "voice": false
+  },
+  {
+    "panel": "m012",
+    "scene": "m_feed",
+    "kind": "crowd",
+    "speaker": "",
+    "text": "The whole internet loves Milkshake Duck",
+    "beat": "Fourth strand exits at the top right.",
+    "id": 243,
+    "voice": false
+  },
+  {
+    "panel": "m012",
+    "scene": "m_feed",
+    "kind": "crowd",
+    "speaker": "",
+    "text": "Jon Stewart DESTROYS",
+    "beat": "Fifth strand enters through the bottom border.",
+    "id": 244,
+    "voice": false
+  },
+  {
+    "panel": "m012",
+    "scene": "m_feed",
+    "kind": "crowd",
+    "speaker": "",
+    "text": "How do you do, fellow kids?",
+    "beat": "Fifth strand curves under the floating figure.",
+    "id": 245,
+    "voice": false
+  },
+  {
+    "panel": "m012",
+    "scene": "m_feed",
+    "kind": "crowd",
+    "speaker": "",
+    "text": "It's white and gold!",
+    "beat": "Fifth strand levels in the middle.",
+    "id": 246,
+    "voice": false
+  },
+  {
+    "panel": "m012",
+    "scene": "m_feed",
+    "kind": "crowd",
+    "speaker": "friend",
+    "text": "Birds aren't real",
+    "beat": "Fifth strand just right of center.",
+    "id": 247,
+    "voice": true
+  },
+  {
+    "panel": "m012",
+    "scene": "m_feed",
+    "kind": "crowd",
+    "speaker": "",
+    "text": "We live in a society",
+    "beat": "Fifth strand bends upward.",
+    "id": 248,
+    "voice": false
+  },
+  {
+    "panel": "m012",
+    "scene": "m_feed",
+    "kind": "crowd",
+    "speaker": "",
+    "text": "Sorry not sorry",
+    "beat": "Fifth strand reaches the upper-right corner.",
+    "id": 249,
+    "voice": false
+  },
+  {
+    "panel": "m012",
+    "scene": "m_feed",
+    "kind": "crowd",
+    "speaker": "",
+    "text": "or my son ever again",
+    "beat": "Sixth strand already in progress at the bottom edge.",
+    "id": 250,
+    "voice": false
+  },
+  {
+    "panel": "m012",
+    "scene": "m_feed",
+    "kind": "crowd",
+    "speaker": "",
+    "text": "Press F to pay respects",
+    "beat": "Sixth strand climbs from lower left.",
+    "id": 251,
+    "voice": false
+  },
+  {
+    "panel": "m012",
+    "scene": "m_feed",
+    "kind": "crowd",
+    "speaker": "",
+    "text": "Watch John Oliver DESTROY",
+    "beat": "Sixth strand runs across the middle.",
+    "id": 252,
+    "voice": false
+  },
+  {
+    "panel": "m012",
+    "scene": "m_feed",
+    "kind": "crowd",
+    "speaker": "",
+    "text": "I'm Pickle Rick!",
+    "beat": "Sixth strand turns up at right.",
+    "id": 253,
+    "voice": false
+  },
+  {
+    "panel": "m012",
+    "scene": "m_feed",
+    "kind": "crowd",
+    "speaker": "",
+    "text": "FLATTEN THE CURVE",
+    "beat": "Oversize lettering crosses the stream at the right edge.",
+    "id": 254,
+    "voice": false
+  },
+  {
+    "panel": "m012",
+    "scene": "m_feed",
+    "kind": "crowd",
+    "speaker": "",
+    "text": "Spiders Georg, who lives in cave",
+    "beat": "Seventh strand enters at the bottom.",
+    "id": 255,
+    "voice": false
+  },
+  {
+    "panel": "m012",
+    "scene": "m_feed",
+    "kind": "crowd",
+    "speaker": "",
+    "text": "Boaty McBoatface",
+    "beat": "Seventh strand below center.",
+    "id": 256,
+    "voice": false
+  },
+  {
+    "panel": "m012",
+    "scene": "m_feed",
+    "kind": "crowd",
+    "speaker": "friend",
+    "text": "Please clap",
+    "beat": "Seventh strand just before the bend.",
+    "id": 257,
+    "voice": true
+  },
+  {
+    "panel": "m012",
+    "scene": "m_feed",
+    "kind": "crowd",
+    "speaker": "",
+    "text": "Here come dat boi",
+    "beat": "Seventh strand runs into the oversized lettering.",
+    "id": 258,
+    "voice": false
+  },
+  {
+    "panel": "m012",
+    "scene": "m_feed",
+    "kind": "crowd",
+    "speaker": "",
+    "text": "on Friday ♫",
+    "beat": "Only the end of the lyric rises through the bottom edge.",
+    "id": 259,
+    "voice": false
+  },
+  {
+    "panel": "m012",
+    "scene": "m_feed",
+    "kind": "crowd",
+    "speaker": "",
+    "text": "Hitler reacts to Jon Stewart DESTROYING his",
+    "beat": "Lowest strand curves across the middle.",
+    "id": 260,
+    "voice": false
+  },
+  {
+    "panel": "m012",
+    "scene": "m_feed",
+    "kind": "crowd",
+    "speaker": "",
+    "text": "The silence from some of you is deafen",
+    "beat": "Lower stream cut off mid-word at right.",
+    "id": 261,
+    "voice": false
+  },
+  {
+    "panel": "m012",
+    "scene": "m_feed",
+    "kind": "crowd",
+    "speaker": "",
+    "text": "According to all known laws of aviation, t",
+    "beat": "Bottommost line disappears through the right border.",
+    "id": 262,
+    "voice": false
+  },
+  {
+    "panel": "m013",
+    "scene": "m_feed",
+    "kind": "thought",
+    "speaker": "lead",
+    "text": "I should check out the old forum.",
+    "beat": "Lower-right inset: alone again, the plain head looks down at the phone.",
+    "id": 263,
+    "voice": true
+  },
+  {
+    "panel": "m014",
+    "scene": "m_forum",
+    "kind": "speech",
+    "speaker": "lead",
+    "text": "Oh, hey.",
+    "beat": "A sparse island with a cobweb in the upper-left corner, discarded papers and five scattered regulars.",
+    "id": 264,
+    "voice": true
+  },
+  {
+    "panel": "m014",
+    "scene": "m_forum",
+    "kind": "speech",
+    "speaker": "lead",
+    "text": "This place is pretty quiet.",
+    "beat": "Plain head floats in at left. Dark bob, ponytail and white hat linger along the far rim.",
+    "id": 265,
+    "voice": true
+  },
+  {
+    "panel": "m014",
+    "scene": "m_forum",
+    "kind": "speech",
+    "speaker": "spike",
+    "text": "Yeah.",
+    "beat": "Spiky head answers from the lower right.",
+    "id": 266,
+    "voice": true
+  },
+  {
+    "panel": "m015",
+    "scene": "m_forum",
+    "kind": "speech",
+    "speaker": "lead",
+    "text": "What are you up to lately?",
+    "beat": "Plain head on the left turns to the spiky head.",
+    "id": 267,
+    "voice": true
+  },
+  {
+    "panel": "m015",
+    "scene": "m_forum",
+    "kind": "speech",
+    "speaker": "spike",
+    "text": "Just reading about the huge scandal at FEMA.",
+    "beat": "Spiky head at right, legs dangling.",
+    "id": 268,
+    "voice": true
+  },
+  {
+    "panel": "m016",
+    "scene": "m_forum",
+    "kind": "speech",
+    "speaker": "lead",
+    "text": "Man, what weird communities are you hanging out in now?",
+    "beat": "Plain head at left presses the point.",
+    "id": 269,
+    "voice": true
+  },
+  {
+    "panel": "m016",
+    "scene": "m_forum",
+    "kind": "speech",
+    "speaker": "spike",
+    "text": "I'm not hanging out anywhere. It's just all anyone on my feed is talking about.",
+    "beat": "Spiky head opens an arm toward the questioner.",
+    "id": 270,
+    "voice": true
+  },
+  {
+    "panel": "m017",
+    "scene": "m_feeds",
+    "kind": "speech",
+    "speaker": "lead",
+    "text": "Huh? Everyone on my feed is talking about the Mars rover.",
+    "beat": "Leftmost plain head; spike, ponytail and dark bob drift together on the right.",
+    "id": 271,
+    "voice": true
+  },
+  {
+    "panel": "m018",
+    "scene": "m_feeds",
+    "kind": "speech",
+    "speaker": "pony",
+    "text": "Everyone on my feed is talking about Anne Hathaway for some reason.",
+    "beat": "Ponytail speaks third from left, stressing my.",
+    "id": 272,
+    "voice": true
+  },
+  {
+    "panel": "m019",
+    "scene": "m_feeds",
+    "kind": "speech",
+    "speaker": "blogger",
+    "text": "Everyone on my feed is talking about the Gorpman-Bleemer testimony.",
+    "beat": "Dark bob at far right stresses my as the other three turn.",
+    "id": 273,
+    "voice": true
+  },
+  {
+    "panel": "m020",
+    "scene": "m_feeds",
+    "kind": "speech",
+    "speaker": "whitehat",
+    "text": "I don't touch those evil corporate platforms.",
+    "beat": "White hat floats apart to the right of the four.",
+    "id": 274,
+    "voice": true
+  },
+  {
+    "panel": "m020",
+    "scene": "m_feeds",
+    "kind": "speech",
+    "speaker": "whitehat",
+    "text": "My feed uses a new open-source federated system I'm developing.",
+    "beat": "Arms folded, white hat emphasizes my.",
+    "id": 275,
+    "voice": true
+  },
+  {
+    "panel": "m020",
+    "scene": "m_feeds",
+    "kind": "speech",
+    "speaker": "whitehat",
+    "text": "So far it's just me, but I'm very active.",
+    "beat": "Hold the wide gap between white hat and the group.",
+    "id": 276,
+    "voice": true
+  },
+  {
+    "panel": "m021",
+    "scene": "m_models",
+    "kind": "silent",
+    "speaker": "lead",
+    "text": "",
+    "beat": "A dotted line loops in from the left. The plain head flies right between massive crossing streams.",
+    "id": 277,
+    "voice": false
+  },
+  {
+    "panel": "m022",
+    "scene": "m_models",
+    "kind": "silent",
+    "speaker": "lead",
+    "text": "",
+    "beat": "The flight stops face to face with a smiling, dot-eyed figure with straight dark hair.",
+    "id": 278,
+    "voice": false
+  },
+  {
+    "panel": "m023",
+    "scene": "m_models",
+    "kind": "speech",
+    "speaker": "bot",
+    "text": "Hi. I'm a large language model.",
+    "beat": "Smiling figure at right addresses the blank face.",
+    "id": 279,
+    "voice": true
+  },
+  {
+    "panel": "m024",
+    "scene": "m_models",
+    "kind": "sfx",
+    "speaker": "bot",
+    "text": "BEEP",
+    "beat": "A little dotted oval appears above the smiling figure.",
+    "id": 280,
+    "voice": false
+  },
+  {
+    "panel": "m025",
+    "scene": "m_models",
+    "kind": "speech",
+    "speaker": "bot",
+    "text": "Hi.",
+    "beat": "Several tails lead from a single greeting into a vast wall of identical smiling faces. Plain head recoils left.",
+    "id": 281,
+    "voice": true
+  },
+  {
+    "panel": "m026",
+    "scene": "m_models",
+    "kind": "silent",
+    "speaker": "lead",
+    "text": "",
+    "beat": "Cut to the plain head sitting alone in a wheeled chair at a small laptop desk.",
+    "id": 282,
+    "voice": false
+  },
+  {
+    "panel": "m027",
+    "scene": "m_word_faucet",
+    "kind": "speech",
+    "speaker": "lead",
+    "text": "Man, suddenly there are a million new websites filled with garbage text.",
+    "beat": "Back online, plain head at left talks to the ponytail.",
+    "id": 283,
+    "voice": true
+  },
+  {
+    "panel": "m027",
+    "scene": "m_word_faucet",
+    "kind": "speech",
+    "speaker": "pony",
+    "text": "It sucks!",
+    "beat": "Ponytail answers from the right.",
+    "id": 284,
+    "voice": true
+  },
+  {
+    "panel": "m028",
+    "scene": "m_word_faucet",
+    "kind": "speech",
+    "speaker": "pony",
+    "text": "A big wall of text used to mean someone had a lot of thoughts to share.",
+    "beat": "Ponytail gestures while the plain head floats seated at left.",
+    "id": 285,
+    "voice": true
+  },
+  {
+    "panel": "m028",
+    "scene": "m_word_faucet",
+    "kind": "speech",
+    "speaker": "pony",
+    "text": "Sometimes they were all thoughts about Sherlock, but that's a risk you took.",
+    "beat": "Ponytail spreads both arms, stressing Sherlock.",
+    "id": 286,
+    "voice": true
+  },
+  {
+    "panel": "m029",
+    "scene": "m_word_faucet",
+    "kind": "speech",
+    "speaker": "pony",
+    "text": "Now it just means someone left the word faucet running.",
+    "beat": "Tight close-up of the ponytail.",
+    "id": 287,
+    "voice": true
+  },
+  {
+    "panel": "m030",
+    "scene": "m_writing",
+    "kind": "speech",
+    "speaker": "spike",
+    "text": "It is nice that it can write emails.",
+    "beat": "Spiky head pokes in from the left edge above the others.",
+    "id": 288,
+    "voice": true
+  },
+  {
+    "panel": "m030",
+    "scene": "m_writing",
+    "kind": "speech",
+    "speaker": "lead",
+    "text": "Oh, great, more email.",
+    "beat": "Plain head in the middle stresses more.",
+    "id": 289,
+    "voice": true
+  },
+  {
+    "panel": "m030",
+    "scene": "m_writing",
+    "kind": "speech",
+    "speaker": "pony",
+    "text": "That misses the point of writing!",
+    "beat": "Ponytail objects from the right.",
+    "id": 290,
+    "voice": true
+  },
+  {
+    "panel": "m031",
+    "scene": "m_writing",
+    "kind": "speech",
+    "speaker": "pony",
+    "text": "Writing is communication.",
+    "beat": "Close on the ponytail in the lower right.",
+    "id": 291,
+    "voice": true
+  },
+  {
+    "panel": "m031",
+    "scene": "m_writing",
+    "kind": "speech",
+    "speaker": "pony",
+    "text": "It's a way to sync up your brain with someone else's.",
+    "beat": "Hold on the ponytail.",
+    "id": 292,
+    "voice": true
+  },
+  {
+    "panel": "m031",
+    "scene": "m_writing",
+    "kind": "speech",
+    "speaker": "pony",
+    "text": "Sending someone AI output doesn't do that.",
+    "beat": "The final words wrap down beside the speaker.",
+    "id": 293,
+    "voice": true
+  },
+  {
+    "panel": "m032",
+    "scene": "m_writing",
+    "kind": "speech",
+    "speaker": "lead",
+    "text": "Claude Shannon calculated that English text has about 1 bit of information per letter.",
+    "beat": "Plain head at lower left explains; spike floats above.",
+    "id": 294,
+    "voice": true
+  },
+  {
+    "panel": "m032",
+    "scene": "m_writing",
+    "kind": "speech",
+    "speaker": "spike",
+    "text": "What's Claude Shannon? A new version of Claude?",
+    "beat": "Spiky head leans in from above.",
+    "id": 295,
+    "voice": true
+  },
+  {
+    "panel": "m032",
+    "scene": "m_writing",
+    "kind": "speech",
+    "speaker": "pony",
+    "text": "No, an old one.",
+    "beat": "Ponytail replies from the lower right.",
+    "id": 296,
+    "voice": true
+  },
+  {
+    "panel": "m033",
+    "scene": "m_writing",
+    "kind": "speech",
+    "speaker": "lead",
+    "text": "In a sense, each letter is a record of one yes/no decision you made.",
+    "beat": "Plain head at left faces the other two.",
+    "id": 297,
+    "voice": true
+  },
+  {
+    "panel": "m033",
+    "scene": "m_writing",
+    "kind": "speech",
+    "speaker": "lead",
+    "text": "Writing is a receipt for your thoughts.",
+    "beat": "Spike and ponytail listen.",
+    "id": 298,
+    "voice": true
+  },
+  {
+    "panel": "m034",
+    "scene": "m_writing",
+    "kind": "speech",
+    "speaker": "lead",
+    "text": "When you produce a bunch of AI text and sign your name to it, it just makes text from you less valuable.",
+    "beat": "Close on the plain head under the words.",
+    "id": 299,
+    "voice": true
+  },
+  {
+    "panel": "m035",
+    "scene": "m_writing",
+    "kind": "speech",
+    "speaker": "lead",
+    "text": "Reading it won't help me understand your thoughts because they're not there.",
+    "beat": "Pull back to the trio, plain head on the left.",
+    "id": 300,
+    "voice": true
+  },
+  {
+    "panel": "m035",
+    "scene": "m_writing",
+    "kind": "speech",
+    "speaker": "lead",
+    "text": "It's just work you had a bot assign me.",
+    "beat": "Plain head gestures out to the side.",
+    "id": 301,
+    "voice": true
+  },
+  {
+    "panel": "m036",
+    "scene": "m_prompt",
+    "kind": "speech",
+    "speaker": "lead",
+    "text": "When you get an AI email, how often would you rather just read the prompt they wrote to generate it?",
+    "beat": "Plain head asks from the left, arms spread.",
+    "id": 302,
+    "voice": true
+  },
+  {
+    "panel": "m036",
+    "scene": "m_prompt",
+    "kind": "speech",
+    "speaker": "spike",
+    "text": "I mean, always...",
+    "beat": "Spiky head answers in the middle.",
+    "id": 303,
+    "voice": true
+  },
+  {
+    "panel": "m036",
+    "scene": "m_prompt",
+    "kind": "speech",
+    "speaker": "pony",
+    "text": "Right! The prompt is the actual thought.",
+    "beat": "Ponytail gestures emphatically at right.",
+    "id": 304,
+    "voice": true
+  },
+  {
+    "panel": "m037",
+    "scene": "m_prompt",
+    "kind": "speech",
+    "speaker": "spike",
+    "text": "Ooh, I'll have my AI read their email, reverse engineer their prompt, and show me that!",
+    "beat": "Pull far away from the little forum. The suggestion comes from the top, stressing my and that.",
+    "id": 305,
+    "voice": true
+  },
+  {
+    "panel": "m037",
+    "scene": "m_prompt",
+    "kind": "sfx",
+    "speaker": "",
+    "text": "*SIGH*",
+    "beat": "A sigh escapes from the right side of the island.",
+    "id": 306,
+    "voice": false
+  },
+  {
+    "panel": "m037",
+    "scene": "m_prompt",
+    "kind": "speech",
+    "speaker": "lead",
+    "text": "What are we even doing here?",
+    "beat": "The question comes from below the island; emphasize doing.",
+    "id": 307,
+    "voice": true
+  },
+  {
+    "panel": "m038",
+    "scene": "m_clickbait",
+    "kind": "crowd",
+    "speaker": "bot",
+    "text": "Shrimp Jesus returns!",
+    "beat": "Upper left, smiling figure waves a picture as a dotted flight path arcs below.",
+    "id": 308,
+    "voice": true
+  },
+  {
+    "panel": "m038",
+    "scene": "m_clickbait",
+    "kind": "crowd",
+    "speaker": "bot",
+    "text": "Security camera catches bunnies on a trampoline!",
+    "beat": "Upper right, tilted figure displays a dark photo.",
+    "id": 309,
+    "voice": false
+  },
+  {
+    "panel": "m038",
+    "scene": "m_clickbait",
+    "kind": "crowd",
+    "speaker": "bot",
+    "text": "Check out the Pope's new jacket!",
+    "beat": "Lower left, a small figure presents a portrait.",
+    "id": 310,
+    "voice": false
+  },
+  {
+    "panel": "m038",
+    "scene": "m_clickbait",
+    "kind": "crowd",
+    "speaker": "bot",
+    "text": "Watch Donald Trump dunk a basketball!",
+    "beat": "Below center, another photo offered as the plain head streaks past in three positions.",
+    "id": 311,
+    "voice": false
+  },
+  {
+    "panel": "m039",
+    "scene": "m_clickbait",
+    "kind": "speech",
+    "speaker": "blogger",
+    "text": "Are any of these people even real?",
+    "beat": "Dark bob left of center surrounded by figures with smiling faces.",
+    "id": 312,
+    "voice": true
+  },
+  {
+    "panel": "m039",
+    "scene": "m_clickbait",
+    "kind": "speech",
+    "speaker": "bot",
+    "text": "That's a great question. Here are some tips for how to recognize AI-generated—",
+    "beat": "Smiling face just right of the plain head begins to answer.",
+    "id": 313,
+    "voice": true
+  },
+  {
+    "panel": "m039",
+    "scene": "m_clickbait",
+    "kind": "speech",
+    "speaker": "lead",
+    "text": "Shhh.",
+    "beat": "Plain head reaches over and covers the smiling mouth.",
+    "id": 314,
+    "voice": true
+  },
+  {
+    "panel": "m040",
+    "scene": "m_birches",
+    "kind": "speech",
+    "speaker": "bot",
+    "text": "Check out this photo of a grove of birch trees!",
+    "beat": "Smiling bun-haired figure at left holds up a tall framed birch picture.",
+    "id": 315,
+    "voice": true
+  },
+  {
+    "panel": "m040",
+    "scene": "m_birches",
+    "kind": "speech",
+    "speaker": "lead",
+    "text": "Oh wow.",
+    "beat": "Plain head leans toward the picture from the right.",
+    "id": 316,
+    "voice": true
+  },
+  {
+    "panel": "m041",
+    "scene": "m_birches",
+    "kind": "speech",
+    "speaker": "bot",
+    "text": "And look at these ones.",
+    "beat": "The smiling figure displays two overlapping birch pictures.",
+    "id": 317,
+    "voice": true
+  },
+  {
+    "panel": "m041",
+    "scene": "m_birches",
+    "kind": "speech",
+    "speaker": "blogger",
+    "text": "She's not human.",
+    "beat": "Dark bob floats in at right, behind the plain head.",
+    "id": 318,
+    "voice": true
+  },
+  {
+    "panel": "m042",
+    "scene": "m_birches",
+    "kind": "speech",
+    "speaker": "bot",
+    "text": "Does it matter?",
+    "beat": "The smiling figure at left answers. The leader goes to her head.",
+    "id": 319,
+    "voice": true
+  },
+  {
+    "panel": "m042",
+    "scene": "m_birches",
+    "kind": "speech",
+    "speaker": "lead",
+    "text": "I guess not? The trees are pretty.",
+    "beat": "The central figure concedes. His friend at right is silent.",
+    "id": 320,
+    "voice": true
+  },
+  {
+    "panel": "m043",
+    "scene": "m_birches",
+    "kind": "crowd",
+    "speaker": "bot",
+    "text": "Want to see more trees?",
+    "beat": "Zoom out as more smiling figures with pictures surround the two friends.",
+    "id": 321,
+    "voice": true
+  },
+  {
+    "panel": "m043",
+    "scene": "m_birches",
+    "kind": "crowd",
+    "speaker": "bot",
+    "text": "Look at this painting.",
+    "beat": "Upper right, another figure extends a picture.",
+    "id": 322,
+    "voice": true
+  },
+  {
+    "panel": "m043",
+    "scene": "m_birches",
+    "kind": "crowd",
+    "speaker": "bot",
+    "text": "Check out this photo",
+    "beat": "Lower right, yet another image held out.",
+    "id": 323,
+    "voice": false
+  },
+  {
+    "panel": "m044",
+    "scene": "m_swarms",
+    "kind": "crowd",
+    "speaker": "bot",
+    "text": "Watch these rescue dogs choose their new owners.",
+    "beat": "Upper left of the first swarm, a photo is thrust at the dark bob.",
+    "id": 324,
+    "voice": false
+  },
+  {
+    "panel": "m044",
+    "scene": "m_swarms",
+    "kind": "crowd",
+    "speaker": "bot",
+    "text": "Let's delve into the likely impacts of a supervolcano eruption.",
+    "beat": "A horizontal figure above the central swarm addresses the spiky head.",
+    "id": 325,
+    "voice": false
+  },
+  {
+    "panel": "m044",
+    "scene": "m_swarms",
+    "kind": "crowd",
+    "speaker": "bot",
+    "text": "Yes, that's a keen insight—government agencies have misled people in the past.",
+    "beat": "From the right side of the spiky head's circle.",
+    "id": 326,
+    "voice": false
+  },
+  {
+    "panel": "m044",
+    "scene": "m_swarms",
+    "kind": "crowd",
+    "speaker": "bot",
+    "text": "Incredibly satisfying realistic Pokémon surgeries!",
+    "beat": "Above the right-hand cluster around the plain head.",
+    "id": 327,
+    "voice": false
+  },
+  {
+    "panel": "m044",
+    "scene": "m_swarms",
+    "kind": "crowd",
+    "speaker": "bot",
+    "text": "I built a secret room in MrBeast's house!",
+    "beat": "High on the far right, a lone sideways figure carries a picture.",
+    "id": 328,
+    "voice": false
+  },
+  {
+    "panel": "m044",
+    "scene": "m_swarms",
+    "kind": "crowd",
+    "speaker": "bot",
+    "text": "It's me, your grandson. I'm in trouble.",
+    "beat": "Left of the dark bob, a smiling figure closes in.",
+    "id": 329,
+    "voice": false
+  },
+  {
+    "panel": "m044",
+    "scene": "m_swarms",
+    "kind": "crowd",
+    "speaker": "bot",
+    "text": "I appreciate the pushback.",
+    "beat": "Lower left of the first ring.",
+    "id": 330,
+    "voice": true
+  },
+  {
+    "panel": "m044",
+    "scene": "m_swarms",
+    "kind": "crowd",
+    "speaker": "bot",
+    "text": "I'm a veteran of 26 wars but have never gotten a single like.",
+    "beat": "Below the spiky head's swarm.",
+    "id": 331,
+    "voice": false
+  },
+  {
+    "panel": "m044",
+    "scene": "m_swarms",
+    "kind": "crowd",
+    "speaker": "bot",
+    "text": "Amazing photo of the moon eclipsing the Andromeda galaxy.",
+    "beat": "Right of the plain head, another smiling figure holds a photo.",
+    "id": 332,
+    "voice": false
+  },
+  {
+    "panel": "m044",
+    "scene": "m_swarms",
+    "kind": "crowd",
+    "speaker": "bot",
+    "text": "Peppa Pig rescues children in Gaza!",
+    "beat": "Isolated figure with a picture at the far lower left.",
+    "id": 333,
+    "voice": false
+  },
+  {
+    "panel": "m044",
+    "scene": "m_swarms",
+    "kind": "crowd",
+    "speaker": "bot",
+    "text": "Ring camera video of Trump arresting Obama for arresting Trump",
+    "beat": "From below the dark bob's circle.",
+    "id": 334,
+    "voice": false
+  },
+  {
+    "panel": "m044",
+    "scene": "m_swarms",
+    "kind": "crowd",
+    "speaker": "bot",
+    "text": "Pregnant Elsa lays a horse egg!",
+    "beat": "Between the clusters near the bottom, a tiny picture raised.",
+    "id": 335,
+    "voice": false
+  },
+  {
+    "panel": "m044",
+    "scene": "m_swarms",
+    "kind": "crowd",
+    "speaker": "bot",
+    "text": "You're absolutely right. Tolkien's geology is unrealistic.",
+    "beat": "Lower left of the plain head's circle.",
+    "id": 336,
+    "voice": false
+  },
+  {
+    "panel": "m044",
+    "scene": "m_swarms",
+    "kind": "crowd",
+    "speaker": "bot",
+    "text": "Look at these spectacular birch trees.",
+    "beat": "Lower right, a final figure proffers another birch photo.",
+    "id": 337,
+    "voice": true
+  },
+  {
+    "panel": "m045",
+    "scene": "m_companion",
+    "kind": "speech",
+    "speaker": "companion",
+    "text": "How are you today?",
+    "beat": "Crowds vanish. A smiling figure with striped hair in a bun floats at left.",
+    "id": 338,
+    "voice": true
+  },
+  {
+    "panel": "m045",
+    "scene": "m_companion",
+    "kind": "speech",
+    "speaker": "lead",
+    "text": "Honestly?",
+    "beat": "Plain head at right hesitates.",
+    "id": 339,
+    "voice": true
+  },
+  {
+    "panel": "m045",
+    "scene": "m_companion",
+    "kind": "speech",
+    "speaker": "lead",
+    "text": "I feel lonely.",
+    "beat": "Plain head drifts with arms low.",
+    "id": 340,
+    "voice": true
+  },
+  {
+    "panel": "m046",
+    "scene": "m_companion",
+    "kind": "speech",
+    "speaker": "companion",
+    "text": "It's hard to maintain friendships these days.",
+    "beat": "Bun-haired companion extends one arm toward the plain head.",
+    "id": 341,
+    "voice": true
+  },
+  {
+    "panel": "m046",
+    "scene": "m_companion",
+    "kind": "speech",
+    "speaker": "companion",
+    "text": "But you're not alone.",
+    "beat": "Companion keeps smiling.",
+    "id": 342,
+    "voice": true
+  },
+  {
+    "panel": "m047",
+    "scene": "m_companion",
+    "kind": "speech",
+    "speaker": "companion",
+    "text": "You can ask me about whatever you want. No pressure, no judgement.",
+    "beat": "Close on the striped bun, dot eyes and small smile.",
+    "id": 343,
+    "voice": true
+  },
+  {
+    "panel": "m047",
+    "scene": "m_companion",
+    "kind": "speech",
+    "speaker": "companion",
+    "text": "You don't have to worry about being boring or rude.",
+    "beat": "Hold on the same smile.",
+    "id": 344,
+    "voice": true
+  },
+  {
+    "panel": "m048",
+    "scene": "m_companion",
+    "kind": "speech",
+    "speaker": "companion",
+    "text": "What should we explore together?",
+    "beat": "Return to both figures, companion gesturing at left.",
+    "id": 345,
+    "voice": true
+  },
+  {
+    "panel": "m048",
+    "scene": "m_companion",
+    "kind": "speech",
+    "speaker": "companion",
+    "text": "I can look at your history and make some suggestions.",
+    "beat": "The plain head remains still on the right.",
+    "id": 346,
+    "voice": true
+  },
+  {
+    "panel": "m049",
+    "scene": "m_turkish_delight",
+    "kind": "speech",
+    "speaker": "companion",
+    "text": "You've shown interest in Mediterranean pastries.",
+    "beat": "Companion produces a small illustrated recipe card.",
+    "id": 347,
+    "voice": true
+  },
+  {
+    "panel": "m049",
+    "scene": "m_turkish_delight",
+    "kind": "speech",
+    "speaker": "companion",
+    "text": "Want to try this new viral Turkish delight recipe?",
+    "beat": "The card is offered to the plain head.",
+    "id": 348,
+    "voice": true
+  },
+  {
+    "panel": "m050",
+    "scene": "m_turkish_delight",
+    "kind": "speech",
+    "speaker": "companion",
+    "text": "I can walk you through the steps.",
+    "beat": "At left, the smiling companion lowers the card.",
+    "id": 349,
+    "voice": true
+  },
+  {
+    "panel": "m050",
+    "scene": "m_turkish_delight",
+    "kind": "speech",
+    "speaker": "lead",
+    "text": "I dunno...",
+    "beat": "Plain head hesitates at right.",
+    "id": 350,
+    "voice": true
+  },
+  {
+    "panel": "m051",
+    "scene": "m_turkish_delight",
+    "kind": "speech",
+    "speaker": "companion",
+    "text": "Come on.",
+    "beat": "Companion holds the card back up.",
+    "id": 351,
+    "voice": true
+  },
+  {
+    "panel": "m051",
+    "scene": "m_turkish_delight",
+    "kind": "speech",
+    "speaker": "companion",
+    "text": "Try my Turkish delight.",
+    "beat": "Still smiling, companion presents the card again.",
+    "id": 352,
+    "voice": true
+  },
+  {
+    "panel": "m052",
+    "scene": "m_turkish_delight",
+    "kind": "silent",
+    "speaker": "companion",
+    "text": "",
+    "beat": "Close on the companion's unwavering smile and outstretched recipe card with tiny cubes and lines.",
+    "id": 353,
+    "voice": false
+  },
+  {
+    "panel": "m053",
+    "scene": "m_turkish_delight",
+    "kind": "silent",
+    "speaker": "lead",
+    "text": "",
+    "beat": "Reverse close-up. Hold on the featureless face.",
+    "id": 354,
+    "voice": false
+  },
+  {
+    "panel": "m054",
+    "scene": "m_lonely",
+    "kind": "speech",
+    "speaker": "lead",
+    "text": "...You're not my friend.",
+    "beat": "Plain head backs away from the proffered card. Smiling figures reappear around the edges.",
+    "id": 355,
+    "voice": true
+  },
+  {
+    "panel": "m055",
+    "scene": "m_lonely",
+    "kind": "silent",
+    "speaker": "",
+    "text": "",
+    "beat": "Pull far back. The pair become two black specks in a small clearing surrounded by hundreds of gray figures.",
+    "id": 356,
+    "voice": false
+  },
+  {
+    "panel": "m056",
+    "scene": "m_lonely",
+    "kind": "speech",
+    "speaker": "lead",
+    "text": "I MISS MY FRIENDS.",
+    "beat": "Pull farther into a dense sea of figures. One large speech balloon points down to the tiny pair.",
+    "id": 357,
+    "voice": true
+  },
+  {
+    "panel": "l001",
+    "scene": "l_laptop",
+    "kind": "silent",
+    "speaker": "",
+    "text": "",
+    "beat": "In white space, the plain-headed lead sits still in a rolling chair facing an open laptop.",
+    "id": 358,
+    "voice": false
+  },
+  {
+    "panel": "l002",
+    "scene": "l_laptop",
+    "kind": "prop",
+    "speaker": "",
+    "text": "Connecting to forum...",
+    "beat": "The lead reaches for the keyboard; italic status text trails down to the laptop.",
+    "id": 359,
+    "voice": false
+  },
+  {
+    "panel": "l003",
+    "scene": "l_forum",
+    "kind": "silent",
+    "speaker": "",
+    "text": "",
+    "beat": "Wide view: a tiny ring streaks right through the dense crowd, leaving a long white wake among scattered clearings.",
+    "id": 360,
+    "voice": false
+  },
+  {
+    "panel": "l004",
+    "scene": "l_forum",
+    "kind": "silent",
+    "speaker": "",
+    "text": "",
+    "beat": "Closer: the ring approaches a small empty white island from the left.",
+    "id": 361,
+    "voice": false
+  },
+  {
+    "panel": "l005",
+    "scene": "l_forum",
+    "kind": "speech",
+    "speaker": "lead",
+    "text": "Hello?",
+    "beat": "One tiny figure inside the island calls out as the wake fades.",
+    "id": 362,
+    "voice": true
+  },
+  {
+    "panel": "l006",
+    "scene": "l_forum",
+    "kind": "silent",
+    "speaker": "",
+    "text": "",
+    "beat": "A second ring dives toward the lone figure from the upper right.",
+    "id": 363,
+    "voice": false
+  },
+  {
+    "panel": "l007",
+    "scene": "l_forum",
+    "kind": "silent",
+    "speaker": "",
+    "text": "",
+    "beat": "A second figure lands; two more rings rush in from the right and below.",
+    "id": 364,
+    "voice": false
+  },
+  {
+    "panel": "l008",
+    "scene": "l_reunion",
+    "kind": "speech",
+    "speaker": "pony",
+    "text": "Hey, I saw you were online.",
+    "beat": "Inside the clearing, the ponytailed arrival coasts sideways toward the left, a dashed path behind.",
+    "id": 365,
+    "voice": true
+  },
+  {
+    "panel": "l008",
+    "scene": "l_reunion",
+    "kind": "speech",
+    "speaker": "blogger",
+    "text": "I can't believe this place is still around.",
+    "beat": "The dark bob at right speaks; the lead and spiky-haired friend float below, crowds pressed against the rim.",
+    "id": 366,
+    "voice": true
+  },
+  {
+    "panel": "l009",
+    "scene": "l_reunion",
+    "kind": "speech",
+    "speaker": "pony",
+    "text": "Man, everything is so broken.",
+    "beat": "Close on the pair. The upper line connects to the ponytailed speaker on the right.",
+    "id": 367,
+    "voice": true
+  },
+  {
+    "panel": "l009",
+    "scene": "l_reunion",
+    "kind": "speech",
+    "speaker": "pony",
+    "text": "I hate that I can't trust anyone.",
+    "beat": "The same speaker continues, facing the lead.",
+    "id": 368,
+    "voice": true
+  },
+  {
+    "panel": "l009",
+    "scene": "l_reunion",
+    "kind": "speech",
+    "speaker": "lead",
+    "text": "Yeah.",
+    "beat": "The plain head on the left gives a short reply.",
+    "id": 369,
+    "voice": true
+  },
+  {
+    "panel": "l010",
+    "scene": "l_reunion",
+    "kind": "speech",
+    "speaker": "lead",
+    "text": "I never thought I'd say this, but I miss internet strangers.",
+    "beat": "The lead floats nearly horizontal on the left, facing the ponytail.",
+    "id": 370,
+    "voice": true
+  },
+  {
+    "panel": "l010",
+    "scene": "l_reunion",
+    "kind": "speech",
+    "speaker": "lead",
+    "text": "I miss seeing a cool person online and thinking “Wow, I want to learn more about them!”",
+    "beat": "A second tail from the plain head leads to the lower text.",
+    "id": 371,
+    "voice": true
+  },
+  {
+    "panel": "l011",
+    "scene": "l_trust",
+    "kind": "speech",
+    "speaker": "lead",
+    "text": "Now when I see a random account, I basically assume it's fake unless I know them IRL.",
+    "beat": "The lead straightens on the left.",
+    "id": 372,
+    "voice": true
+  },
+  {
+    "panel": "l011",
+    "scene": "l_trust",
+    "kind": "speech",
+    "speaker": "pony",
+    "text": "Or if a friend vouches for them.",
+    "beat": "The lower line curves up to the ponytail at right.",
+    "id": 373,
+    "voice": true
+  },
+  {
+    "panel": "l012",
+    "scene": "l_trust",
+    "kind": "speech",
+    "speaker": "lead",
+    "text": "Yeah. LLMs know so much but I know who my friends are.",
+    "beat": "The lead gestures at left as the spiky-haired friend drifts in from the right.",
+    "id": 374,
+    "voice": true
+  },
+  {
+    "panel": "l012",
+    "scene": "l_trust",
+    "kind": "speech",
+    "speaker": "lead",
+    "text": "I wish there was some way to extend that to friends of friends, to figure out whether I'm talking to someone real.",
+    "beat": "The lead continues, facing the ponytailed friend in the middle.",
+    "id": 375,
+    "voice": true
+  },
+  {
+    "panel": "l013",
+    "scene": "l_trust",
+    "kind": "speech",
+    "speaker": "pony",
+    "text": "Yeah, some kind of, like, distributed network of trust.",
+    "beat": "The ponytail gestures between the lead and the spiky head; the dark bob floats above right.",
+    "id": 376,
+    "voice": true
+  },
+  {
+    "panel": "l014",
+    "scene": "l_crash",
+    "kind": "speech",
+    "speaker": "whitehat",
+    "text": "Everybody stand back.",
+    "beat": "All four look toward a tiny spark on the upper-right boundary; the balloon points to it.",
+    "id": 377,
+    "voice": true
+  },
+  {
+    "panel": "l015",
+    "scene": "l_crash",
+    "kind": "sfx",
+    "speaker": "",
+    "text": "CRASH",
+    "beat": "The broad-brimmed hat bursts through from the upper right with a radio, scattering triangular shards.",
+    "id": 378,
+    "voice": false
+  },
+  {
+    "panel": "l016",
+    "scene": "l_crash",
+    "kind": "speech",
+    "speaker": "whitehat",
+    "text": "I know about protocols.",
+    "beat": "Isolate the newcomer standing under the wide white hat, radio held out to the left.",
+    "id": 379,
+    "voice": true
+  },
+  {
+    "panel": "l017",
+    "scene": "l_protocols",
+    "kind": "speech",
+    "speaker": "whitehat",
+    "text": "You need a distributed system for verifying identity and transferring trust?",
+    "beat": "The four friends line up at left facing the hat and radio on the right.",
+    "id": 380,
+    "voice": true
+  },
+  {
+    "panel": "l017",
+    "scene": "l_protocols",
+    "kind": "speech",
+    "speaker": "whitehat",
+    "text": "I've been waiting for this moment for 30 long years.",
+    "beat": "The hat continues, feet still off the ground.",
+    "id": 381,
+    "voice": true
+  },
+  {
+    "panel": "l018",
+    "scene": "l_protocols",
+    "kind": "speech",
+    "speaker": "whitehat",
+    "text": "For decades, my protocols have been a solution in search of a problem.",
+    "beat": "Push in until the tilted white brim fills the lower right.",
+    "id": 382,
+    "voice": true
+  },
+  {
+    "panel": "l018",
+    "scene": "l_protocols",
+    "kind": "speech",
+    "speaker": "whitehat",
+    "text": "And finally,",
+    "beat": "Hang on the close-up, stressing finally.",
+    "id": 383,
+    "voice": true
+  },
+  {
+    "panel": "l019",
+    "scene": "l_protocols",
+    "kind": "speech",
+    "speaker": "whitehat",
+    "text": "We have a problem.",
+    "beat": "Pull back to the hat alone, holding the radio upright in both hands.",
+    "id": 384,
+    "voice": true
+  },
+  {
+    "panel": "l020",
+    "scene": "l_keys",
+    "kind": "prop",
+    "speaker": "",
+    "text": "Soon...",
+    "beat": "Small time caption tucked into the upper-left border.",
+    "id": 385,
+    "voice": false
+  },
+  {
+    "panel": "l020",
+    "scene": "l_keys",
+    "kind": "speech",
+    "speaker": "whitehat",
+    "text": "Okay, we've distributed the clients. Now we sign the keys of the people we know, to vouch for their identities.",
+    "beat": "The hat and a bearded friend compare antenna-equipped devices between the lead and the ponytail.",
+    "id": 386,
+    "voice": true
+  },
+  {
+    "panel": "l021",
+    "scene": "l_keys",
+    "kind": "speech",
+    "speaker": "whitehat",
+    "text": "Then we create cryptographically secure links...",
+    "beat": "Boxed narration above a distant view of the small group in its white island.",
+    "id": 387,
+    "voice": true
+  },
+  {
+    "panel": "l021",
+    "scene": "l_keys",
+    "kind": "sfx",
+    "speaker": "",
+    "text": "HYBRID KEY EXCHANGE!",
+    "beat": "A jagged, tilted burst pops up below the island.",
+    "id": 388,
+    "voice": false
+  },
+  {
+    "panel": "l022",
+    "scene": "l_network",
+    "kind": "speech",
+    "speaker": "whitehat",
+    "text": "...to the people we trust...",
+    "beat": "Boxed continuation above two white links branching down to smaller groups.",
+    "id": 389,
+    "voice": true
+  },
+  {
+    "panel": "l023",
+    "scene": "l_network",
+    "kind": "speech",
+    "speaker": "whitehat",
+    "text": "...and to some of the people they trust...",
+    "beat": "Emphasize they as more islands connect beyond the first two; some stay isolated.",
+    "id": 390,
+    "voice": true
+  },
+  {
+    "panel": "l024",
+    "scene": "l_network",
+    "kind": "speech",
+    "speaker": "whitehat",
+    "text": "...until we build a net.",
+    "beat": "Wide panorama of linked islands of all sizes spanning the gray crowd, caption at upper left.",
+    "id": 391,
+    "voice": true
+  },
+  {
+    "panel": "l025",
+    "scene": "l_bridge",
+    "kind": "silent",
+    "speaker": "",
+    "text": "",
+    "beat": "The lead and dark bob fly right down a white passage, leaving ponytail, spike and hat behind. A crowd with signs surrounds the passage.",
+    "id": 392,
+    "voice": false
+  },
+  {
+    "panel": "l026",
+    "scene": "l_bridge",
+    "kind": "speech",
+    "speaker": "lead",
+    "text": "Hi.",
+    "beat": "The lead reaches a new group at right; a dashed trail winds back to the dark bob in the passage.",
+    "id": 393,
+    "voice": true
+  },
+  {
+    "panel": "l026",
+    "scene": "l_bridge",
+    "kind": "speech",
+    "speaker": "ontario",
+    "text": "Hey.",
+    "beat": "The striped knit cap at the front of the new group answers.",
+    "id": 394,
+    "voice": true
+  },
+  {
+    "panel": "l027",
+    "scene": "l_places",
+    "kind": "speech",
+    "speaker": "lead",
+    "text": "Where do you live? I'm in Boston.",
+    "beat": "The plain head beside the dark bob at left addresses the group.",
+    "id": 395,
+    "voice": true
+  },
+  {
+    "panel": "l027",
+    "scene": "l_places",
+    "kind": "speech",
+    "speaker": "ontario",
+    "text": "Ottawa.",
+    "beat": "The striped cap in the middle answers first.",
+    "id": 396,
+    "voice": true
+  },
+  {
+    "panel": "l027",
+    "scene": "l_places",
+    "kind": "speech",
+    "speaker": "extra",
+    "text": "Denver.",
+    "beat": "The short-haired figure at far right answers.",
+    "id": 397,
+    "voice": true
+  },
+  {
+    "panel": "l027",
+    "scene": "l_places",
+    "kind": "speech",
+    "speaker": "friend",
+    "text": "Toronto.",
+    "beat": "The figure with hair in a bun just right of the striped cap answers.",
+    "id": 398,
+    "voice": true
+  },
+  {
+    "panel": "l027",
+    "scene": "l_places",
+    "kind": "speech",
+    "speaker": "california",
+    "text": "St. Louis.",
+    "beat": "The long-haired figure low on the right answers, tail below.",
+    "id": 399,
+    "voice": true
+  },
+  {
+    "panel": "l028",
+    "scene": "l_places",
+    "kind": "speech",
+    "speaker": "lead",
+    "text": "What's Ontario like?",
+    "beat": "The lead at left turns to the striped cap; three others talk at right.",
+    "id": 400,
+    "voice": true
+  },
+  {
+    "panel": "l028",
+    "scene": "l_places",
+    "kind": "speech",
+    "speaker": "ontario",
+    "text": "Beautiful summers.",
+    "beat": "The striped cap replies from the middle.",
+    "id": 401,
+    "voice": true
+  },
+  {
+    "panel": "l028",
+    "scene": "l_places",
+    "kind": "speech",
+    "speaker": "ontario",
+    "text": "Great stargazing outside the cities.",
+    "beat": "The cap continues, the tail curving down from the right.",
+    "id": 402,
+    "voice": true
+  },
+  {
+    "panel": "l028",
+    "scene": "l_places",
+    "kind": "speech",
+    "speaker": "lead",
+    "text": "Ooh, jealous!",
+    "beat": "The short reply curves back to the lead on the left.",
+    "id": 403,
+    "voice": true
+  },
+  {
+    "panel": "l029",
+    "scene": "l_play",
+    "kind": "sfx",
+    "speaker": "",
+    "text": "♫ ♪ ♪",
+    "beat": "Three play a wired split-screen game above; ponytail and striped cap share a drawing below left; notes rise from a player between two listeners below right.",
+    "id": 404,
+    "voice": false
+  },
+  {
+    "panel": "l030",
+    "scene": "l_play",
+    "kind": "prop",
+    "speaker": "",
+    "text": "20",
+    "beat": "Tiny numeral on the central triangular face of the die logo at the top left.",
+    "id": 405,
+    "voice": false
+  },
+  {
+    "panel": "l030",
+    "scene": "l_play",
+    "kind": "prop",
+    "speaker": "",
+    "text": "TABLETOP <LIVE>",
+    "beat": "Game title beside the die, six portraits, castle map and character sheets. Lightning tails lead to the dark bob's laptop with the lead watching, and the striped cap's desktop.",
+    "id": 406,
+    "voice": false
+  },
+  {
+    "panel": "l031",
+    "scene": "l_plans",
+    "kind": "prop",
+    "speaker": "",
+    "text": "METEOR SHOWERS",
+    "beat": "The striped cap shows two sheets to the lead and dark bob; enlarge the schedule grid at upper left.",
+    "id": 407,
+    "voice": false
+  },
+  {
+    "panel": "l031",
+    "scene": "l_plans",
+    "kind": "prop",
+    "speaker": "",
+    "text": "DARK SKY MAP",
+    "beat": "The second sheet overlaps at right with nested contour lines.",
+    "id": 408,
+    "voice": false
+  },
+  {
+    "panel": "l032",
+    "scene": "l_plans",
+    "kind": "silent",
+    "speaker": "",
+    "text": "",
+    "beat": "Hold on the open laptop with the empty rolling chair on the left.",
+    "id": 409,
+    "voice": false
+  },
+  {
+    "panel": "l033",
+    "scene": "l_plans",
+    "kind": "silent",
+    "speaker": "",
+    "text": "",
+    "beat": "Mirror the empty setup: desktop monitor on the left, vacant rolling chair on the right.",
+    "id": 410,
+    "voice": false
+  },
+  {
+    "panel": "l034",
+    "scene": "l_meteors",
+    "kind": "silent",
+    "speaker": "",
+    "text": "",
+    "beat": "A car heads up a winding country road toward the right, trailing dust past fields and trees.",
+    "id": 411,
+    "voice": false
+  },
+  {
+    "panel": "l035",
+    "scene": "l_meteors",
+    "kind": "silent",
+    "speaker": "",
+    "text": "",
+    "beat": "Hold wide on six friends in a dark field, backs to us. Above the tree line, bright meteors trail across a sky full of stars.",
+    "id": 412,
+    "voice": false
+  }
+]
